@@ -67,11 +67,12 @@
       }
     },
     "2026-W49": {
-      "usd": 0.1236,
-      "volani": 2,
+      "usd": 0.12405,
+      "volani": 3,
       "polozky": {
         "recenze-psani": 0.11362,
-        "recenze-kontrola": 0.00998
+        "recenze-kontrola": 0.00998,
+        "trideni": 0.00045
       }
     }
   }
