@@ -559,3 +559,7 @@
 - name: Tecnica Plasma S
   url: "/boty/tecnica-plasma-s/"
   variants: []
+- name: Zpacks Bagger 30L
+  url: "/batohy/zpacks-bagger-30l/"
+  variants:
+  - Zpacks Bagger

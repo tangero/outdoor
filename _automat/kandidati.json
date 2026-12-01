@@ -76,7 +76,7 @@
       "priorita": 4,
       "duvod": "Konkrétní turistický batoh, řada AirContact není mezi recenzovanými v této variantě.",
       "trideno_at": "2026-10-19T05:01:01.125851+00:00",
-      "pokus_at": "2026-11-13T06:07:55.025643+00:00"
+      "pokus_at": "2026-12-01T06:04:47.055422+00:00"
     },
     {
       "id": "a40593d7ebab5670",
@@ -1498,7 +1498,7 @@
       "priorita": 4,
       "duvod": "Trailová běžecká bota, nerecenzovaný model.",
       "trideno_at": "2026-10-19T05:01:38.126069+00:00",
-      "pokus_at": "2026-11-13T06:06:51.025535+00:00"
+      "pokus_at": "2026-12-01T06:05:08.747477+00:00"
     },
     {
       "id": "c61b073108f995b1",
@@ -3559,7 +3559,7 @@
       "priorita": 3,
       "duvod": "Konkrétní skialpový/turistický batoh Osprey, nový model, není recenzován.",
       "trideno_at": "2026-10-19T16:02:53.377638+00:00",
-      "pokus_at": "2026-11-13T06:07:14.250273+00:00"
+      "pokus_at": "2026-12-01T06:05:52.128127+00:00"
     },
     {
       "id": "ea95f9c25681c4f4",
@@ -3706,13 +3706,13 @@
       "published_at": "",
       "detected_at": "2026-05-01T10:22:27.728707+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "chybi_obrazek",
       "model": "Gregory Kalmia 50",
       "rubrika": "batohy",
       "priorita": 3,
       "duvod": "Konkrétní batoh Gregory, dámská verze; model není mezi recenzovanými.",
       "trideno_at": "2026-10-19T16:02:53.377888+00:00",
-      "pokus_at": "2026-10-19T17:32:07.784470+00:00"
+      "pokus_at": "2026-12-01T06:06:32.609466+00:00"
     },
     {
       "id": "a029e875733f2cfb",
@@ -4135,7 +4135,7 @@
       "priorita": 4,
       "duvod": "Turistická bota Moab Speed 2 GORE-TEX; v seznamu je Merrell Moab 3, ale Speed 2 je jiný model.",
       "trideno_at": "2026-10-19T16:03:02.416385+00:00",
-      "pokus_at": "2026-11-13T06:07:28.460798+00:00"
+      "pokus_at": "2026-12-01T06:06:17.502096+00:00"
     },
     {
       "id": "402ee1e8e7852a46",
@@ -4750,7 +4750,7 @@
       "priorita": 4,
       "duvod": "Konkrétní horské turistické boty, v seznamu není.",
       "trideno_at": "2026-10-19T16:03:15.285786+00:00",
-      "pokus_at": "2026-11-03T06:08:57.131821+00:00"
+      "pokus_at": "2026-12-01T06:07:17.153530+00:00"
     },
     {
       "id": "c14a9d1ce3376298",
@@ -5602,7 +5602,7 @@
       "priorita": 4,
       "duvod": "Konkrétní turistická bota (dámská verze), nerecenzovaný model.",
       "trideno_at": "2026-10-19T16:03:37.282711+00:00",
-      "pokus_at": "2026-11-13T06:08:20.138102+00:00"
+      "pokus_at": "2026-12-01T06:10:20.506162+00:00"
     },
     {
       "id": "b3b22c211d82187a",
@@ -18684,14 +18684,16 @@
         ],
         "variants": 60
       },
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Zpacks Bagger 30L",
       "rubrika": "batohy",
       "priorita": 2,
       "duvod": "Cestovní batoh 30 l, lifestyle/cestovní produkt, max priorita 2; nerecenzovaný.",
       "trideno_at": "2026-10-20T14:08:14.093957+00:00",
       "novinka": "_novinky/2026-10-20-zpacks-bagger-30l.md",
-      "novinka_at": "2026-10-20T14:09:11.404215+00:00"
+      "novinka_at": "2026-10-20T14:09:11.404215+00:00",
+      "pokus_at": "2026-12-01T06:08:10.465594+00:00",
+      "soubor": "_posts/batohy/2026-12-01-zpacks-bagger-30l.md"
     },
     {
       "id": "7e2ef5aa0705aaac",

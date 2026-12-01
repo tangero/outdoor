@@ -65,6 +65,14 @@
         "trideni": 0.00356,
         "novinka": 0.2501
       }
+    },
+    "2026-W49": {
+      "usd": 0.1236,
+      "volani": 2,
+      "polozky": {
+        "recenze-psani": 0.11362,
+        "recenze-kontrola": 0.00998
+      }
     }
   }
 }
