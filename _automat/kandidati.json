@@ -30541,6 +30541,511 @@
       "priorita": 1,
       "duvod": "Magnezenka pro lezení, lezecké příslušenství mimo rubriky batohy, boty a karimatky.",
       "trideno_at": "2026-12-01T09:12:37.871416+00:00"
+    },
+    {
+      "id": "02aa5efc646e9168",
+      "url": "https://www.blackdiamondequipment.com/products/street-creek-28-backpack-limited-edition",
+      "title": "Street Creek 28 Backpack - Limited Edition",
+      "brand": "Black Diamond",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Built for everyday life on the move,\n the Street Creek 28 is a large commuter pack that stores everything you need for a busy day. The Street Creek’s dedicated 15” laptop sleeve adds versatility for the working stiff, while the burly construction holds up to day-in, day-out commutes, and the roll-top opening allows you to adjust the size of the pack depending on your needs for the day. For when life is busy and you need to store post-gym or post-run gear away from your daily essentials with a separate bottom zip compartment. A second full side zip to the main compartment makes for quick access, while an internal security pocket stashes your passport and wallet safely.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/681372_0001_Street_Creek_28_Backpack_SMU_Anthracite_01.jpg?v=1785535330",
+      "published_at": "2026-12-01T13:19:19-07:00",
+      "detected_at": "2026-12-02T09:10:28.095645+00:00",
+      "data": {
+        "vendor": "Black Diamond",
+        "product_type": "Packs",
+        "tags": [
+          "New Arrivals"
+        ],
+        "grams": [
+          840
+        ],
+        "price_range": [
+          179.95,
+          179.95
+        ],
+        "variants": 5
+      },
+      "status": "vhodny",
+      "model": "Black Diamond Street Creek 28",
+      "rubrika": "batohy",
+      "priorita": 2,
+      "duvod": "Městský batoh s laptopovou kapsou, lifestyle produkt, max priorita 2; není v seznamu recenzovaných modelů.",
+      "trideno_at": "2026-12-02T09:11:18.624680+00:00",
+      "novinka": "_novinky/2026-12-02-black-diamond-street-creek-28.md",
+      "novinka_at": "2026-12-02T09:11:32.927458+00:00"
+    },
+    {
+      "id": "2fb5050e7b3fdde0",
+      "url": "https://www.blackdiamondequipment.com/products/stonehauler-45-l-duffel",
+      "title": "Stonehauler 45 L Duffel",
+      "brand": "Black Diamond",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "The StoneHauler 45L is the duffel you want for quick missions, whether you're blasting to the desert for a weekend of climbing or flying home for a family visit.\n Sized at 45 liters, this duffel protects your essential gear, thanks to the side-to-side padded body construction which is unique to our StoneHauler duffels and consists of 5mm closed cell foam for puncture and fabric abrasion resistance while carrying gear such as quickdraws, trekking poles, or a rack of cams. The 45L carries comfortably like a backpack, thanks to the removable fully-featured EVA foam shoulder straps and adjustable sternum strap. Two interior zipper pockets and one exterior zipper pocket allows you to keep valuables organized, and the mono-mesh ID pocket let's everyone know it's yours. Wrapping the entire exterior of each duffel is our Haul-loop carry system; a continuous, bomber tubular webbing loop tested to 2kN by the same machines that load test our carabiners and Camalots. This provides a secure clip in and carry solution to keep you confident that your gear is secure.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/680093_0002_STONEHAULER_45L_DUFFEL_BLACK_01.jpg?v=1742402462",
+      "published_at": "2026-12-01T13:10:10-07:00",
+      "detected_at": "2026-12-02T09:10:28.096035+00:00",
+      "data": {
+        "vendor": "Black Diamond",
+        "product_type": "Duffel Bags",
+        "tags": [
+          "equipment",
+          "past-season",
+          "Stonehauler-Street-Creek"
+        ],
+        "grams": [
+          1080
+        ],
+        "price_range": [
+          94.98,
+          94.98
+        ],
+        "variants": 2
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Cestovní taška (duffel), nepatří do rubrik batohů.",
+      "trideno_at": "2026-12-02T09:11:18.624727+00:00"
+    },
+    {
+      "id": "3d9325abf07b4205",
+      "url": "https://www.keenfootwear.com/products/womens-km1-knit-court-birch-birch",
+      "title": "Women's KM1 Knit Sneaker  |  Birch/Birch",
+      "brand": "Keen",
+      "strategy": "shopify",
+      "category_hint": "boty",
+      "snippet": "Classic knit court sneaker, KEEN Made with three layers of ultra-bouncy Trampoleen cushioning and a longer-lasting KEEN.FUSION construction that's lighter on the planet.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0607/3263/7348/files/fb4982111649fe8a90f6108e8ece726946e05d98.jpg?v=1794244387",
+      "published_at": "2026-12-01T08:03:36-08:00",
+      "detected_at": "2026-12-02T09:10:41.556325+00:00",
+      "data": {
+        "vendor": "KEEN",
+        "product_type": "Womens > Footwear > Shoe",
+        "tags": [
+          "1033144",
+          "activity:Casual",
+          "activity:Casual>City",
+          "activity:Casual>Travel",
+          "American Built",
+          "Contoured Fit",
+          "Eco Anti-Odor",
+          "filtercolor:white",
+          "gender:Women's",
+          "KEEN.FUSION Bonded",
+          "model_number:w-km1-knit-court-17211",
+          "shoetype:Shoe",
+          "size_guide:womens",
+          "Trampoleen Cushioning",
+          "YCRF_Footwear",
+          "YGroup_w-km1-knit-court"
+        ],
+        "grams": [],
+        "price_range": [
+          155.0,
+          155.0
+        ],
+        "variants": 14
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Městská tenisková bota (sneaker), mimo rubriky boty.",
+      "trideno_at": "2026-12-02T09:11:18.624739+00:00"
+    },
+    {
+      "id": "4cb1e963510983bb",
+      "url": "https://www.keenfootwear.com/products/mens-km1-knit-court-martini-olive-black",
+      "title": "Men's KM1 Knit Sneaker  |  Martini Olive/Black",
+      "brand": "Keen",
+      "strategy": "shopify",
+      "category_hint": "boty",
+      "snippet": "Classic knit court sneaker, KEEN Made with ultra-bouncy Trampoleen cushioning and a longer-lasting KEEN.FUSION construction that's lighter on the planet.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0607/3263/7348/files/5d5087c11c71536441775e73c4985f998a7b26fb.jpg?v=1796055433",
+      "published_at": "2026-12-01T08:03:08-08:00",
+      "detected_at": "2026-12-02T09:10:41.556394+00:00",
+      "data": {
+        "vendor": "KEEN",
+        "product_type": "Mens > Footwear > Shoe",
+        "tags": [
+          "1033141",
+          "activity:Casual",
+          "activity:Casual>City",
+          "activity:Casual>Travel",
+          "American Built",
+          "Contoured Fit",
+          "Eco Anti-Odor",
+          "filtercolor:green",
+          "gender:Men's",
+          "KEEN.FUSION Bonded",
+          "model_number:m-km1-knit-court-17210",
+          "shoetype:Shoe",
+          "size_guide:mens",
+          "Trampoleen Cushioning",
+          "YCRF_Footwear",
+          "YGroup_m-km1-knit-court"
+        ],
+        "grams": [],
+        "price_range": [
+          155.0,
+          155.0
+        ],
+        "variants": 14
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Městská tenisková bota (sneaker), mimo rubriky boty.",
+      "trideno_at": "2026-12-02T09:11:18.624747+00:00"
+    },
+    {
+      "id": "669f13399ac0c698",
+      "url": "https://zpacks.com/products/merino-wool-sleeping-bag-liner",
+      "title": "Merino Wool Sleeping Bag Liner",
+      "brand": "Zpacks",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Made from natural and renewable Merino Wool, this isn’t just a sleeping bag liner; it’s a statement piece in your sleep system. The soft merino wraps you in a truly frictionless, itch-free cocoon of comfort night after night\n This liner performs at a level that belongs in any hiker's no-compromise kit. It moves moisture efficiently and dries quickly in humid, heavy air on trails like the Appalachian Trail or Te Araroa, so your sleep never feels damp, clammy, or second-rate.\n The merino fibers also deliver superior odor control, helping keep your sleeping bag noticeably fresher for far longer. Whether you’re in a tent, hut, refuge, hostel, or hotel, it adds an extra layer of protection and the quiet satisfaction of knowing you’re sleeping in the finest sleeping bag liner that money can buy.\n Check out the rest of our Merino Collection .",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0004/4652/9572/files/Zpacks-1126-MerinoWoolSleepingBagLiner-9-Red.webp?v=1796156696",
+      "published_at": "2026-12-01T12:34:53-05:00",
+      "detected_at": "2026-12-02T09:11:07.259130+00:00",
+      "data": {
+        "vendor": "Zpacks",
+        "product_type": "Accessories : Resale Accessories",
+        "tags": [
+          "dummy"
+        ],
+        "grams": [],
+        "price_range": [
+          119.95,
+          119.95
+        ],
+        "variants": 18
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Vložka do spacáku, nepatří do rubrik.",
+      "trideno_at": "2026-12-02T09:11:18.624754+00:00"
+    },
+    {
+      "id": "e2834cd6b7795f19",
+      "url": "https://zpacks.com/products/travel-trail-hiking-shorts-mens",
+      "title": "Zpacks Travel & Trail Hiking Shorts - Men's",
+      "brand": "Zpacks",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "",
+      "thumbnail": "",
+      "published_at": "2026-12-01T12:19:15-05:00",
+      "detected_at": "2026-12-02T09:11:07.259205+00:00",
+      "data": {
+        "vendor": "Zpacks",
+        "product_type": "Clothing : Branded",
+        "tags": [
+          "dummy"
+        ],
+        "grams": [],
+        "price_range": [
+          79.95,
+          79.95
+        ],
+        "variants": 16
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Oblečení, mimo rubriky.",
+      "trideno_at": "2026-12-02T09:11:18.624761+00:00"
+    },
+    {
+      "id": "18e059ef02d76ce4",
+      "url": "https://zpacks.com/products/travel-trail-hiking-shorts-womens",
+      "title": "Zpacks Travel & Trail Hiking Shorts - Women's",
+      "brand": "Zpacks",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "",
+      "thumbnail": "",
+      "published_at": "2026-12-01T12:17:22-05:00",
+      "detected_at": "2026-12-02T09:11:07.259285+00:00",
+      "data": {
+        "vendor": "Zpacks",
+        "product_type": "Clothing : Branded",
+        "tags": [
+          "dummy"
+        ],
+        "grams": [],
+        "price_range": [
+          79.95,
+          79.95
+        ],
+        "variants": 20
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Oblečení, mimo rubriky.",
+      "trideno_at": "2026-12-02T09:11:18.624769+00:00"
+    },
+    {
+      "id": "f5ceb216a6c72ca2",
+      "url": "https://www.gossamergear.com/products/tyvek-special",
+      "title": "Tyvek Bundle",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/tyvekSECOND.png?v=1748455743",
+      "published_at": "2026-12-01T04:06:37-06:00",
+      "detected_at": "2026-12-02T09:11:09.179796+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "accessories",
+        "tags": [
+          "pack accessories"
+        ],
+        "grams": [],
+        "price_range": [
+          46.4,
+          46.4
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Balíček doplňků, nejde o jeden produkt v rubrikách.",
+      "trideno_at": "2026-12-02T09:11:18.624782+00:00"
+    },
+    {
+      "id": "a7427c63ebf8fc30",
+      "url": "https://www.gossamergear.com/products/shelter-bundle",
+      "title": "Shelter Bundle",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "stany",
+      "snippet": "",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/ShelterBundle_1.25x.png?v=1748019171",
+      "published_at": "2026-12-01T04:06:37-06:00",
+      "detected_at": "2026-12-02T09:11:09.179843+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Shelter Accessory",
+        "tags": [
+          "Shelters"
+        ],
+        "grams": [],
+        "price_range": [
+          186.38,
+          186.38
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Balíček doplňků pro přístřešky, mimo rubriky.",
+      "trideno_at": "2026-12-02T09:11:18.624791+00:00"
+    },
+    {
+      "id": "f4eabd0694d61366",
+      "url": "https://www.gossamergear.com/products/upgrade-your-pack",
+      "title": "Upgrade Your Pack Bundle",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/PackUpgradeBundle_1.5x.png?v=1748354735",
+      "published_at": "2026-12-01T04:06:36-06:00",
+      "detected_at": "2026-12-02T09:11:09.179855+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Backpack Accessory",
+        "tags": [
+          "pack accessories"
+        ],
+        "grams": [],
+        "price_range": [
+          45.6,
+          45.6
+        ],
+        "variants": 18
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Balíček doplňků k batohu, není samostatný batoh.",
+      "trideno_at": "2026-12-02T09:11:18.624798+00:00"
+    },
+    {
+      "id": "7ca55a8487418289",
+      "url": "https://www.gossamergear.com/products/summer-sun-bundle",
+      "title": "Summer Sun Bundle",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/SunBundle_1.25x.png?v=1748019044",
+      "published_at": "2026-12-01T04:06:35-06:00",
+      "detected_at": "2026-12-02T09:11:09.179866+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Backpack Accessory",
+        "tags": [],
+        "grams": [],
+        "price_range": [
+          57.6,
+          57.6
+        ],
+        "variants": 2
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Balíček doplňků, mimo rubriky.",
+      "trideno_at": "2026-12-02T09:11:18.624806+00:00"
+    },
+    {
+      "id": "06b2266f8521c48f",
+      "url": "https://www.gossamergear.com/products/packing-cubes",
+      "title": "Packing Cube Bundle",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/packing_cubebundle_new.jpg?v=1758121459",
+      "published_at": "2026-12-01T04:06:35-06:00",
+      "detected_at": "2026-12-02T09:11:09.179938+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Packing Cube",
+        "tags": [
+          "activity:ultralight-travel",
+          "packing cube",
+          "travel"
+        ],
+        "grams": [],
+        "price_range": [
+          68.25,
+          68.25
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Obaly na věci, nejde o batoh.",
+      "trideno_at": "2026-12-02T09:11:18.624812+00:00"
+    },
+    {
+      "id": "286291017bd360c7",
+      "url": "https://www.mammut.com/ee/en/stories-guides/yo-che-bin-with-jeremie-heitz",
+      "title": "Yò ché bin with Jérémie Heitz | Mammut",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "Yò ché bin with Jérémie Heitz | Mammut\n\nJérémie \n\nHeitz\n\nAfter years of skiing some of the world’s most iconic mountains, Mammut athlete Jérémie Heitz turns his attention to the mountains closest to home: the Trient Valley in Valais, Switzerland. It’s a place he knows well. But with the experience gained from years of steep skiing around the world, Jérémie begins to see new possibilities in familiar terrain. Together with his long-time friend and filmmaker Nicolas Falquet, Jérémie sets out to explore the Trient Valley, completing five first descents and two new variations across exposed slopes, narrow couloirs and demanding terrain. \n\n“Yò ché bin – Unlocking New Lines” is more than an action-packed freeride documentary. It is a tribute to the place where his passion for skiing and mountaineering began, and to his grandfather, Jean-Robert Heitz. \n\n“My \n\ngrandfather \n\nmountains” \n\n“Yò ché bin” comes from Patois, the local dialect of the Trient Valley, and means “where I feel at ease”. The title could hardly be more fitting. Combining extraordinary descents, personal insights and archive footage, the film tells the story of a long-standing friendship, a return to one’s roots and a more intimate side of Jérémie. It is a journey of discovery fueled by the same curiosity that has driven him from the beginning and continues to lead him wherever his skis take him.\n\nFrom the Freeride World Tour and La Liste 1 and 2 to a return to his roots in 2015, his radical, high-speed skiing earne",
+      "thumbnail": "https://images.ctfassets.net/l595fda2nfqd/3ygy4mvpdisMd9k2Vu8gch/97c76bb28cc414ff05367b7f31dddd6d/7e18376b-8023-4368-91b8-8455aa0534ac.jpg?fm=jpg&w=512&q=80",
+      "published_at": "2026-12-01T16:06:06.000Z",
+      "detected_at": "2026-12-02T09:11:10.238712+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Článek o lyžování, není produkt.",
+      "trideno_at": "2026-12-02T09:11:18.624820+00:00"
+    },
+    {
+      "id": "bec06ddcf24cc7ed",
+      "url": "https://www.mammut.com/at/de/stories-guides/yo-che-bin-with-jeremie-heitz",
+      "title": "Yò ché bin mit Jérémie Heitz  | Mammut",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "Yò ché bin mit Jérémie Heitz | Mammut\n\nHeitz \n\nNach Jahren auf vielen der berühmtesten Berge der Welt richtet Mammut Athlet Jérémie Heitz seinen Blick auf die Bergwelt vor seiner Haustür: das Trient-Tal im Wallis, Schweiz. Er kennt die Region gut. Doch seine Erfahrungen, die er die letzten Jahre beim Steep Skiing auf der ganzen Welt gesammelt hat, lassen ihn das vertraute Terrain mit einem neuen Blick sehen. Gemeinsam mit seinem langjährigen Freund und Filmemacher Nicolas Falquet erkundet Jérémie das Trient-Tal neu. Dabei gelingen ihnen fünf Erstbefahrungen und zwei neue Varianten über exponierte Hänge, durch enge Couloirs und anspruchsvolles Gelände. \n\n«Yò ché bin – Unlocking New Lines» ist mehr als ein actiongeladener Freeride-Film. Das Projekt ist eine Hommage an den Ort, an dem Jérémies Leidenschaft fürs Skifahren und Bergsteigen erstmals begann – und an seinen Grossvater Jean-Robert Heitz. \n\nmitgegeben.»\n\n«Yò ché bin» stammt aus dem Patois, dem Dialekt des Trient-Tals, und bedeutet so viel wie «wo ich mich wohlfühle». Ein passenderer Titel ist kaum vorstellbar. Mit aussergewöhnlichen Abfahrten, persönlichen Einblicken und Archivaufnahmen erzählt «Yò ché bin – Unlocking New Lines» von einer langjährigen Freundschaft, der Rückkehr zu den eigenen Wurzeln und einer persönlicheren Seite von Jérémie. Der Film ist eine Entdeckungsreise, angetrieben von derselben Neugier, die ihn von Anfang an begleitet hat und ihn bis heute dorthin führt, wohin ihn seine Ski tragen. \n\nVon der F",
+      "thumbnail": "https://images.ctfassets.net/l595fda2nfqd/3ygy4mvpdisMd9k2Vu8gch/97c76bb28cc414ff05367b7f31dddd6d/7e18376b-8023-4368-91b8-8455aa0534ac.jpg?fm=jpg&w=512&q=80",
+      "published_at": "2026-12-01T16:06:06.000Z",
+      "detected_at": "2026-12-02T09:11:10.238801+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Článek o lyžování, není produkt.",
+      "trideno_at": "2026-12-02T09:11:18.624828+00:00"
+    },
+    {
+      "id": "1a24702c7fb4ad8f",
+      "url": "https://www.mammut.com/sk/sk/stories-guides/yo-che-bin-with-jeremie-heitz",
+      "title": "Yò ché bin s Jérémiem Heitzom | Mammut",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "Yò ché bin s Jérémiem Heitzom | Mammut\n\nPo rokoch lyžovania na niektorých z najslávnejších hôr sveta obracia mammutový atléta Jérémie Heitz svoju pozornosť na hory najbližšie k domovu: údolie Trient vo Valais vo Švajčiarsku. Je to miesto, ktoré dobre pozná. No so skúsenosťami získanými z rokov strmého lyžovania po celom svete začína Jérémie objavovať nové možnosti v dôverne známom teréne. Spolu so svojím dlhoročným priateľom a filmárom Nicolasom Falquetom sa Jérémie vydáva preskúmať údolie Trient, kde zdolá päť prvých zjázdov a dve nové variácie cez exponované svahy, úzke žľaby a náročný terén.\n\n„Yò ché bin – Unlocking New Lines\" je viac než akčný freeride dokumentárny film. Je to hold miestu, kde sa začala jeho vášeň pre lyžovanie a horolezectvo, a jeho dedovi, Jean-Robertovi Heitzovi.\n\nhory.\n\n„Yò ché bin\" pochádza z patois, miestneho dialektu údolia Trient, a znamená „kde sa cítim dobre\". Názov by sotva mohol byť výstižnejší. Film kombinuje výnimočné zjazdy, osobné postrehy a archívne záznamy a rozpráva príbeh dlhoročného priateľstva, návratu k vlastným koreňom a intímnejšej stránky Jérémieho osobnosti. Je to cesta objavovania poháňaná rovnakou zvedavosťou, ktorá ho hnala od samého začiatku a naďalej ho vedie všade tam, kam ho lyže zavedú.\n\nOd Freeride World Tour a La Liste 1 a 2 až po návrat k svojim koreňom v roku 2015, jeho radikálne lyžovanie vo vysokej rýchlosti mu vynieslo druhé miesto v celkovom poradí Freeride World Tour. O rok neskôr opustil tour, aby sa venoval in",
+      "thumbnail": "https://images.ctfassets.net/l595fda2nfqd/3ygy4mvpdisMd9k2Vu8gch/97c76bb28cc414ff05367b7f31dddd6d/7e18376b-8023-4368-91b8-8455aa0534ac.jpg?fm=jpg&w=512&q=80",
+      "published_at": "2026-12-01T16:06:06.000Z",
+      "detected_at": "2026-12-02T09:11:10.238877+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Článek o lyžování, není produkt.",
+      "trideno_at": "2026-12-02T09:11:18.624835+00:00"
+    },
+    {
+      "id": "499b90e328523240",
+      "url": "https://www.mammut.com/pl/pl/stories-guides/yo-che-bin-with-jeremie-heitz",
+      "title": "Yò ché bin z Jérémie Heitz | Mammut",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "Yò ché bin z Jérémie Heitz | Mammut\n\nHeitz\n\nPo latach jazdy na nartach na najbardziej legendarnych górach świata, atleta Mammut Jérémie Heitz kieruje swoją uwagę na góry najbliższe jego sercu: dolinę Trient w Valais w Szwajcarii. To miejsce, które dobrze zna. Jednak dzięki doświadczeniu zdobytemu przez lata stromej jazdy na nartach na całym świecie, Jérémie zaczyna dostrzegać nowe możliwości w znajomym terenie. Wraz ze swoim wieloletnim przyjacielem i filmowcem Nicolasem Falquetem, Jérémie wyrusza na eksplorację doliny Trient, zaliczając pięć pierwszych zjazdów i dwie nowe warianty tras na stromych stokach, wąskich żlebach i wymagającym terenie.\n\n„Yò ché bin – Unlocking New Lines\" to coś więcej niż pełen akcji dokument o freeridzie. To hołd złożony miejscu, w którym zrodziła się jego pasja do narciarstwa i alpinizmu, oraz jego dziadkowi, Jean-Robertowi Heitzowi.\n\n\"Yò ché bin\" pochodzi z patois, lokalnego dialektu doliny Trient, i oznacza „tam, gdzie czuję się dobrze\". Trudno o bardziej trafny tytuł. Łącząc niezwykłe zjazdy, osobiste przemyślenia i archiwalne nagrania, film opowiada historię wieloletniej przyjaźni, powrotu do korzeni oraz bardziej intymnej strony Jérémiego. To podróż odkryć napędzana tą samą ciekawością, która towarzyszyła mu od początku i nadal prowadzi go wszędzie tam, dokąd zaniosą go narty.\n\nOd Freeride World Tour i La Liste 1 i 2 do powrotu do korzeni w 2015 roku – jego radykalna, szybka jazda na nartach przyniosła mu drugie miejsce w klasyfikacji general",
+      "thumbnail": "https://images.ctfassets.net/l595fda2nfqd/3ygy4mvpdisMd9k2Vu8gch/97c76bb28cc414ff05367b7f31dddd6d/7e18376b-8023-4368-91b8-8455aa0534ac.jpg?fm=jpg&w=512&q=80",
+      "published_at": "2026-12-01T16:06:06.000Z",
+      "detected_at": "2026-12-02T09:11:10.238951+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Článek o lyžování, není produkt.",
+      "trideno_at": "2026-12-02T09:11:18.624845+00:00"
+    },
+    {
+      "id": "0facc0f7efbca6a6",
+      "url": "https://www.mammut.com/cz/cs/stories-guides/yo-che-bin-with-jeremie-heitz",
+      "title": "Yò ché bin s Jérémiem Heitzem | Mammut",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "Yò ché bin s Jérémiem Heitzem | Mammut\n\nHeitzem\n\nPo letech lyžování na nejslavnějších horách světa obrací mammutí atlet Jérémie Heitz svou pozornost k horám, které má nejblíže domovu: k údolí Trient ve švýcarském Valais. Je to místo, které dobře zná. Ale se zkušenostmi získanými z let strmého lyžování po celém světě začíná Jérémie objevovat nové možnosti ve známém terénu. Společně se svým dlouholetým přítelem a filmařem Nicolasem Falquetem se Jérémie vydává prozkoumat údolí Trient, kde zdolá pět prvních sjezdů a dvě nové variace přes exponované svahy, úzké couloirs a náročný terén.\n\n„Yò ché bin – Unlocking New Lines\" je víc než akčně nabitý freeride dokument. Je to hold místu, kde začala jeho vášeň pro lyžování a horolezectví, a jeho dědečkovi, Jean-Robertu Heitzovi.\n\n„Yò ché bin\" pochází z patois, místního dialektu údolí Trient, a znamená „kde se cítím dobře\". Název by stěží mohl být výstižnější. Film kombinuje mimořádné sjezdy, osobní postřehy a archivní záběry a vypráví příběh dlouholetého přátelství, návratu ke kořenům a intimnější stránky Jérémieho osobnosti. Je to cesta za poznáním poháněná stejnou zvědavostí, která ho hnala vpřed od samého začátku a nadále ho vede kamkoli, kam ho jeho lyže zavedou.\n\nOd Freeride World Tour a La Liste 1 a 2 až po návrat ke kořenům v roce 2015 mu jeho radikální, vysokorychlostní lyžování vyneslo druhé místo v celkovém pořadí Freeride World Tour. O rok později opustil tour, aby se věnoval jiným projektům.\n\nPo La Liste, v níž v roce 2016 sj",
+      "thumbnail": "https://images.ctfassets.net/l595fda2nfqd/3ygy4mvpdisMd9k2Vu8gch/97c76bb28cc414ff05367b7f31dddd6d/7e18376b-8023-4368-91b8-8455aa0534ac.jpg?fm=jpg&w=512&q=80",
+      "published_at": "2026-12-01T16:06:06.000Z",
+      "detected_at": "2026-12-02T09:11:10.239021+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Článek o lyžování, není produkt.",
+      "trideno_at": "2026-12-02T09:11:18.624851+00:00"
     }
   ]
 }
