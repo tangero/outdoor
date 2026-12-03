@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-02T09:11:11.280353+00:00",
+  "last_run": "2026-12-03T09:11:01.981175+00:00",
   "sources": {
     "zpacks-news": {
       "last_check": "2026-04-23T18:48:07.145642+00:00",
@@ -273,7 +273,7 @@
       ]
     },
     "osprey": {
-      "last_check": "2026-12-02T09:11:09.311510+00:00",
+      "last_check": "2026-12-03T09:10:59.674663+00:00",
       "items": [
         {
           "url": "https://www.osprey.com/ca/en/stories/bike/celebration-of-cycling",
@@ -823,7 +823,7 @@
       ]
     },
     "gregory": {
-      "last_check": "2026-12-02T09:11:09.439843+00:00",
+      "last_check": "2026-12-03T09:10:59.807982+00:00",
       "items": [
         {
           "url": "https://eu.gregorypacks.com/uk-en/gregory-x-garmin.html",
@@ -1123,7 +1123,7 @@
       ]
     },
     "deuter": {
-      "last_check": "2026-12-02T09:11:09.568140+00:00",
+      "last_check": "2026-12-03T09:10:59.956716+00:00",
       "items": [
         {
           "url": "https://pimcore.deuter.com/deuter-master/en/backpacks/trail",
@@ -1453,7 +1453,7 @@
       ]
     },
     "lowe-alpine": {
-      "last_check": "2026-12-02T09:11:09.699702+00:00",
+      "last_check": "2026-12-03T09:11:00.108986+00:00",
       "items": [
         {
           "url": "https://lowealpine.com/us/",
@@ -1688,7 +1688,7 @@
       ]
     },
     "black-diamond": {
-      "last_check": "2026-12-02T09:10:28.096045+00:00",
+      "last_check": "2026-12-03T09:10:16.326415+00:00",
       "items": [
         {
           "url": "https://www.blackdiamondequipment.com/products/street-creek-28-backpack-limited-edition",
@@ -2288,7 +2288,7 @@
       ]
     },
     "bach": {
-      "last_check": "2026-12-02T09:11:09.826337+00:00",
+      "last_check": "2026-12-03T09:11:00.243684+00:00",
       "items": [
         {
           "url": "https://www.bachpacks.com/",
@@ -2308,7 +2308,7 @@
       ]
     },
     "salomon": {
-      "last_check": "2026-12-02T09:11:09.945770+00:00",
+      "last_check": "2026-12-03T09:11:00.406690+00:00",
       "items": [
         {
           "url": "https://ph.salomon.com/products/xt-4-og-bodega",
@@ -2693,7 +2693,7 @@
       ]
     },
     "la-sportiva": {
-      "last_check": "2026-12-02T09:11:10.064706+00:00",
+      "last_check": "2026-12-03T09:11:00.574149+00:00",
       "items": [
         {
           "url": "https://www.lasportiva.com/en/stores/la-sportiva-store-kalymnos",
@@ -2878,7 +2878,7 @@
       ]
     },
     "scarpa": {
-      "last_check": "2026-12-02T09:10:45.406969+00:00",
+      "last_check": "2026-12-03T09:10:34.043343+00:00",
       "items": [
         {
           "url": "https://www.scarpa.com/products/veloce-v-lv-built-for-training-low-volume-70117-000-1",
@@ -3513,8 +3513,33 @@
       ]
     },
     "mammut": {
-      "last_check": "2026-12-02T09:11:10.239024+00:00",
+      "last_check": "2026-12-03T09:11:00.817744+00:00",
       "items": [
+        {
+          "url": "https://www.mammut.com/us/en/stories-guides/yo-che-bin-with-jeremie-heitz",
+          "hash": "3a1681cb22b233e4",
+          "detected_at": "2026-12-03T09:11:00.817348+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/fr/fr/stories-guides/yo-che-bin-with-jeremie-heitz",
+          "hash": "3af6369aa4d81e61",
+          "detected_at": "2026-12-03T09:11:00.817371+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/fr/en/stories-guides/yo-che-bin-with-jeremie-heitz",
+          "hash": "f5dea9a45804084c",
+          "detected_at": "2026-12-03T09:11:00.817537+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/nl/nl/stories-guides/yo-che-bin-with-jeremie-heitz",
+          "hash": "fb4dc14d4ed9f1bb",
+          "detected_at": "2026-12-03T09:11:00.817551+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/at/en/stories-guides/yo-che-bin-with-jeremie-heitz",
+          "hash": "39246615c3005601",
+          "detected_at": "2026-12-03T09:11:00.817728+00:00"
+        },
         {
           "url": "https://www.mammut.com/ee/en/stories-guides/yo-che-bin-with-jeremie-heitz",
           "hash": "286291017bd360c7",
@@ -3818,7 +3843,7 @@
       ]
     },
     "lowa": {
-      "last_check": "2026-12-02T09:11:10.378128+00:00",
+      "last_check": "2026-12-03T09:11:00.969693+00:00",
       "items": [
         {
           "url": "https://us.lowa.com/blogs/adventures/two-left-feet-on-mexicos-highest-peak",
@@ -4038,7 +4063,7 @@
       ]
     },
     "tecnica": {
-      "last_check": "2026-12-02T09:11:10.524040+00:00",
+      "last_check": "2026-12-03T09:11:01.100518+00:00",
       "items": [
         {
           "url": "https://www.blizzard-tecnica.com/global/en/collection/women/shoes/agate",
@@ -4198,7 +4223,7 @@
       ]
     },
     "garmont": {
-      "last_check": "2026-12-02T09:10:30.128586+00:00",
+      "last_check": "2026-12-03T09:10:18.378765+00:00",
       "items": [
         {
           "url": "https://www.garmont.com/products/t8-extreme-evo-gtx-wide-coyote-002784",
@@ -4598,7 +4623,7 @@
       ]
     },
     "dynafit": {
-      "last_check": "2026-12-02T09:11:10.658540+00:00",
+      "last_check": "2026-12-03T09:11:01.235274+00:00",
       "items": [
         {
           "url": "https://www.dynafit.com/blacklight-carbon-pro-binding-interview",
@@ -4723,7 +4748,7 @@
       ]
     },
     "keen": {
-      "last_check": "2026-12-02T09:10:41.556419+00:00",
+      "last_check": "2026-12-03T09:10:30.133203+00:00",
       "items": [
         {
           "url": "https://www.keenfootwear.com/products/womens-km1-knit-court-birch-birch",
@@ -5858,7 +5883,7 @@
       ]
     },
     "hoka": {
-      "last_check": "2026-12-02T09:11:10.788810+00:00",
+      "last_check": "2026-12-03T09:11:01.392734+00:00",
       "items": [
         {
           "url": "https://www.hoka.com/en/us/black-friday-cyber-monday/?LSNSUBSITE=LSNSUBSITE&ranEAID=t*64622QPuc&ranMID=43729&ranSiteID=t.64622QPuc-OYxcUDWKpSJyX5GbcxnEbA",
@@ -6048,7 +6073,7 @@
       ]
     },
     "merrell": {
-      "last_check": "2026-12-02T09:11:10.902228+00:00",
+      "last_check": "2026-12-03T09:11:01.532047+00:00",
       "items": [
         {
           "url": "https://www.merrell.com/US/en/early-holiday-sale/?clickref=1011lDNe3pEx",
@@ -6213,7 +6238,7 @@
       ]
     },
     "inov-8": {
-      "last_check": "2026-12-02T09:11:11.035014+00:00",
+      "last_check": "2026-12-03T09:11:01.712454+00:00",
       "items": [
         {
           "url": "https://www.inov-8.com/us/roclite-g-275-womens-trail-running-shoes?colours=867",
@@ -6333,7 +6358,7 @@
       ]
     },
     "therm-a-rest": {
-      "last_check": "2026-12-02T09:10:52.658891+00:00",
+      "last_check": "2026-12-03T09:10:42.238520+00:00",
       "items": [
         {
           "url": "https://www.thermarest.com/products/lightning-tails",
@@ -6553,8 +6578,13 @@
       ]
     },
     "sea-to-summit": {
-      "last_check": "2026-12-02T09:10:49.014184+00:00",
+      "last_check": "2026-12-03T09:10:38.460081+00:00",
       "items": [
+        {
+          "url": "https://seatosummit.com/products/lightweight-dry-bag",
+          "hash": "6d703df5e1bed3b2",
+          "detected_at": "2026-12-03T09:10:38.459144+00:00"
+        },
         {
           "url": "https://seatosummit.com/products/view-dry-sack",
           "hash": "b71aae4df33bc015",
@@ -7073,7 +7103,7 @@
       ]
     },
     "klymit": {
-      "last_check": "2026-12-02T09:11:11.158411+00:00",
+      "last_check": "2026-12-03T09:11:01.845563+00:00",
       "items": [
         {
           "url": "https://klymit.com/blogs/gift-guides/holiday",
@@ -7263,7 +7293,7 @@
       ]
     },
     "pajak": {
-      "last_check": "2026-12-02T09:11:11.280318+00:00",
+      "last_check": "2026-12-03T09:11:01.981124+00:00",
       "items": [
         {
           "url": "https://pajaksport.com/11-outerwear/",
@@ -7608,7 +7638,7 @@
       ]
     },
     "big-agnes": {
-      "last_check": "2026-12-02T09:10:56.097337+00:00",
+      "last_check": "2026-12-03T09:10:45.792052+00:00",
       "items": [
         {
           "url": "https://bigagnes.com/products/blacktail-three-warm-olive",
@@ -7743,7 +7773,7 @@
       ]
     },
     "nemo": {
-      "last_check": "2026-12-02T09:10:58.344284+00:00",
+      "last_check": "2026-12-03T09:10:47.971586+00:00",
       "items": [
         {
           "url": "https://nemoequipment.com/products/vantage-26-liter-endless-promise-backpack-2025",
@@ -7773,7 +7803,7 @@
       ]
     },
     "hyperlite-mountain-gear": {
-      "last_check": "2026-12-02T09:11:00.161175+00:00",
+      "last_check": "2026-12-03T09:10:49.911850+00:00",
       "items": [
         {
           "url": "https://www.hyperlitemountaingear.com/products/unbound-removable-hip-belt",
@@ -7793,7 +7823,7 @@
       ]
     },
     "zpacks": {
-      "last_check": "2026-12-02T09:11:07.259298+00:00",
+      "last_check": "2026-12-03T09:10:57.374740+00:00",
       "items": [
         {
           "url": "https://zpacks.com/products/merino-wool-sleeping-bag-liner",
@@ -8058,8 +8088,23 @@
       ]
     },
     "gossamer-gear": {
-      "last_check": "2026-12-02T09:11:09.179941+00:00",
+      "last_check": "2026-12-03T09:10:59.534211+00:00",
       "items": [
+        {
+          "url": "https://www.gossamergear.com/products/gorilla-starter-kit",
+          "hash": "3ef694f22cf6f813",
+          "detected_at": "2026-12-03T09:10:59.534034+00:00"
+        },
+        {
+          "url": "https://www.gossamergear.com/products/mariposa-starter-kit",
+          "hash": "d505b569009a83a4",
+          "detected_at": "2026-12-03T09:10:59.534107+00:00"
+        },
+        {
+          "url": "https://www.gossamergear.com/products/helmet-carry-strap",
+          "hash": "8df98e37031b1e5f",
+          "detected_at": "2026-12-03T09:10:59.534152+00:00"
+        },
         {
           "url": "https://www.gossamergear.com/products/tyvek-special",
           "hash": "f5ceb216a6c72ca2",

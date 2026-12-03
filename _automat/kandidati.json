@@ -31046,6 +31046,216 @@
       "priorita": 1,
       "duvod": "Článek o lyžování, není produkt.",
       "trideno_at": "2026-12-02T09:11:18.624851+00:00"
+    },
+    {
+      "id": "6d703df5e1bed3b2",
+      "url": "https://seatosummit.com/products/lightweight-dry-bag",
+      "title": "Lightweight Dry Bag",
+      "brand": "Sea to Summit",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "The updated Lightweight Dry Bag is our most versatile design. It's flexible in both senses of the word- soft and pliable and ideal for many different uses. Made from a bluesign® approved recycled 70D nylon with a C0 non-PFC DWR finish, the interior polyurethane coating is white to improve visibility and make it easy to find small items in poor light. Lightweight Dry Bags are available in various colors to optimize color-coded packing. They use the same hypalon non-wicking roll-top closure as our other dry sacks and feature a D-ring attachment point at the buckle. The oval base prevents the dry bag from rolling away on sloping surfaces. Ideal for backpacking, cycle touring, travel, ski touring and more. Also available in the View (clear window) and First Aid versions.\n Features \n bluesign® APPROVED recycled 70D nylon fabric uses a PFC-free DWR finish\n Light-reflecting white interior for better visibility of gear\n NEW oval base prevents rolling away and packs better\n D-ring attachment point at buckle for securing to boats, bikes, kayaks\n Awards \n Strategist Tested",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/2467/2501/products/00_LightweightDryBagSurftheWebFamily.jpg?v=1675204821",
+      "published_at": "2026-12-02T16:40:39-07:00",
+      "detected_at": "2026-12-03T09:10:38.460062+00:00",
+      "data": {
+        "vendor": "Sea to Summit",
+        "product_type": "Dry Bags",
+        "tags": [
+          "Award Winning",
+          "bf-core",
+          "Bluesign® Approved Materials",
+          "Camping Storage",
+          "CAN_EMPLOYEE_EXTRA_DISCOUNT",
+          "CAN_GUIDE_EXTRA_DISCOUNT",
+          "CAN_OUTDOOR_EXTRA_DISCOUNT",
+          "Compact",
+          "Dry Bag Collection",
+          "Dry Bags",
+          "drybag-bundle",
+          "EMPLOYEE_EXTRA_DISCOUNT",
+          "FIRSTSUMMIT",
+          "GUIDE_EXTRA_DISCOUNT",
+          "Hunt & Fish",
+          "Lightweight",
+          "locally",
+          "MAY_25",
+          "MOST_EXPENSIVE",
+          "Non-PFAS Materials",
+          "OUTDOOR_EXTRA_DISCOUNT",
+          "Overland",
+          "Overland & Van Life",
+          "Overlanding",
+          "PriceReduced",
+          "Recycled Materials",
+          "REI_EXTRA_DISCOUNT",
+          "Sling Compatible",
+          "Storage & Packs",
+          "storage_lightweight"
+        ],
+        "grams": [
+          61,
+          75,
+          82,
+          102,
+          123
+        ],
+        "price_range": [
+          15.95,
+          37.95
+        ],
+        "variants": 35
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Vodotěsný vak (dry bag), nepatří do rubrik batohy, boty ani karimatky.",
+      "trideno_at": "2026-12-03T09:11:07.738286+00:00"
+    },
+    {
+      "id": "3ef694f22cf6f813",
+      "url": "https://www.gossamergear.com/products/gorilla-starter-kit",
+      "title": "Gorilla Starter Kit",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "This Starter Kit Bundle includes an Air Flow Sitlight Pad, Shoulder Strap Pocket, Pack Jacket Rain Cover and Pack Liner.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/Gorilla_StarterKit_PDP.jpg?v=1779999181",
+      "published_at": "2026-12-02T13:55:20-06:00",
+      "detected_at": "2026-12-03T09:10:59.534096+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Backpacks",
+        "tags": [
+          "backpacks",
+          "bundle",
+          "framed",
+          "packs"
+        ],
+        "grams": [
+          907
+        ],
+        "price_range": [
+          306.8,
+          306.8
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Startovní sada (bundle) s příslušenstvím, nejde o jeden batoh, jen doplňky.",
+      "trideno_at": "2026-12-03T09:11:07.738344+00:00"
+    },
+    {
+      "id": "d505b569009a83a4",
+      "url": "https://www.gossamergear.com/products/mariposa-starter-kit",
+      "title": "Mariposa Starter Kit",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "This Starter Kit Bundle includes an Air Flow Sitlight Pad, Shoulder Strap Pocket, Pack Jacket rain cover and Pack Liner.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/MARIPOSA_STARTER_BUNDLE.jpg?v=1775574613",
+      "published_at": "2026-12-02T13:28:46-06:00",
+      "detected_at": "2026-12-03T09:10:59.534143+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "",
+        "tags": [
+          "backpacks",
+          "bundle",
+          "framed",
+          "packs"
+        ],
+        "grams": [
+          907
+        ],
+        "price_range": [
+          355.0,
+          355.0
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Startovní sada s příslušenstvím, nikoli samostatný batoh.",
+      "trideno_at": "2026-12-03T09:11:07.738372+00:00"
+    },
+    {
+      "id": "8df98e37031b1e5f",
+      "url": "https://www.gossamergear.com/products/helmet-carry-strap",
+      "title": "Helmet Carry Strap",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Strap your helmet to your pack and keep your hands free until you reach the crag. Fits climbing, bike and ski helmets, all in 22 grams.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/HelmetStrap_Hero.jpg?v=1796145182",
+      "published_at": "2026-12-02T13:16:41-06:00",
+      "detected_at": "2026-12-03T09:10:59.534203+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "accessories",
+        "tags": [
+          "Accessories",
+          "activity:day-hiking",
+          "activity:thru-hiking",
+          "pack accessories"
+        ],
+        "grams": [],
+        "price_range": [
+          22.0,
+          22.0
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Příslušenství (popruh na helmu), mimo rubriky.",
+      "trideno_at": "2026-12-03T09:11:07.738393+00:00"
+    },
+    {
+      "id": "3af6369aa4d81e61",
+      "url": "https://www.mammut.com/fr/fr/stories-guides/yo-che-bin-with-jeremie-heitz",
+      "title": "Yò ché bin avec Jérémie Heitz | Mammut",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "Yò ché bin avec Jérémie Heitz | Mammut\n\nAprès des années à skier certaines des montagnes les plus emblématiques au monde, l’athlète Mammut Jérémie Heitz revient vers celles qui lui sont les plus proches : les montagnes de la vallée du Trient, en Valais. Un terrain qu’il connaît bien. Mais fort de toutes ces années passées à skier des pentes raides aux quatre coins du monde, Jérémie pose aujourd’hui un regard neuf sur ces montagnes familières. Avec son ami de longue date et réalisateur Nicolas Falquet, il part redécouvrir la vallée du Trient. Ensemble, ils signent cinq premières descentes et deux nouvelles variantes sur des pentes exposées, dans des couloirs étroits et sur des terrains exigeants. \n\n« Yò ché bin – Unlocking New Lines » est bien plus qu’un film de ski riche en action. C’est un hommage à l’endroit où est née la passion de Jérémie pour le ski et l’alpinisme, mais aussi à son grand-père, Jean-Robert Heitz. \n\n« Yò ché bin » vient du patois, le dialecte de la vallée du Trient, et signifie « là où je me sens bien ». Difficile d’imaginer un titre plus juste. Entre descentes hors du commun, moments plus personnels et images d’archives, « Yò ché bin – Unlocking New Lines » raconte une amitié de longue date, un retour aux sources et dévoile une facette plus intime de Jérémie. Un voyage de découverte porté par cette même curiosité qui l’anime depuis ses débuts et continue de le guider là où ses skis le mènent. \n\nDu Freeride World Tour à La Liste 1 et 2, jusqu’à un retour a",
+      "thumbnail": "https://images.ctfassets.net/l595fda2nfqd/3ygy4mvpdisMd9k2Vu8gch/97c76bb28cc414ff05367b7f31dddd6d/7e18376b-8023-4368-91b8-8455aa0534ac.jpg?fm=jpg&w=512&q=80",
+      "published_at": "2026-12-01T16:06:06.000Z",
+      "detected_at": "2026-12-03T09:11:00.817526+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Článek o athletovi, nejde o produkt.",
+      "trideno_at": "2026-12-03T09:11:07.738411+00:00"
+    },
+    {
+      "id": "fb4dc14d4ed9f1bb",
+      "url": "https://www.mammut.com/nl/nl/stories-guides/yo-che-bin-with-jeremie-heitz",
+      "title": "Yò ché bin met Jérémie Heitz | Mammut",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "Yò ché bin met Jérémie Heitz | Mammut\n\nHeitz\n\nNa jaren van skiën op 's werelds meest iconische bergen richt Mammut-atleet Jérémie Heitz zijn blik op de bergen dichter bij huis: het Trient-dal in Valais, Zwitserland. Het is een plek die hij goed kent. Maar met de ervaring die hij door jaren van steil skiën over de hele wereld heeft opgedaan, begint Jérémie nieuwe mogelijkheden te zien in vertrouwd terrein. Samen met zijn oude vriend en filmmaker Nicolas Falquet trekt Jérémie erop uit om het Trient-dal te verkennen. Daarbij voltooit hij vijf eerste afdaling en twee nieuwe variaties over blootgestelde hellingen, smalle couloirs en veeleisend terrein.\n\n\"Yò ché bin – Unlocking New Lines\" is meer dan een actierijke freeride-documentaire. Het is een eerbetoon aan de plek waar zijn passie voor skiën en bergbeklimmen begon, en aan zijn grootvader, Jean-Robert Heitz.\n\n\"Yò ché bin\" komt uit het Patois, het lokale dialect van het Trient-dal, en betekent \"waar ik me op mijn gemak voel\". De titel had nauwelijks toepasselijker kunnen zijn. Met een combinatie van buitengewone afdaingen, persoonlijke inzichten en archiefbeelden vertelt de film het verhaal van een jarenlange vriendschap, een terugkeer naar de eigen roots en een intiemere kant van Jérémie. Het is een ontdekkingsreis gevoed door dezelfde nieuwsgierigheid die hem vanaf het begin heeft gedreven en hem blijft leiden waarheen zijn ski's hem ook brengen.\n\nVan de Freeride World Tour en La Liste 1 en 2 tot een terugkeer naar zijn roots",
+      "thumbnail": "https://images.ctfassets.net/l595fda2nfqd/3ygy4mvpdisMd9k2Vu8gch/97c76bb28cc414ff05367b7f31dddd6d/7e18376b-8023-4368-91b8-8455aa0534ac.jpg?fm=jpg&w=512&q=80",
+      "published_at": "2026-12-01T16:06:06.000Z",
+      "detected_at": "2026-12-03T09:11:00.817717+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Článek o athletovi (nizozemská verze), nejde o produkt.",
+      "trideno_at": "2026-12-03T09:11:07.738437+00:00"
     }
   ]
 }
