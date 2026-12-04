@@ -31272,6 +31272,40 @@
       "priorita": 1,
       "duvod": "Článek o athletovi (nizozemská verze), nejde o produkt.",
       "trideno_at": "2026-12-03T09:11:07.738437+00:00"
+    },
+    {
+      "id": "5d4a60ca6334df60",
+      "url": "https://www.gossamergear.com/products/shelter-setup-bundle",
+      "title": "The Two + Trekking Pole Bundle",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "stany",
+      "snippet": "The Two is our roomy, single-wall shelter for two, with two doors and two vestibules so nobody climbs over anybody, a 49\" peak, and our custom ClearSkies™ fabric to shrug off bad weather. Pitch it at 125 cm on the LT5s, our 3-piece carbon poles at 4.9 oz each, and they collapse to 23.5\" when it's time to pack up.\n Finish it with a Polycryo footprint, an ultralight ground cloth that keeps The Two's floor clean and lasting longer, and you're set for your next night out. Every piece is one you'd buy anyway. Bundled, you save 20%.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/TheTwo_Bundle.png?v=1796239237",
+      "published_at": "2026-12-03T09:09:52-06:00",
+      "detected_at": "2026-12-04T09:09:47.425800+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Shelters",
+        "tags": [
+          "bundle",
+          "Shelters"
+        ],
+        "grams": [
+          907
+        ],
+        "price_range": [
+          466.4,
+          466.4
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Stan s trekingovými holemi (bundle), nepatří do rubrik batohy, boty ani karimatky.",
+      "trideno_at": "2026-12-04T09:09:53.976541+00:00"
     }
   ]
 }
