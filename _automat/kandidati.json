@@ -31306,6 +31306,424 @@
       "priorita": 1,
       "duvod": "Stan s trekingovými holemi (bundle), nepatří do rubrik batohy, boty ani karimatky.",
       "trideno_at": "2026-12-04T09:09:53.976541+00:00"
+    },
+    {
+      "id": "6ad1c468f08c3613",
+      "url": "https://www.keenfootwear.com/products/mens-targhee-apex-ltr-mid-waterproof-dark-olive-abbey-stone",
+      "title": "Men's Targhee Apex Leather Waterproof Hiking Boot  |  Dark Olive/Abbey Stone",
+      "brand": "Keen",
+      "strategy": "shopify",
+      "category_hint": "boty",
+      "snippet": "Our original out-of-the-box comfort hiking boot goes fast & light in durable leather. Featuring lighter, high-rebound KEEN.ReGENX foam that absorbs impact for a responsive ride.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0607/3263/7348/files/e72eb62c9617baa2790bfe093f7002cf3e4a6bf2.jpg?v=1780361671",
+      "published_at": "2026-12-04T09:00:00-08:00",
+      "detected_at": "2026-12-05T09:07:11.197748+00:00",
+      "data": {
+        "vendor": "KEEN",
+        "product_type": "Mens > Footwear > Boot",
+        "tags": [
+          "1033696",
+          "activity:Trail",
+          "activity:Trail>Day Hike",
+          "Eco Anti-Odor",
+          "Environmentally Preferred Leather",
+          "filtercolor:green",
+          "gender:Men's",
+          "KEEN.ALL-TERRAIN Traction",
+          "KEEN.DRY Waterproof",
+          "KEEN.PROTECT Toe Bumper",
+          "KEEN.ReGENX Responsive Midsole",
+          "KEEN.TERRAIN SHIELD",
+          "model_number:m-targhee-apex-ltr-mid-wp-16953",
+          "Original Fit",
+          "shoetype:Boot",
+          "size_guide:mens",
+          "YCRF_Footwear",
+          "YGroup_m-targhee-apex-ltr-mid-wp"
+        ],
+        "grams": [],
+        "price_range": [
+          210.0,
+          210.0
+        ],
+        "variants": 14
+      },
+      "status": "vhodny",
+      "model": "Keen Targhee Apex",
+      "rubrika": "boty",
+      "priorita": 3,
+      "duvod": "Pánská turistická kožená voděodolná bota z trailové řady Targhee. Recenzované jsou Targhee II WP a III WP, Apex je jiný model.",
+      "trideno_at": "2026-12-05T09:07:52.861179+00:00",
+      "novinka": "_novinky/2026-12-05-keen-targhee-apex.md",
+      "novinka_at": "2026-12-05T09:08:04.190616+00:00"
+    },
+    {
+      "id": "e98458d9567315d9",
+      "url": "https://www.keenfootwear.com/products/womens-hightrail-ii-mid-waterproof-warm-taupe-deep-taupe",
+      "title": "Women's Hightrail II Waterproof Hiking Boot  |  Warm Taupe/Deep Taupe",
+      "brand": "Keen",
+      "strategy": "shopify",
+      "category_hint": "boty",
+      "snippet": "Athletic feel meets trail protection in a versatile, waterproof design for everyday adventures. Enjoy high-rebound KEEN.ReGENX cushioning for comfort and agility wherever you go.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0607/3263/7348/files/6d90e17d1a14a58013b51df93fddd35292ec73f3.jpg?v=1786393950",
+      "published_at": "2026-12-04T08:54:24-08:00",
+      "detected_at": "2026-12-05T09:07:11.197875+00:00",
+      "data": {
+        "vendor": "KEEN",
+        "product_type": "Womens > Footwear > Boot",
+        "tags": [
+          "1033630",
+          "activity:Trail",
+          "activity:Trail>Day Hike",
+          "activity:Trail>Light Hike",
+          "Contoured Fit",
+          "Eco Anti-Odor",
+          "Environmentally Preferred Leather",
+          "filtercolor:brown",
+          "filtercolor:pink",
+          "gender:Women's",
+          "KEEN.ALL-TERRAIN Traction",
+          "KEEN.DRY Waterproof",
+          "KEEN.PROTECT Toe Bumper",
+          "KEEN.ReGENX Responsive Midsole",
+          "KEEN.TERRAIN SHIELD",
+          "model_number:w-hightrail-ii-mid-wp-16814",
+          "shoetype:Boot",
+          "size_guide:womens",
+          "YCRF_Footwear",
+          "YGroup_w-hightrail-ii-mid-wp"
+        ],
+        "grams": [],
+        "price_range": [
+          165.0,
+          165.0
+        ],
+        "variants": 14
+      },
+      "status": "vhodny",
+      "model": "Keen Hightrail II WP",
+      "rubrika": "boty",
+      "priorita": 3,
+      "duvod": "Dámská lehká turistická bota s voděodolnou membránou. Model Hightrail II zatím na webu recenzovaný není.",
+      "trideno_at": "2026-12-05T09:07:52.861240+00:00",
+      "novinka": "_novinky/2026-12-05-keen-hightrail-ii-wp.md",
+      "novinka_at": "2026-12-05T09:08:13.628595+00:00"
+    },
+    {
+      "id": "9480c73f98dd4d8f",
+      "url": "https://www.keenfootwear.com/products/womens-targhee-apex-ltr-mid-waterproof-martini-olive-desert-sage",
+      "title": "Women's Targhee Apex Leather Waterproof Hiking Boot  |  Martini Olive/Desert Sage",
+      "brand": "Keen",
+      "strategy": "shopify",
+      "category_hint": "boty",
+      "snippet": "Our original out-of-the-box comfort hiking boot goes fast & light in durable leather. Featuring lighter, high-rebound KEEN.ReGENX foam that absorbs impact for a responsive ride.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0607/3263/7348/files/92eeded8de3e5ac847acb4af7e734550b9057040.jpg?v=1779978976",
+      "published_at": "2026-12-04T08:52:29-08:00",
+      "detected_at": "2026-12-05T09:07:11.197998+00:00",
+      "data": {
+        "vendor": "KEEN",
+        "product_type": "Womens > Footwear > Boot",
+        "tags": [
+          "1033715",
+          "activity:Trail",
+          "activity:Trail>Day Hike",
+          "Eco Anti-Odor",
+          "Environmentally Preferred Leather",
+          "filtercolor:green",
+          "gender:Women's",
+          "KEEN.ALL-TERRAIN Traction",
+          "KEEN.DRY Waterproof",
+          "KEEN.PROTECT Toe Bumper",
+          "KEEN.ReGENX Responsive Midsole",
+          "KEEN.TERRAIN SHIELD",
+          "model_number:w-targhee-apex-ltr-mid-wp-17129",
+          "Original Fit",
+          "shoetype:Boot",
+          "size_guide:womens",
+          "YCRF_Footwear",
+          "YGroup_w-targhee-apex-ltr-mid-wp"
+        ],
+        "grams": [],
+        "price_range": [
+          210.0,
+          210.0
+        ],
+        "variants": 13
+      },
+      "status": "duplicitni",
+      "model": "Keen Targhee Apex",
+      "rubrika": "boty",
+      "priorita": 3,
+      "duvod": "Dámská verze stejného modelu Targhee Apex jako u pánské varianty, ne recenzovaný Targhee II/III WP.",
+      "trideno_at": "2026-12-05T09:07:52.861267+00:00"
+    },
+    {
+      "id": "a70bcd9774764d9a",
+      "url": "https://www.keenfootwear.com/products/mens-hightrail-ii-mid-waterproof-abbey-stone-martini-olive",
+      "title": "Men's Hightrail II Waterproof Hiking Boot  |  Abbey Stone/Martini Olive",
+      "brand": "Keen",
+      "strategy": "shopify",
+      "category_hint": "boty",
+      "snippet": "Athletic feel meets trail protection in a versatile, waterproof design for everyday adventures. Enjoy high-rebound KEEN.ReGENX cushioning for comfort and agility wherever you go.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0607/3263/7348/files/761e71cb9f1a6c2fd61e757799068a3ec9415745.jpg?v=1780933012",
+      "published_at": "2026-12-04T08:49:05-08:00",
+      "detected_at": "2026-12-05T09:07:11.198180+00:00",
+      "data": {
+        "vendor": "KEEN",
+        "product_type": "Mens > Footwear > Boot",
+        "tags": [
+          "1033637",
+          "activity:Trail",
+          "activity:Trail>Day Hike",
+          "activity:Trail>Light Hike",
+          "Contoured Fit",
+          "Eco Anti-Odor",
+          "Environmentally Preferred Leather",
+          "filtercolor:brown",
+          "filtercolor:green",
+          "filtercolor:grey",
+          "gender:Men's",
+          "KEEN.ALL-TERRAIN Traction",
+          "KEEN.DRY Waterproof",
+          "KEEN.PROTECT Toe Bumper",
+          "KEEN.ReGENX Responsive Midsole",
+          "KEEN.TERRAIN SHIELD",
+          "model_number:m-hightrail-ii-mid-wp-16822",
+          "shoetype:Boot",
+          "size_guide:mens",
+          "YCRF_Footwear",
+          "YGroup_m-hightrail-ii-mid-wp"
+        ],
+        "grams": [],
+        "price_range": [
+          165.0,
+          165.0
+        ],
+        "variants": 14
+      },
+      "status": "duplicitni",
+      "model": "Keen Hightrail II WP",
+      "rubrika": "boty",
+      "priorita": 3,
+      "duvod": "Pánská verze modelu Hightrail II, který na webu zatím recenzovaný není.",
+      "trideno_at": "2026-12-05T09:07:52.861298+00:00"
+    },
+    {
+      "id": "60ca02698d1b267c",
+      "url": "https://seatosummit.com/products/ultra-sil-dry-bag",
+      "title": "Ultra-Sil Dry Bag",
+      "brand": "Sea to Summit",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "The Ultra-Sil Dry Bag won the sought-after Backpacker Editors' Choice award in 2006 and remains the ideal dry bag for backpacking and travel. Made with lightweight, waterproof bluesign® approved 30D Ultra-Sil fabric featuring Cordura® yarns, it's the perfect choice to organize your gear inside your backpack or duffle like a pro. The semi-translucent fabric makes it’s easy to see what’s in each dry bag. Other features include a non-wicking hypalon roll-top closure, an oval base to prevent the dry bag from rolling away on sloped surfaces and taped seams to keep moisture out. An excellent choice for lightweight backpacking, cycle touring and travel.\n Features \n Flexible and extremely light bluesign® APPROVED Ultra-Sil 30D Cordura® nylon fabric\n Find what you need fast through the translucent fabric\n Oval base prevents rolling and packs efficiently\n Slippery finish for easy packing and unpacking\n PFC-free DWR finish\n Not intended for paddle/watersports use",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/2467/2501/products/Ultra-SilDryBag_Family.jpg?v=1675205746",
+      "published_at": "2026-12-04T16:19:34-07:00",
+      "detected_at": "2026-12-05T09:07:20.168656+00:00",
+      "data": {
+        "vendor": "Sea to Summit",
+        "product_type": "Dry Bags",
+        "tags": [
+          "bf-core",
+          "Bluesign® Approved Materials",
+          "Camping Storage",
+          "CAN_EMPLOYEE_EXTRA_DISCOUNT",
+          "CAN_GUIDE_EXTRA_DISCOUNT",
+          "CAN_OUTDOOR_EXTRA_DISCOUNT",
+          "Dry Bag Collection",
+          "Dry Bags",
+          "drybag-bundle",
+          "EMPLOYEE_EXTRA_DISCOUNT",
+          "FIRSTSUMMIT",
+          "GUIDE_EXTRA_DISCOUNT",
+          "Hunt & Fish",
+          "locally",
+          "MAY_25",
+          "MOST_EXPENSIVE",
+          "Non-PFAS Materials",
+          "OUTDOOR_EXTRA_DISCOUNT",
+          "Overland",
+          "Overland & Van Life",
+          "Overlanding",
+          "Recycled Materials",
+          "REI_EXTRA_DISCOUNT",
+          "Storage & Packs",
+          "storage_lightweight",
+          "Ultalight",
+          "Ultra Compact",
+          "Ultralight",
+          "Water Sports",
+          "Waterproof"
+        ],
+        "grams": [
+          55,
+          60,
+          69,
+          79,
+          95
+        ],
+        "price_range": [
+          22.95,
+          39.95
+        ],
+        "variants": 30
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Vodotěsný vak na vnitřní organizaci výbavy, nejde o batoh ani o jinou rubriku.",
+      "trideno_at": "2026-12-05T09:07:52.861314+00:00"
+    },
+    {
+      "id": "40b55e759c798dd2",
+      "url": "https://bigagnes.com/products/wz-unisex-jacket",
+      "title": "WZ Jacket",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Authenticity. Performance. Lifestyle.\r\nInspired by our technical outerwear, the WZ line of down jackets brings backcountry legitimacy to the frontcountry. And all the specs are there, like 650-fill RDS certified down, 20D polyester ripstop and a PFAS-free water-repellent finish. Combined with a relaxed, stylish, unisex fit, the WZ brings an unmistakable vibe that is pure Big Agnes.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/WZPuffiesonModel94.png?v=1796419023",
+      "published_at": "2026-12-04T14:16:36-07:00",
+      "detected_at": "2026-12-05T09:07:27.731015+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "APPAREL",
+        "tags": [],
+        "grams": [
+          227
+        ],
+        "price_range": [
+          249.95,
+          249.95
+        ],
+        "variants": 7
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Oblečení (péřová bunda), mimo rubriky.",
+      "trideno_at": "2026-12-05T09:07:52.861326+00:00"
+    },
+    {
+      "id": "ce1a426f0422bf47",
+      "url": "https://bigagnes.com/products/tarp-poles",
+      "title": "Tarp Poles",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "stany",
+      "snippet": "Two sturdy, single-button adjustable poles that can be used to support a variety of tarps, tents, or awning-style doors.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/ClippedBigAgnestarppoleimage.png?v=1794423574",
+      "published_at": "2026-12-04T14:04:45-07:00",
+      "detected_at": "2026-12-05T09:07:27.731138+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "ACCESSORIES",
+        "tags": [
+          "AltText.ai",
+          "related-bunk-house-four",
+          "related-bunk-house-six"
+        ],
+        "grams": [
+          1134
+        ],
+        "price_range": [
+          199.95,
+          199.95
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Doplněk k přístřeší (tyče), mimo rubriky.",
+      "trideno_at": "2026-12-05T09:07:52.861339+00:00"
+    },
+    {
+      "id": "945025a82d5dfe53",
+      "url": "https://zpacks.com/products/glacial-gear-x-zpacks-merino-towels",
+      "title": "Merino Wool Towels",
+      "brand": "Zpacks",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "This is a dummy page.\nMerino Wool Towels can be found here .",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0004/4652/9572/files/Zpacks-1126-MerinoCampTowelFamily-4.webp?v=1796407865",
+      "published_at": "2026-12-04T13:11:59-05:00",
+      "detected_at": "2026-12-05T09:07:39.471480+00:00",
+      "data": {
+        "vendor": "Zpacks",
+        "product_type": "Dummy",
+        "tags": [
+          "criteo-exclude",
+          "dummy"
+        ],
+        "grams": [
+          17
+        ],
+        "price_range": [
+          24.95,
+          24.95
+        ],
+        "variants": 5
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dummy stránka bez produktu v rubrikách.",
+      "trideno_at": "2026-12-05T09:07:52.861355+00:00"
+    },
+    {
+      "id": "77b75078b51f3aa0",
+      "url": "https://www.gossamergear.com/products/the-one-trekking-pole-bundle",
+      "title": "The One + Trekking Pole Bundle",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "stany",
+      "snippet": "The One is our solo, single-wall shelter with a 49\" peak, a retractable vent to keep air moving, and our custom ClearSkies™ fabric to shrug off bad weather. Pitch it at 125 cm on the LT5s, our lightest 3-piece carbon poles at 4.9 oz each, and they collapse to 23.5\" when it's time to pack up.\n Lay the Polycryo footprint down first to guard the floor from rocks, roots and grit. Together it all weighs 38 oz, about 2.4 pounds for your whole shelter, with poles, stakes and footprint included. Every piece is one you'd buy anyway. Bundled, you save 20%.\n The One: sleeps one, 22.24 oz with stakes, six aluminum stakes included\n LT5 Carbon Trekking Poles (pair): 4.9 oz per pole, adjusts 60–130 cm\n Polycryo Tent Footprint: 5.9 oz, 72 x 96 in ground cloth",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/TheOne_LT5_bundle.png?v=1796400410",
+      "published_at": "2026-12-04T10:10:43-06:00",
+      "detected_at": "2026-12-05T09:07:41.683271+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Shelters",
+        "tags": [
+          "bundle",
+          "Shelters"
+        ],
+        "grams": [],
+        "price_range": [
+          418.4,
+          418.4
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Stan s trekingovými holemi, mimo rubriky.",
+      "trideno_at": "2026-12-05T09:07:52.861368+00:00"
+    },
+    {
+      "id": "bb54ec4816158c41",
+      "url": "https://www.mammut.com/ch/en/stories-guides/otro-with-sybille-blanjean-and-liam-rivera",
+      "title": "OTRO with Sybille Blanjean and Liam Rivera | Mammut",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "OTRO with Sybille Blanjean and Liam Rivera | Mammut\n\nOTRO \n\nwith \n\nSybille \n\nBlanjean \n\nand \n\nLiam \n\nRivera\n\nAmid Verbier’s most beautiful runs and the Freeride World Tour’s greatest challenges, one of life’s most beautiful bonds has formed: friendship. For more than twelve years, a skier and a snowboarder have been making their way together. Sybille is as radiant as Liam is reserved. Their chemistry reveals a deep and intense connection. \n\nOver the course of two seasons, the film follows them through their daily routines of training and competition. The camaraderie of Verbier, the injuries, the doubts, and the quest for podium finishes: each seeks their own path without ever losing sight of the other. \n\nOTRO with Sybille and Liam. Directed by Lucas Costes. Written by Jerome Llado. Produced by Clustr Films and Bug Visionaries. Original music by Matheo Bourgeois and Marin Croq. \n\nEiger Free Pro HS Hooded Jacket Men\n\nCHF 1000 CHF 1000\n\nEiger Free Pro HS Bib Pants Men\n\nCHF 900 CHF 900\n\nEiger Free ML Air Half Zip Hoodie Men\n\nCHF 210 CHF 210\n\nEiger Free 20 Removable Airbag 3.0\n\nCHF 850 CHF 850\n\nEiger Free Light IN Vest Men\n\nCHF 270 CHF 270\n\nCHF 850 CHF 850",
+      "thumbnail": "https://images.ctfassets.net/l595fda2nfqd/3Z1O3A44ygNDlEc1xk93ix/b117d72b4714e213431d5a63f1e1061c/OTRO_Affiche_V2_16x9_Clean.png?fm=png&w=512&q=80",
+      "published_at": "2026-12-04T14:41:13.000Z",
+      "detected_at": "2026-12-05T09:07:43.109460+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Článek o lyžařích a snowboardistech, není produkt.",
+      "trideno_at": "2026-12-05T09:07:52.861379+00:00"
     }
   ]
 }
