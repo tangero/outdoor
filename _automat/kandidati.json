@@ -31740,6 +31740,62 @@
       "priorita": 1,
       "duvod": "Článek o lyžařích a snowboardistech, není produkt.",
       "trideno_at": "2026-12-05T09:07:52.861379+00:00"
+    },
+    {
+      "id": "973ef3f6029ed87e",
+      "url": "https://www.keenfootwear.com/products/womens-newport-slide-drizzle-english-lavender",
+      "title": "Women's Newport Slide  |  Drizzle/English Lavender",
+      "brand": "Keen",
+      "strategy": "shopify",
+      "category_hint": "boty",
+      "snippet": "Iconic Newport comfort you can slide into and get outside. Same fit and hybrid versatility. Now slip-on easy.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0607/3263/7348/files/b6b02b1798773e6a328160b7e3803e72a38a8871_79417a21-b219-41e2-affc-07821c5fc1e3.jpg?v=1782255600",
+      "published_at": "2026-12-07T14:53:32-08:00",
+      "detected_at": "2026-12-08T09:08:39.098676+00:00",
+      "data": {
+        "vendor": "KEEN",
+        "product_type": "Womens > Footwear > Sandal",
+        "tags": [
+          "1027314",
+          "activity:Casual",
+          "activity:Casual>Travel",
+          "activity:Water",
+          "activity:Water>Beach",
+          "Easy-On Bungee Cinch",
+          "Eco Anti-Odor",
+          "filtercolor:grey",
+          "gender:Women's",
+          "KEEN.PROTECT Toe Bumper",
+          "model_number:w-newport-slide-14526",
+          "Original Fit",
+          "Razor-Siped Traction",
+          "shoetype:Sandal",
+          "shoetype:Slip-On",
+          "size_guide:womens",
+          "YCRF_Footwear",
+          "YGroup_w-newport-slide"
+        ],
+        "grams": [
+          631,
+          632,
+          633,
+          635,
+          636
+        ],
+        "price_range": [
+          57.5,
+          57.5
+        ],
+        "variants": 14
+      },
+      "status": "vhodny",
+      "model": "Keen Newport Slide",
+      "rubrika": "boty",
+      "priorita": 1,
+      "duvod": "Jeden konkrétní produkt, sandál pro volný čas, cestování a vodu. Spíše lifestyle než sandál do terénu, proto nízká priorita. Mezi už recenzovanými modely není.",
+      "trideno_at": "2026-12-08T09:09:18.009148+00:00",
+      "novinka": "_novinky/2026-12-08-keen-newport-slide.md",
+      "novinka_at": "2026-12-08T09:09:37.255329+00:00"
     }
   ]
 }
