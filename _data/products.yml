@@ -569,3 +569,11 @@
   url: "/batohy/gregory-paragon-50/"
   variants:
   - Gregory Paragon
+- name: Deuter Aircontact Pro 85+10
+  url: "/batohy/deuter-aircontact-pro-85-10/"
+  variants:
+  - Deuter Aircontact Pro
+- name: Osprey Sopris 25
+  url: "/batohy/osprey-sopris-25/"
+  variants:
+  - Osprey Sopris

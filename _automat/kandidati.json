@@ -5110,12 +5110,20 @@
       "published_at": "",
       "detected_at": "2026-05-08T10:24:04.113974+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "neproslo_kontrolou",
       "model": "Lowe Alpine Sirac Plus 40",
       "rubrika": "batohy",
       "priorita": 3,
       "duvod": "Konkrétní trekový batoh, v rubrice batohy; řada Sirac není mezi recenzovanými.",
-      "trideno_at": "2026-10-19T16:03:22.708448+00:00"
+      "trideno_at": "2026-10-19T16:03:22.708448+00:00",
+      "pokus_at": "2026-12-08T06:09:00.769648+00:00",
+      "problemy": [
+        {
+          "tvrzeni": "Jeden se dvěma kamarády používal batoh AirZone na Caminu.",
+          "problem": "Detail o dvou kamarádech není v podkladech. Reddit příspěvek jen uvádí, že autor absolvoval Camino France s AirZone, nic o společnících ani o počtu lidí. Jde o nepodloženou zkušenost uživatele.",
+          "zavaznost": "vysoka"
+        }
+      ]
     },
     {
       "id": "9f83a51f2a950899",
@@ -6856,13 +6864,14 @@
       "published_at": "",
       "detected_at": "2026-05-22T11:44:30.095604+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Deuter Aircontact Pro 85+10",
       "rubrika": "batohy",
       "priorita": 4,
       "duvod": "Trekový batoh Deuter AirContact Pro, dosud nerecenzovaný model.",
       "trideno_at": "2026-10-19T16:04:12.596288+00:00",
-      "pokus_at": "2026-10-19T17:39:01.635454+00:00"
+      "pokus_at": "2026-12-08T06:03:17.884371+00:00",
+      "soubor": "_posts/batohy/2026-12-08-deuter-aircontact-pro-85-10.md"
     },
     {
       "id": "ea4208ae6f0480e4",
@@ -10170,12 +10179,14 @@
       "published_at": "",
       "detected_at": "2026-07-21T11:06:47.588868+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Osprey Sopris 25",
       "rubrika": "batohy",
       "priorita": 3,
       "duvod": "Batoh pro zimní aktivity/skialp, nový model sezóny 2025.",
-      "trideno_at": "2026-10-19T16:05:36.255059+00:00"
+      "trideno_at": "2026-10-19T16:05:36.255059+00:00",
+      "pokus_at": "2026-12-08T06:14:46.019261+00:00",
+      "soubor": "_posts/batohy/2026-12-08-osprey-sopris-25.md"
     },
     {
       "id": "c3ece271de7b8058",
@@ -10925,12 +10936,16 @@
       "published_at": "",
       "detected_at": "2026-08-06T11:21:47.473190+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "chyba",
       "model": "Salomon S/LAB Pulsar 4",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Závodní trailová bota Salomon, nový model, není v seznamu.",
-      "trideno_at": "2026-10-19T16:05:57.542956+00:00"
+      "trideno_at": "2026-10-19T16:05:57.542956+00:00",
+      "pokus_at": "2026-12-08T06:06:32.272932+00:00",
+      "problemy": [
+        "Odpověď uříznuta na max_tokens (recenze-kontrola)."
+      ]
     },
     {
       "id": "4570530b85dcfa89",
@@ -12201,12 +12216,13 @@
       "published_at": "",
       "detected_at": "2026-09-06T12:37:51.194739+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "chybi_obrazek",
       "model": "Lowa Skyterra",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Trailová běžecká bota, nová řada zajímavá pro čtenáře.",
-      "trideno_at": "2026-10-19T16:06:40.224903+00:00"
+      "trideno_at": "2026-10-19T16:06:40.224903+00:00",
+      "pokus_at": "2026-12-08T06:14:18.394892+00:00"
     },
     {
       "id": "8aee326b662b4da7",

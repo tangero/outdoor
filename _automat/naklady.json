@@ -76,6 +76,15 @@
         "novinka": 0.11128,
         "recenze-oprava": 0.55636
       }
+    },
+    "2026-W50": {
+      "usd": 1.11245,
+      "volani": 18,
+      "polozky": {
+        "recenze-psani": 0.47736,
+        "recenze-kontrola": 0.08591,
+        "recenze-oprava": 0.54918
+      }
     }
   }
 }
