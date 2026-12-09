@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-08T09:09:12.267565+00:00",
+  "last_run": "2026-12-09T09:10:54.466168+00:00",
   "sources": {
     "zpacks-news": {
       "last_check": "2026-04-23T18:48:07.145642+00:00",
@@ -273,7 +273,7 @@
       ]
     },
     "osprey": {
-      "last_check": "2026-12-08T09:09:09.812771+00:00",
+      "last_check": "2026-12-09T09:10:52.641570+00:00",
       "items": [
         {
           "url": "https://www.osprey.com/ca/en/stories/bike/celebration-of-cycling",
@@ -823,7 +823,7 @@
       ]
     },
     "gregory": {
-      "last_check": "2026-12-08T09:09:09.960512+00:00",
+      "last_check": "2026-12-09T09:10:52.782852+00:00",
       "items": [
         {
           "url": "https://eu.gregorypacks.com/uk-en/gregory-x-garmin.html",
@@ -1123,7 +1123,7 @@
       ]
     },
     "deuter": {
-      "last_check": "2026-12-08T09:09:10.113789+00:00",
+      "last_check": "2026-12-09T09:10:52.891274+00:00",
       "items": [
         {
           "url": "https://pimcore.deuter.com/deuter-master/en/backpacks/trail",
@@ -1453,7 +1453,7 @@
       ]
     },
     "lowe-alpine": {
-      "last_check": "2026-12-08T09:09:10.266134+00:00",
+      "last_check": "2026-12-09T09:10:53.015539+00:00",
       "items": [
         {
           "url": "https://lowealpine.com/us/",
@@ -1688,7 +1688,7 @@
       ]
     },
     "black-diamond": {
-      "last_check": "2026-12-08T09:08:25.241052+00:00",
+      "last_check": "2026-12-09T09:10:10.753684+00:00",
       "items": [
         {
           "url": "https://www.blackdiamondequipment.com/products/street-creek-28-backpack-limited-edition",
@@ -2288,7 +2288,7 @@
       ]
     },
     "bach": {
-      "last_check": "2026-12-08T09:09:10.417145+00:00",
+      "last_check": "2026-12-09T09:10:53.155024+00:00",
       "items": [
         {
           "url": "https://www.bachpacks.com/",
@@ -2308,7 +2308,7 @@
       ]
     },
     "salomon": {
-      "last_check": "2026-12-08T09:09:10.573516+00:00",
+      "last_check": "2026-12-09T09:10:53.285805+00:00",
       "items": [
         {
           "url": "https://ph.salomon.com/products/xt-4-og-bodega",
@@ -2693,7 +2693,7 @@
       ]
     },
     "la-sportiva": {
-      "last_check": "2026-12-08T09:09:10.716319+00:00",
+      "last_check": "2026-12-09T09:10:53.398535+00:00",
       "items": [
         {
           "url": "https://www.lasportiva.com/en/stores/la-sportiva-store-kalymnos",
@@ -2878,7 +2878,7 @@
       ]
     },
     "scarpa": {
-      "last_check": "2026-12-08T09:08:43.073505+00:00",
+      "last_check": "2026-12-09T09:10:27.848707+00:00",
       "items": [
         {
           "url": "https://www.scarpa.com/products/veloce-v-lv-built-for-training-low-volume-70117-000-1",
@@ -3513,7 +3513,7 @@
       ]
     },
     "mammut": {
-      "last_check": "2026-12-08T09:09:10.887986+00:00",
+      "last_check": "2026-12-09T09:10:53.510743+00:00",
       "items": [
         {
           "url": "https://www.mammut.com/us/en/stories-guides/otro-with-sybille-blanjean-and-liam-rivera",
@@ -3868,7 +3868,7 @@
       ]
     },
     "lowa": {
-      "last_check": "2026-12-08T09:09:11.116440+00:00",
+      "last_check": "2026-12-09T09:10:53.627668+00:00",
       "items": [
         {
           "url": "https://us.lowa.com/blogs/adventures/two-left-feet-on-mexicos-highest-peak",
@@ -4088,7 +4088,7 @@
       ]
     },
     "tecnica": {
-      "last_check": "2026-12-08T09:09:11.266064+00:00",
+      "last_check": "2026-12-09T09:10:53.743097+00:00",
       "items": [
         {
           "url": "https://www.blizzard-tecnica.com/global/en/collection/women/shoes/agate",
@@ -4248,7 +4248,7 @@
       ]
     },
     "garmont": {
-      "last_check": "2026-12-08T09:08:27.242967+00:00",
+      "last_check": "2026-12-09T09:10:12.554323+00:00",
       "items": [
         {
           "url": "https://www.garmont.com/products/t8-extreme-evo-gtx-wide-coyote-002784",
@@ -4648,7 +4648,7 @@
       ]
     },
     "dynafit": {
-      "last_check": "2026-12-08T09:09:11.435164+00:00",
+      "last_check": "2026-12-09T09:10:53.866462+00:00",
       "items": [
         {
           "url": "https://www.dynafit.com/blacklight-carbon-pro-binding-interview",
@@ -4773,7 +4773,7 @@
       ]
     },
     "keen": {
-      "last_check": "2026-12-08T09:08:39.098706+00:00",
+      "last_check": "2026-12-09T09:10:24.090154+00:00",
       "items": [
         {
           "url": "https://www.keenfootwear.com/products/womens-newport-slide-drizzle-english-lavender",
@@ -5933,7 +5933,7 @@
       ]
     },
     "hoka": {
-      "last_check": "2026-12-08T09:09:11.602660+00:00",
+      "last_check": "2026-12-09T09:10:53.970917+00:00",
       "items": [
         {
           "url": "https://www.hoka.com/en/us/black-friday-cyber-monday/?LSNSUBSITE=LSNSUBSITE&ranEAID=t*64622QPuc&ranMID=43729&ranSiteID=t.64622QPuc-OYxcUDWKpSJyX5GbcxnEbA",
@@ -6123,7 +6123,7 @@
       ]
     },
     "merrell": {
-      "last_check": "2026-12-08T09:09:11.742987+00:00",
+      "last_check": "2026-12-09T09:10:54.107745+00:00",
       "items": [
         {
           "url": "https://www.merrell.com/US/en/early-holiday-sale/?clickref=1011lDNe3pEx",
@@ -6288,7 +6288,7 @@
       ]
     },
     "inov-8": {
-      "last_check": "2026-12-08T09:09:11.930820+00:00",
+      "last_check": "2026-12-09T09:10:54.240137+00:00",
       "items": [
         {
           "url": "https://www.inov-8.com/us/roclite-g-275-womens-trail-running-shoes?colours=867",
@@ -6408,7 +6408,7 @@
       ]
     },
     "therm-a-rest": {
-      "last_check": "2026-12-08T09:08:52.286004+00:00",
+      "last_check": "2026-12-09T09:10:36.200266+00:00",
       "items": [
         {
           "url": "https://www.thermarest.com/products/lightning-tails",
@@ -6628,7 +6628,7 @@
       ]
     },
     "sea-to-summit": {
-      "last_check": "2026-12-08T09:08:48.430770+00:00",
+      "last_check": "2026-12-09T09:10:32.453697+00:00",
       "items": [
         {
           "url": "https://seatosummit.com/products/ultra-sil-dry-bag",
@@ -7158,7 +7158,7 @@
       ]
     },
     "klymit": {
-      "last_check": "2026-12-08T09:09:12.113180+00:00",
+      "last_check": "2026-12-09T09:10:54.359994+00:00",
       "items": [
         {
           "url": "https://klymit.com/blogs/gift-guides/holiday",
@@ -7348,7 +7348,7 @@
       ]
     },
     "pajak": {
-      "last_check": "2026-12-08T09:09:12.267525+00:00",
+      "last_check": "2026-12-09T09:10:54.466130+00:00",
       "items": [
         {
           "url": "https://pajaksport.com/11-outerwear/",
@@ -7693,7 +7693,7 @@
       ]
     },
     "big-agnes": {
-      "last_check": "2026-12-08T09:08:55.873971+00:00",
+      "last_check": "2026-12-09T09:10:39.623949+00:00",
       "items": [
         {
           "url": "https://bigagnes.com/products/wz-unisex-jacket",
@@ -7838,7 +7838,7 @@
       ]
     },
     "nemo": {
-      "last_check": "2026-12-08T09:08:57.868011+00:00",
+      "last_check": "2026-12-09T09:10:41.429449+00:00",
       "items": [
         {
           "url": "https://nemoequipment.com/products/vantage-26-liter-endless-promise-backpack-2025",
@@ -7868,7 +7868,7 @@
       ]
     },
     "hyperlite-mountain-gear": {
-      "last_check": "2026-12-08T09:08:59.833369+00:00",
+      "last_check": "2026-12-09T09:10:43.240600+00:00",
       "items": [
         {
           "url": "https://www.hyperlitemountaingear.com/products/unbound-removable-hip-belt",
@@ -7888,8 +7888,18 @@
       ]
     },
     "zpacks": {
-      "last_check": "2026-12-08T09:09:07.424237+00:00",
+      "last_check": "2026-12-09T09:10:50.379060+00:00",
       "items": [
+        {
+          "url": "https://zpacks.com/products/clearance-womens-vertice-rain-jacket-azure-blue-extra-small",
+          "hash": "32f9353d6e87fd16",
+          "detected_at": "2026-12-09T09:10:50.378462+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/clearance-womens-vertice-rain-jacket-azure-blue-small",
+          "hash": "69f874d451a2e23f",
+          "detected_at": "2026-12-09T09:10:50.378942+00:00"
+        },
         {
           "url": "https://zpacks.com/products/glacial-gear-x-zpacks-merino-towels",
           "hash": "945025a82d5dfe53",
@@ -8158,8 +8168,38 @@
       ]
     },
     "gossamer-gear": {
-      "last_check": "2026-12-08T09:09:09.656842+00:00",
+      "last_check": "2026-12-09T09:10:52.523938+00:00",
       "items": [
+        {
+          "url": "https://www.gossamergear.com/products/the-crotch-pot",
+          "hash": "f4daeb8b0862ac58",
+          "detected_at": "2026-12-09T09:10:52.523748+00:00"
+        },
+        {
+          "url": "https://www.gossamergear.com/products/tyvek-tote",
+          "hash": "520e61f2a354334b",
+          "detected_at": "2026-12-09T09:10:52.523795+00:00"
+        },
+        {
+          "url": "https://www.gossamergear.com/products/stake-bag",
+          "hash": "82abee3b1d33a985",
+          "detected_at": "2026-12-09T09:10:52.523872+00:00"
+        },
+        {
+          "url": "https://www.gossamergear.com/products/potpocket",
+          "hash": "fae598798f9c260e",
+          "detected_at": "2026-12-09T09:10:52.523888+00:00"
+        },
+        {
+          "url": "https://www.gossamergear.com/products/snack-sack",
+          "hash": "0c1ce49d62d00d0f",
+          "detected_at": "2026-12-09T09:10:52.523903+00:00"
+        },
+        {
+          "url": "https://www.gossamergear.com/products/storage-sacks",
+          "hash": "8d7223ee167e1d9b",
+          "detected_at": "2026-12-09T09:10:52.523918+00:00"
+        },
         {
           "url": "https://www.gossamergear.com/products/the-one-trekking-pole-bundle",
           "hash": "77b75078b51f3aa0",

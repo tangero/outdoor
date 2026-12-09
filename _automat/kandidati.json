@@ -31796,6 +31796,300 @@
       "trideno_at": "2026-12-08T09:09:18.009148+00:00",
       "novinka": "_novinky/2026-12-08-keen-newport-slide.md",
       "novinka_at": "2026-12-08T09:09:37.255329+00:00"
+    },
+    {
+      "id": "32f9353d6e87fd16",
+      "url": "https://zpacks.com/products/clearance-womens-vertice-rain-jacket-azure-blue-extra-small",
+      "title": "Clearance Women's Vertice Rain Jacket - Azure Blue - Extra Small",
+      "brand": "Zpacks",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Please make sure to read our  Bargain Item Policy  before purchasing any bargain bin items. \n Brand-new Zpacks Vertice Rain Jacket from our previous-season design, now available at a special clearance price. Limited quantities available while supply lasts! \n Click here to see the Updated Version .",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0004/4652/9572/files/zpacks-vertice-rain-jacket-mens-blue.jpg?v=1726768759",
+      "published_at": "2026-12-08T09:28:42-05:00",
+      "detected_at": "2026-12-09T09:10:50.378934+00:00",
+      "data": {
+        "vendor": "Zpacks",
+        "product_type": "",
+        "tags": [
+          "all-bargains",
+          "clothing-bargains",
+          "criteo-exclude",
+          "dummy"
+        ],
+        "grams": [
+          144
+        ],
+        "price_range": [
+          269.0,
+          269.0
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Oblečení (bunda), mimo rubriky batohy, boty a karimatky.",
+      "trideno_at": "2026-12-09T09:11:00.245635+00:00"
+    },
+    {
+      "id": "69f874d451a2e23f",
+      "url": "https://zpacks.com/products/clearance-womens-vertice-rain-jacket-azure-blue-small",
+      "title": "Clearance Women's Vertice Rain Jacket - Azure Blue - Small",
+      "brand": "Zpacks",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Please make sure to read our  Bargain Item Policy  before purchasing any bargain bin items. \n Brand-new Zpacks Vertice Rain Jacket from our previous-season design, now available at a special clearance price. Limited quantities available while supply lasts! \n Click here to see the Updated Version .",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0004/4652/9572/files/zpacks-vertice-rain-jacket-mens-blue.jpg?v=1726768759",
+      "published_at": "2026-12-08T09:26:37-05:00",
+      "detected_at": "2026-12-09T09:10:50.379047+00:00",
+      "data": {
+        "vendor": "Zpacks",
+        "product_type": "",
+        "tags": [
+          "all-bargains",
+          "clothing-bargains",
+          "criteo-exclude",
+          "dummy"
+        ],
+        "grams": [
+          152
+        ],
+        "price_range": [
+          269.0,
+          269.0
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Oblečení (bunda), mimo rubriky batohy, boty a karimatky.",
+      "trideno_at": "2026-12-09T09:11:00.245671+00:00"
+    },
+    {
+      "id": "f4daeb8b0862ac58",
+      "url": "https://www.gossamergear.com/products/the-crotch-pot",
+      "title": "The Crotch Pot",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "A 16 g fuel-free cooking pouch that clips to your belt loops and uses your body heat to rehydrate dinner on the move.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/Tyvek_Crotch_Pocket.jpg?v=1796758218",
+      "published_at": "2026-12-08T15:40:11-06:00",
+      "detected_at": "2026-12-09T09:10:52.523790+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Cooking + Hydration",
+        "tags": [
+          "Accessories",
+          "activity:backpacking",
+          "activity:thru-hiking",
+          "cooking",
+          "gvp",
+          "spo-disabled",
+          "tyvek"
+        ],
+        "grams": [
+          28
+        ],
+        "price_range": [
+          19.0,
+          19.0
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Doplněk na vaření, není batoh, bota ani karimatka.",
+      "trideno_at": "2026-12-09T09:11:00.245679+00:00"
+    },
+    {
+      "id": "520e61f2a354334b",
+      "url": "https://www.gossamergear.com/products/tyvek-tote",
+      "title": "Reusable Tote Bag",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "A packable Tyvek tote that works as a puffy sack on trail and your resupply bag in town.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/Tyvek_Tote_Front_V2.jpg?v=1796758218",
+      "published_at": "2026-12-08T15:36:13-06:00",
+      "detected_at": "2026-12-09T09:10:52.523867+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "",
+        "tags": [
+          "tyvek"
+        ],
+        "grams": [],
+        "price_range": [
+          20.0,
+          20.0
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Taška/tote bag, nejde o turistický batoh; doplněk.",
+      "trideno_at": "2026-12-09T09:11:00.245685+00:00"
+    },
+    {
+      "id": "82abee3b1d33a985",
+      "url": "https://www.gossamergear.com/products/stake-bag",
+      "title": "Stake Bag",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "A 6 g Tyvek pouch with a reinforced bottom that keeps dirty stakes contained and the rest of your pack clean.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/Tyvek_Tent_Stake_Bag_Front.jpg?v=1796758218",
+      "published_at": "2026-12-08T15:36:12-06:00",
+      "detected_at": "2026-12-09T09:10:52.523885+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "accessories",
+        "tags": [
+          "Accessories",
+          "activity:backpacking",
+          "shelter accessory",
+          "tyvek"
+        ],
+        "grams": [
+          11
+        ],
+        "price_range": [
+          10.0,
+          10.0
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Doplněk (pytlík na kolíky), mimo rubriky.",
+      "trideno_at": "2026-12-09T09:11:00.245691+00:00"
+    },
+    {
+      "id": "fae598798f9c260e",
+      "url": "https://www.gossamergear.com/products/potpocket",
+      "title": "PotPocket",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "An insulated sleeve that turns a hot pot into a bowl you can hold. Eat straight from the pot while dinner stays warm.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/Tyvek_Pot_Pocket_Large_Closed.jpg?v=1796758218",
+      "published_at": "2026-12-08T15:36:11-06:00",
+      "detected_at": "2026-12-09T09:10:52.523900+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Cooking + Hydration",
+        "tags": [
+          "Accessories",
+          "activity:backpacking",
+          "activity:thru-hiking",
+          "cooking",
+          "hydration",
+          "tyvek"
+        ],
+        "grams": [
+          32,
+          41
+        ],
+        "price_range": [
+          25.0,
+          30.0
+        ],
+        "variants": 2
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Doplněk na vaření, mimo rubriky.",
+      "trideno_at": "2026-12-09T09:11:00.245697+00:00"
+    },
+    {
+      "id": "0c1ce49d62d00d0f",
+      "url": "https://www.gossamergear.com/products/snack-sack",
+      "title": "Snack Sack",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "A stand-up, roll-top food bag that holds days of trail snacks and keeps them dry between towns.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/Tyvek_Snack_Sack_Rolled_Front.jpg?v=1796758218",
+      "published_at": "2026-12-08T15:36:10-06:00",
+      "detected_at": "2026-12-09T09:10:52.523915+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Backpack Accessory",
+        "tags": [
+          "Accessories",
+          "activity:day-hiking",
+          "activity:fast-packing",
+          "cooking",
+          "tyvek"
+        ],
+        "grams": [
+          61
+        ],
+        "price_range": [
+          25.0,
+          25.0
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Obal na jídlo, doplněk, nejde o batoh.",
+      "trideno_at": "2026-12-09T09:11:00.245703+00:00"
+    },
+    {
+      "id": "8d7223ee167e1d9b",
+      "url": "https://www.gossamergear.com/products/storage-sacks",
+      "title": "Storage Sacks",
+      "brand": "Gossamer Gear",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Zippered Tyvek sacks that give your small stuff a home. Two sizes, reflective pulls, and a smooth interior that makes packing a breeze.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/1300/6549/files/Tyvek_Ditty_Bags_Small_and_Large_80f8b4ef-5f4c-4687-aba7-30e805e16182.jpg?v=1796758218",
+      "published_at": "2026-12-08T15:36:09-06:00",
+      "detected_at": "2026-12-09T09:10:52.523932+00:00",
+      "data": {
+        "vendor": "Gossamer Gear",
+        "product_type": "Backpack Accessory",
+        "tags": [
+          "Accessories",
+          "activity:backpacking",
+          "activity:thru-hiking",
+          "pack accessories",
+          "spo-disabled",
+          "storage",
+          "tyvek"
+        ],
+        "grams": [
+          22,
+          26
+        ],
+        "price_range": [
+          13.0,
+          16.0
+        ],
+        "variants": 2
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Úložné vaky (doplněk do batohu), nejde o batoh.",
+      "trideno_at": "2026-12-09T09:11:00.245713+00:00"
     }
   ]
 }
