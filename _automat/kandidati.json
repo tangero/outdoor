@@ -32090,6 +32090,175 @@
       "priorita": 1,
       "duvod": "Úložné vaky (doplněk do batohu), nejde o batoh.",
       "trideno_at": "2026-12-09T09:11:00.245713+00:00"
+    },
+    {
+      "id": "f0256a18a498b24f",
+      "url": "https://www.blackdiamondequipment.com/products/spotlight-bivy",
+      "title": "Spotlight Bivy",
+      "brand": "Black Diamond",
+      "strategy": "shopify",
+      "category_hint": "stany",
+      "snippet": "The Black Diamond Spotlight bivy is designed for the gram-counting minimalist who values some added comfort, with a single DAC Featherlite® pole providing extra room over the head and shoulders. It has a large zippered entry and a large mesh panel with an awning for excellent ventilation.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/810213_3012_SPOTLIGHT_BIVY_WASABI_01.jpg?v=1742402177",
+      "published_at": "2026-12-09T10:44:13-07:00",
+      "detected_at": "2026-12-10T09:09:35.024494+00:00",
+      "data": {
+        "vendor": "Black Diamond",
+        "product_type": "Bivy Sacks",
+        "tags": [
+          "equipment"
+        ],
+        "grams": [
+          750
+        ],
+        "price_range": [
+          139.99,
+          139.99
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Bivakovací pytel (bivy sack), nepatří do rubrik batohy, boty ani karimatky.",
+      "trideno_at": "2026-12-10T09:10:25.483025+00:00"
+    },
+    {
+      "id": "0b69b20c39efbaa3",
+      "url": "https://www.blackdiamondequipment.com/products/storm-500-r-rechargeable-headlamp",
+      "title": "Storm 500-R Headlamp",
+      "brand": "Black Diamond",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "The Storm 500 is engineered for epics in all conditions, featuring a robust waterproof / dustproof housing and 500 lumens of bright light.\n Powered by our BD 2400 Li-ion battery that’s charged by a micro USB, the Storm 500 R also features a sustainably made elastic headband with Repreve recycled textiles. The compact body is ergonomic, and the updated user interface includes a secondary switch for easy mode selection. In addition, the updated optical efficiency not only provides brighter light, but also saves battery life that you can now easily track with a six-setting, three-LED battery meter. The Storm 500 R also has three different colored night vision modes and peripheral white lighting for close-range activities like carefully re-racking for the final summit pitch in the dark. The headlamp has our Brightness Memory feature, which allows you to turn the light on and off at a chosen brightness without reverting back to the default, full power setting. The Storm 500 R's PowerTap Technology enables you to quickly and easily access maximum brightness with the touch of a finger.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/620675_4004_Storm_500_R_Headlamp_Azul_01.jpg?v=1742402184",
+      "published_at": "2026-12-09T10:42:31-07:00",
+      "detected_at": "2026-12-10T09:09:35.024689+00:00",
+      "data": {
+        "vendor": "Black Diamond",
+        "product_type": "Headlamps",
+        "tags": [
+          "equipment",
+          "past-season",
+          "Trail Collection"
+        ],
+        "grams": [
+          145
+        ],
+        "price_range": [
+          53.97,
+          53.97
+        ],
+        "variants": 1
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Čelovka, doplněk mimo rubriky.",
+      "trideno_at": "2026-12-10T09:10:25.483071+00:00"
+    },
+    {
+      "id": "98e960a65098f59e",
+      "url": "https://www.blackdiamondequipment.com/products/mens-fineline-stretch-shell-past-season",
+      "title": "Men's Fineline Stretch Shell - Past Season",
+      "brand": "Black Diamond",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Alpine squalls or urban downpours, the Fineline Stretch Rain Shell can handle it all.\n Featuring our BD.dry™ waterproof/breathable/windproof solution, which is engineered to shield you from whatever the weather holds, the Fineline is a fully featured rain shell. With DWR sealed pit zip vents, two zippered hand pockets and a waterproof center front zipper, the Fineline comes prepared for the wettest conditions but quickly adapts for moderate weather. The Fineline's underarm gussets and ultra-stretchy fabric add mobility and durability, while the climbing-helmet-compatible hood makes it perfect for on-route escapades when inclement weather rolls in. The Fineline also has an adjustable hem and cuffs for dialing in the fit, and when the sun comes out, the shell stows into the right-hand pocket and clips to a harness or bag with a carabiner clip loop.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/745038_6044_Men_s_Fineline_Stretch_Shell_Burnt_Sienna_01.jpg?v=1775164588",
+      "published_at": "2026-12-09T10:40:52-07:00",
+      "detected_at": "2026-12-10T09:09:35.024827+00:00",
+      "data": {
+        "vendor": "Black Diamond",
+        "product_type": "Shells",
+        "tags": [
+          "Men's-Tops-Regular",
+          "no-restock",
+          "past-season",
+          "YGroup_MFinelineShell"
+        ],
+        "grams": [
+          300,
+          310,
+          320,
+          330
+        ],
+        "price_range": [
+          49.99,
+          49.99
+        ],
+        "variants": 14
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Oblečení (pláštěnka), mimo rubriky, navíc prodejní sezóna minulá.",
+      "trideno_at": "2026-12-10T09:10:25.483086+00:00"
+    },
+    {
+      "id": "63b9bb6d8bef4505",
+      "url": "https://www.blackdiamondequipment.com/products/tech-pom-beanie",
+      "title": "Tech Pom Beanie",
+      "brand": "Black Diamond",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "The Tech Pom serves up warmth, style, and comfort whenever there’s a chill.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/721043_9727_Tech_Pom_Beanie_Black-Pine_Smoke-Midnight_Blue_01.jpg?v=1752269532",
+      "published_at": "2026-12-09T10:40:33-07:00",
+      "detected_at": "2026-12-10T09:09:35.024914+00:00",
+      "data": {
+        "vendor": "Black Diamond",
+        "product_type": "Beanies",
+        "tags": [],
+        "grams": [
+          132
+        ],
+        "price_range": [
+          19.99,
+          19.99
+        ],
+        "variants": 2
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Čepice, oblečení mimo rubriky.",
+      "trideno_at": "2026-12-10T09:10:25.483098+00:00"
+    },
+    {
+      "id": "608ca9827bd6f7f6",
+      "url": "https://zpacks.com/products/zpacks-foldable-trail-hat-5-panel",
+      "title": "Zpacks Foldable Trail Hat - 5 Panel",
+      "brand": "Zpacks",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "",
+      "thumbnail": "",
+      "published_at": "2026-12-09T10:59:03-05:00",
+      "detected_at": "2026-12-10T09:10:16.269821+00:00",
+      "data": {
+        "vendor": "Zpacks",
+        "product_type": "",
+        "tags": [
+          "dummy"
+        ],
+        "grams": [],
+        "price_range": [
+          29.95,
+          29.95
+        ],
+        "variants": 4
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Klobouk, oblečení mimo rubriky; označen jako dummy.",
+      "trideno_at": "2026-12-10T09:10:25.483109+00:00"
     }
   ]
 }
