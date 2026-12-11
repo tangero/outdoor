@@ -577,3 +577,7 @@
   url: "/batohy/osprey-sopris-25/"
   variants:
   - Osprey Sopris
+- name: Lowe Alpine AirZone Ultra ND26
+  url: "/batohy/lowe-alpine-airzone-ultra-nd26/"
+  variants:
+  - Lowe Alpine AirZone Ultra ND

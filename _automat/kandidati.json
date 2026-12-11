@@ -5632,12 +5632,14 @@
       "published_at": "",
       "detected_at": "2026-05-11T12:10:26.372840+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Lowe Alpine AirZone Ultra ND26",
       "rubrika": "batohy",
       "priorita": 3,
       "duvod": "Konkrétní turistický batoh, řada AirZone Ultra zatím nerecenzovaná.",
-      "trideno_at": "2026-10-19T16:03:37.282741+00:00"
+      "trideno_at": "2026-10-19T16:03:37.282741+00:00",
+      "pokus_at": "2026-12-11T06:09:17.148038+00:00",
+      "soubor": "_posts/batohy/2026-12-11-lowe-alpine-airzone-ultra-nd26.md"
     },
     {
       "id": "1bd9f4c566dbd368",
@@ -6752,7 +6754,7 @@
       "priorita": 3,
       "duvod": "Nafukovací karimatka Sea to Summit, nebyla dosud recenzována.",
       "trideno_at": "2026-10-19T16:04:03.413094+00:00",
-      "pokus_at": "2026-11-24T06:09:08.621959+00:00"
+      "pokus_at": "2026-12-11T06:04:15.299493+00:00"
     },
     {
       "id": "21f5a76e368edbd3",
@@ -15346,14 +15348,22 @@
         ],
         "variants": 15
       },
-      "status": "vhodny",
+      "status": "neproslo_kontrolou",
       "model": "Garmont Akron GTX",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Technická turistická bota pro denní túry, novinka FW26.",
       "trideno_at": "2026-10-19T05:00:34.996936+00:00",
       "novinka": "_novinky/2026-10-23-garmont-akron-gtx.md",
-      "novinka_at": "2026-10-23T14:05:38.524953+00:00"
+      "novinka_at": "2026-10-23T14:05:38.524953+00:00",
+      "pokus_at": "2026-12-11T06:04:52.433461+00:00",
+      "problemy": [
+        {
+          "tvrzeni": "Většina nezávislých podkladů navíc popisuje vyšší verzi Akron Mid GTX, takže ji u nízké verze berte jako přibližné vodítko, ne jako přímý test.",
+          "problem": "Tvrzení o většině nezávislých podkladů nemá oporu. Z nezávislých zdrojů se Mid popisuje v Rock Point a v Snowleaderu, nízkou verzi popisují Sportfits a Campz a 4Actionsport popisuje obě verze. Podíl Mid tedy většinu netvoří.",
+          "zavaznost": "vysoka"
+        }
+      ]
     },
     {
       "id": "2810e2478d5c1246",
