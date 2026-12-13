@@ -33470,7 +33470,8 @@
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Ultra trailová běžecká bota, nerecenzovaná.",
-      "trideno_at": "2026-12-12T09:08:27.729178+00:00"
+      "trideno_at": "2026-12-12T09:08:27.729178+00:00",
+      "novinka": "chybi_obrazek"
     },
     {
       "id": "363e46056dd0bf37",
@@ -33645,6 +33646,333 @@
       "duvod": "Spíš městská bota s univerzálním použitím, maximálně priorita 2.",
       "trideno_at": "2026-12-12T09:08:27.729339+00:00",
       "novinka": "chybi_obrazek"
+    },
+    {
+      "id": "1b8dbbf6c899a42d",
+      "url": "https://bigagnes.com/products/compression-stuff-sack",
+      "title": "Compression Stuff Sack",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Whether backpacking or traveling, compressing gear in a water resistant stuff sack is key to preserving valuable pack space. Our Compression Stuff Sacks offer serious compression with an easy to configure lid and straps, and a ladder-lock webbing system that allows for seriously secure scrunch. Top that off with a smooth recycled nylon ripstop exterior that makes stuffing in with other gear a breeze, and you have the ideal backpacking stuff sack!",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/CompressionStuffSack10L_2.png?v=1779223959",
+      "published_at": "2026-12-11T12:08:57-07:00",
+      "detected_at": "2026-12-13T09:08:29.135667+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "ACCESSORIES",
+        "tags": [],
+        "grams": [
+          100,
+          109,
+          132
+        ],
+        "price_range": [
+          29.96,
+          37.46
+        ],
+        "variants": 3
+      },
+      "status": "novy"
+    },
+    {
+      "id": "70d363bdab91d6d2",
+      "url": "https://bigagnes.com/products/ws-anthracite-20",
+      "title": "Women's Anthracite 20°",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Our Women's Anthracite 20° traditional mummy-style sleeping bag is designed to be taken anywhere and provide rest after a long day outside. Stay cozy with FireLine™ Pro Eco recycled synthetic insulation and stay dry with recycled shell and lining fabrics featuring a moisture repellent coating without intentionally added PFAS. Lightweight enough to stuff in your pack for summer backpacking but comfortable enough for backyard campouts with the kids, this bag is so versatile and comfortable you’ll want to take it on every outing!",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/products/WsGreystone1_ca423228-7106-4771-aee8-0df52308833d.png?v=1779223779",
+      "published_at": "2026-12-11T12:08:33-07:00",
+      "detected_at": "2026-12-13T09:08:29.135933+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "BAGS",
+        "tags": [
+          "AltText.ai",
+          "recommended-sunbeam-15",
+          "recommended-womens-sidewinder-sl-20",
+          "recommended-ws-greystone-20",
+          "recommended-ws-torchlight-20",
+          "related-boundary-deluxe-insulated",
+          "related-divide-insulated"
+        ],
+        "grams": [
+          1451,
+          1633
+        ],
+        "price_range": [
+          111.96,
+          111.96
+        ],
+        "variants": 2
+      },
+      "status": "novy"
+    },
+    {
+      "id": "83b69969a11f077e",
+      "url": "https://bigagnes.com/products/accessory-backpacking-tarp-poles",
+      "title": "Accessory Backpacking Tarp Poles",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Multi-use adjustable tent poles compatible with our Copper Spur HV UL models for Awning Mode setup, as well as many other tarps and tents. Perfect for supporting your shelter, or using the awning-style doors on your freestanding tent!",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/products/Accessory-Backpacking-Tarp-Poles-01.png?v=1783631764",
+      "published_at": "2026-12-11T12:07:55-07:00",
+      "detected_at": "2026-12-13T09:08:29.135990+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "ACCESSORIES",
+        "tags": [],
+        "grams": [
+          186
+        ],
+        "price_range": [
+          69.95,
+          69.95
+        ],
+        "variants": 1
+      },
+      "status": "novy"
+    },
+    {
+      "id": "9e0b6877561e472e",
+      "url": "https://www.osprey.com/thrulitetm-pro-20-hiking-backpack",
+      "title": "Osprey ThrULite™ Pro 20 Ultralight Backpack - Hiking",
+      "brand": "Osprey",
+      "strategy": "exa",
+      "category_hint": "batohy",
+      "snippet": "Osprey ThrULite™ Pro 20 Ultralight Backpack - Hiking\n\n# ThrULite™ Pro 20 Hiking Backpack \n\nNew\n\nBuilt for fast, minimalist hikes, this ultralight pack features a unique SpeedRoll one motion closure, vest inspired harness, fixed torso and a close-to-body AirScape backpanel.\n\nBuilt for fast, minimalist hikes, this ultralight pack features a unique SpeedRoll one motion closure, vest inspired harness, fixed torso and a close-to-body AirScape backpanel.\n\n Ultralight Hiking | Unisex Fit \n\n As low as Current Price $150.00 \n\nLighter, faster, farther—this ultralight hiking backpack is optimized for efficiency and stability on summit scrambles and big days when every gram counts. Built with NanoFly™ performance fabrics and a ventilated vest-style harness for a body-hugging fit. Stash gear quickly in external storage, or use the SpeedRoll closure to cinch the rolltop and compress the main compartment in one motion.\n\n## Features \n\n- SpeedRoll closure cinches the rolltop and compresses the main compartment in one motion\n- Breathable, vest-style harness distributes weight for comfort and stability\n- Vest pockets hold two 500 mL soft flasks (sold separately) or a 700 mL sports bottle, fuel and essentials\n- Oversized front shove-it pocket provides quick-access storage\n- Lower lash points offer external storage for a sleeping pad or gear\n- Dual tuck-away loops on front panel work with upper side capture loops to secure trekking poles or ice axe\n- Cord cinch side compression keeps load close t",
+      "thumbnail": "",
+      "published_at": "2026-12-12T01:35:39.000Z",
+      "detected_at": "2026-12-13T09:08:42.452770+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "bb29749a3083fcd0",
+      "url": "https://www.osprey.com/sojourn-portertm-30l-travel-pack",
+      "title": "Osprey Sojourn Porter™ Travel Pack 30L - Carry-On Backpack",
+      "brand": "Osprey",
+      "strategy": "exa",
+      "category_hint": "batohy",
+      "snippet": "Osprey Sojourn Porter™ Travel Pack 30L - Carry-On Backpack\n\n# Sojourn Porter™ 30L Travel Pack \n\nNew\n\n Travel | Carry-On | Unisex Fit \n\n As low as Current Price $175.00 \n\n Look good, feel good, travel smart. This 30-liter carry-on travel backpack combines comfortable carry, built-in organization and a massive, duffel-style opening. A separate laptop compartment and 3-1-1 pocket simplify access at security or on-the-go, and this travel bag meets international airline carry-on size rules. It's built for a lifetime of travel—and backed by our All Mighty Guarantee™. \n\n## Features \n\n- Reliable travel pack with large, duffel-style opening\n- Meets most international airline carry-on size requirements\n- Iconic dual strap WingJacket™ compression with padded sidewalls secures and protects gear\n- Separate external-access laptop compartment keeps computer handy\n- Quick-draw 3-1-1 pocket simplifies access at security or on-the-go\n- Zip pocket with key clip secures small valuables\n- Front shove-it pocket stashes a layer or water bottle\n- Padded hipbelt and padded, shaped harness with sternum strap and load lifters deliver category-leading carry quality\n- Cushioned, ergonomic AirScape™ backpanel provides all-day comfort\n- Harness and hipbelt stow away for streamlined, strap-free travel\n- Interior mesh and liner pockets offer simple organization\n- Internal compression strap secures contents\n- Padded top and side grab handles for easy lifting\n\n Warning: This product can expose you to chemicals",
+      "thumbnail": "",
+      "published_at": "2026-12-10T22:58:54.000Z",
+      "detected_at": "2026-12-13T09:08:42.452810+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "7f91a0bdda4b5f3a",
+      "url": "https://www.deuter.com/int-en/futura-pro-40/4046051185484",
+      "title": "Futura Pro 40",
+      "brand": "Deuter",
+      "strategy": "exa",
+      "category_hint": "batohy",
+      "snippet": "# Futura Pro 40\nBrand: deuter\nCategory: Backpacks > Hiking backpacks\n\n## Pricing & Reviews\nPrice: 285.6 EUR.\nAvailability: Out of stock.\nCondition: New.\n\n## Details\nModel: 3401526. UPC: 4046051185484\n\n## Description\nThis backpack for longer multi-day hikes comes with our Aircomfort back system featuring our innovative VariClick 5-stage adjustable back length. Shoulder straps anchored directly to the frame deliver improved load transfer, while the padded hip fins distribute the weight evenly. Soft mesh extends down the full length of the back for maximum ventilation performance and a wrapping fit. VariClick settings Size Back length (cm) S 42–46 S/M 44.5–48.5 M 47–51 M/L 49.5–53.5 L 52–56",
+      "thumbnail": "https://www.deuter.com/media/0f/a8/83/1772731248/futura-pro-40-5-black-3774682e0ea2af55cd673f4fe5d429fe.png?ts=1785333758",
+      "published_at": "2026-12-11T23:54:58.000Z",
+      "detected_at": "2026-12-13T09:08:42.831246+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "10a4e083eff2808f",
+      "url": "https://www.deuter.com/us-en/voyager-60-10-sl/4046051167169",
+      "title": "Voyager 60+10 SL",
+      "brand": "Deuter",
+      "strategy": "exa",
+      "category_hint": "batohy",
+      "snippet": "# Voyager 60+10 SL\nBrand: deuter\nCategory: Backpacks > Travel backpacks\n\n## Pricing & Reviews\nPrice: 386.75 USD.\nAvailability: Out of stock.\nCondition: New.\n\n## Details\nModel: 3513025. UPC: 4046051167169\n\n## Description\nThis cleverly designed travel backpack is equipped with the ergonomic Contact back system (with customizable back length adjustment) and a flexi spring steel frame to effectively distribute moderate to heavy loads, reducing strain on the back. Includes a day pack that can be worn on the front, clipped to the main pack's shoulder straps or used separately for day trips. And with a transport cover to protect it from knocks and scrapes during transit that doubles as a rain cover.",
+      "thumbnail": "https://www.deuter.com/media/1e/e9/23/1764626353/voyager-60-10-sl-0-black-3774685ae7b4e87979895ded1a96f92a.png?ts=1785230936",
+      "published_at": "2026-12-10T23:24:57.000Z",
+      "detected_at": "2026-12-13T09:08:42.831415+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "5d7862f87c99e3db",
+      "url": "https://www.deuter.com/us-en/futura-30-sl/4046051185279",
+      "title": "Futura 30 SL",
+      "brand": "Deuter",
+      "strategy": "exa",
+      "category_hint": "batohy",
+      "snippet": "# Futura 30 SL\nBrand: deuter\nCategory: Backpacks > Hiking backpacks\n\n## Pricing & Reviews\nPrice: 226.1 USD.\nAvailability: Out of stock.\nCondition: New.\n\n## Variants\n- Color: polar-bluejay / Size: M — 226.1 USD, out of stock, SKU 4046051185293, GTIN 4046051185293, https://www.deuter.com/us-en/futura-30-sl/4046051185293\n- Color: cassis-ashrose / Size: M — 226.1 USD, out of stock, SKU 4046051185286, GTIN 4046051185286, https://www.deuter.com/us-en/futura-30-sl/4046051185286\n\n## Details\nModel: 3400726. UPC: 4046051185279\n\n## Description\nDesigned for smaller physiques, this lightweight hiking backpack benefits from the Aircomfort back system with ActiveFit shoulder straps and hip fins with Pull-Forward adjustment for optimum load transfer, even weight distribution and effective ventilation. With multiple pockets and compartments to stash everything you need for longer day hikes and multi-day hikes, with easy access via a wide front opening, plus pole attachments and gear loops.",
+      "thumbnail": "https://www.deuter.com/media/a3/20/c6/1772729950/futura-30-sl-5-black-3774686895a221f8f28700794ccdba17.png?ts=1785231492",
+      "published_at": "2026-12-12T11:32:46.000Z",
+      "detected_at": "2026-12-13T09:08:42.831551+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "7dd0cacd14217017",
+      "url": "https://www.salomon.com/en-us/product/genesis-mid-gore-tex-li9250/L45409700",
+      "title": "GENESIS MID GORE TEX",
+      "brand": "Salomon",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# GENESIS MID GORE TEX\nBrand: Salomon\nCategory: Hiking & Outdoor Shoes > Hiking\n\n## Pricing & Reviews\nPrice: 210 USD.\nRated 4.2 from 8 reviews.\n\n## Variants\n- Color: Black / Dawn Pink / Lilac Ash — 210 USD, SKU L45409700, https://www.salomon.com/en-us/product/genesis-mid-gore-tex-li9250/L45409700\n- Color: Grisaille / Green Milieu / Nine Iron — 210 USD, SKU L45409800, https://www.salomon.com/en-us/product/genesis-mid-gore-tex-li9250/L45409800\n\n## Description\nA hiking shoe inspired by a trail running great, built to tackle any adventure. The Genesis Mid GORE-TEX is a lightweight, athletic hiking shoe. Featuring an optiFOAM midsole for a cushioned and dynamic step, and activeCHASSIS™ technology for stability and confidence on rugged terrain. A GORE-TEX membrane keeps your feet dry come rain or shine.",
+      "thumbnail": "https://cdn.dam.salomon.com/ba943441-1d39-484f-8ab9-b3d90113c7f5/L45409700/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+      "published_at": "2026-12-11T15:46:58.000Z",
+      "detected_at": "2026-12-13T09:08:43.406079+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "caf5a67d9b81fb8a",
+      "url": "https://www.salomon.com/en-us/product/genesis-2-gtx-woman-li9189/L45388300",
+      "title": "GENESIS 2 GORE-TEX",
+      "brand": "Salomon",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# GENESIS 2 GORE-TEX\nBrand: Salomon\nCategory: Trail Running > Mixed Terrain\n\n## Pricing & Reviews\nPrice: 170 USD.\nRated 4.3 from 7 reviews.\n\n## Variants\n- Color: Shadow Gray / Iron / Black — 170 USD, SKU L45388300, https://www.salomon.com/en-us/product/genesis-2-gtx-woman-li9189/L45388300\n- Color: Lichen / Black / Clearly Aqua — 170 USD, SKU L45388100, https://www.salomon.com/en-us/product/genesis-2-gtx-woman-li9189/L45388100\n- Color: Rainy Day / Desert Tan / Nectarine — 170 USD, SKU L45388200, https://www.salomon.com/en-us/product/genesis-2-gtx-woman-li9189/L45388200\n\n## Description\nGenesis 2 GORE-TEX is your go-to trail shoe, engineered for unmatched performance across any terrain. It combines dynamism, comfort and stability with a durable Matryx® upper, high grip contaGRIP® outsole, and revamped activeCHASSIS™. Conquer the toughest trails with confidence – stay secure and dry with your ultimate adventure companion.",
+      "thumbnail": "https://cdn.dam.salomon.com/fa12bb85-e1d6-4d16-9e4f-b3e80095a5d7/L45388300/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+      "published_at": "2026-12-11T20:46:01.000Z",
+      "detected_at": "2026-12-13T09:08:43.406233+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "c7ff9e3c8e41d84d",
+      "url": "https://www.salomon.com/en-us/product/xa-pro-3d-v9-wide-gore-tex-li4969",
+      "title": "XA PRO 3D V9 WIDE GORE-TEX",
+      "brand": "Salomon",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# XA PRO 3D V9 WIDE GORE-TEX\nBrand: Salomon\nCategory: Hiking & Outdoor Shoes > Hiking\n\n## Pricing & Reviews\nPrice: 170 USD.\nRated 4 from 234 reviews.\n\n## Variants\n- Color: Turbulence / Black / Burnt Ochre — 170 USD, SKU L47968200, https://www.salomon.com/en-us/product/xa-pro-3d-v9-wide-gore-tex-li4969/L47968200\n- Color: Black / Phantom / Pewter — 170 USD, SKU L47277000, https://www.salomon.com/en-us/product/xa-pro-3d-v9-wide-gore-tex-li4969/L47277000\n\n## Description\nStability, durability and support in a trail running package tough enough to take on the most arduous adventure. XA PRO 3D V9 WIDE GORE-TEX adds waterproof protection and a wide fit to one of our most iconic trail shoes. It’s super stable, tough, grippy and protective with tailored lug patterns and All Terrain Contagrip®",
+      "thumbnail": "",
+      "published_at": "2026-12-10T21:35:12.000Z",
+      "detected_at": "2026-12-13T09:08:43.406391+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "9081c04380a1b11e",
+      "url": "https://www.lasportiva.com/en/shoes-hiking-ultra-raptor-ii-leather-gtx-man-zfhs129-outlet",
+      "title": "Ultra Raptor II Leather GTX",
+      "brand": "La Sportiva",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Ultra Raptor II Leather GTX\nBrand: La Sportiva\n\n## Pricing & Reviews\nPrice: 160 EUR.\nAvailability: In stock.\n\n## Description\nUltra Raptor II Leather GTX is the 2.0 version with a leather upper of the iconic Ultra Raptor model, perfect for off-road terrain and mountain hikes, even over long distances.",
+      "thumbnail": "https://www.lasportiva.com/media/catalog/product/Z/F/ZFHS129_E32E26_ZFHS129_OUTLET.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "published_at": "2026-12-11T17:08:10.000Z",
+      "detected_at": "2026-12-13T09:08:43.603459+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "de3edd98f57dfa64",
+      "url": "https://www.lasportiva.com/en/shoes-trail-running-prodigio-2-man-zfrs106",
+      "title": "Prodigio 2",
+      "brand": "La Sportiva",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Prodigio 2\nBrand: La Sportiva\n\n## Pricing & Reviews\nPrice: 160 EUR.\nAvailability: In stock.\n\n## Description\nThe Prodigio 2 is built to go the distance on long, challenging trail runs.",
+      "thumbnail": "https://www.lasportiva.com/media/catalog/product/Z/F/ZFRS106_O12O14_ZFRS106.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "published_at": "2026-12-12T05:33:25.000Z",
+      "detected_at": "2026-12-13T09:08:43.603532+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "ff3dce9eb2698dac",
+      "url": "https://www.mammut.com/us/en/products/2530-01300-50430/ducan-32",
+      "title": "Ducan 32",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Ducan 32\nBrand: Mammut\n\n## Pricing & Reviews\nPrice: 179.95 USD.\nAvailability: In stock.\nRated 4.6 from 11 reviews.\n\n## Description\nThis pack combines lightweight comfort with on-the-go access during long days on the trail. The reworked, ventilated back system combines maximum airflow with strategic padding for a barely-there feel. A quick-access front mesh pocket and side water bottle pockets keep essentials within reach while the integrated, detachable rain cover shields your gear from wet weather. With the perfect balance of function and modern styling, the unisex Ducan 32-liter pack will quickly become your go-to for sunrise summits and leisurely miles.",
+      "thumbnail": "https://static.mammut.com/512/2530-01300-50430_main_265386.jpg",
+      "published_at": "2026-12-11T18:47:27.000Z",
+      "detected_at": "2026-12-13T09:08:43.850928+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "9f732d8192055d76",
+      "url": "https://www.mammut.com/us/en/products/3030-05700-20418/aenergy-mtn-seed-low-men",
+      "title": "Aenergy MTN Seed Low Men",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Aenergy MTN Seed Low Men\nBrand: Mammut\n\n## Pricing & Reviews\nPrice: 159 USD.\nAvailability: In stock.\nRated 5 from 20 reviews.\n\n## Description\nGo light and go fast. In collaboration with Flowers for Society, we combine innovative design with outdoor performance, inspired by the need to escape modern life's pressures and reconnect with nature. From lush trailheads to rocky summits, these lightweight shoes are built to take on any fast hiking outing, thanks to the resistant and breathable mesh upper. A well-cushioned midsole and Ortholite Insole offer additional comfort and stability on the trails. The Mammut Swiss Design outsole provides confident grip in wet or dry conditions. Finished with a rocker-shaped sole, the Aenergy Seed Mtn Low guarantees a smooth landing and easy toe-off so you can cover technical terrain with confidence.",
+      "thumbnail": "https://static.mammut.com/512/3030-05700-20418_main_333912.jpg",
+      "published_at": "2026-12-10T10:17:49.000Z",
+      "detected_at": "2026-12-13T09:08:43.851096+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "62ce14645768ee75",
+      "url": "https://www.dynafit.com/feline-sl-mountaineering-shoe-men-08-0000064053",
+      "title": "Feline SL Mountaineering Shoe Men",
+      "brand": "Dynafit",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Feline SL Mountaineering Shoe Men\nBrand: Dynafit\nCategory: Shoes > Mountaineering Shoes\n\n## Pricing & Reviews\nPrice: 112 EUR.\nAvailability: Out of stock.\n\n## Description\nWith its deep, aggressive tread, the Feline SL running shoe for men guarantees optimum traction on soft and muddy surfaces. The shoe is a proven DYNAFIT bestseller and a true Swiss army knife for every trail adventure. The Feline SL is an impressive, versatile, sturdy companion that will keep you feeling totally great on soft surfaces as well as on mud and snow. In particularly suitable for middle distances, the Feline SL scores big for its responsiveness, ideal traction, and well-balanced cushioning. The POMOCA outsole boasts a blend of lateral stability at the forefoot, excellent grip in the mid-foot area, and at the same time improved traction at the toes and heel -- even on wet or slick surfaces. Its drop is 8 mm, guaranteeing good support and dynamic power. The Sensitive Fit of the shoe offers you a precise, comfortable fit and assists in a natural roll-through into toe-off. The Feline SL’s Quick Lacing System is combined with the protection of the DYNAFIT Invisible Lacing Technology. With that you can on the one hand lace your shoe quickly and precisely. On the other hand, the protective stretch lace cover ensures that no rocks and dirt get into your shoe and that the laces remain safely stowed. Additional features of this trail running shoe include an injection-molded TPU toe cap to decrease the effe",
+      "thumbnail": "https://oberalp.imgix.net/4ac04b80-9ec6-410f-ac23-0e60d5048b32.png?type=still",
+      "published_at": "2026-12-11T23:24:30.000Z",
+      "detected_at": "2026-12-13T09:08:44.524316+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "b5cfc924aff7d5cd",
+      "url": "https://www.dynafit.com/en-gb/traverse-mid-gtx-mountaineering-shoes-women-08-0000064088",
+      "title": "Traverse Mid GTX Mountaineering Shoes Women",
+      "brand": "Dynafit",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Traverse Mid GTX Mountaineering Shoes Women\nBrand: Dynafit\nCategory: Shoes > Trail Running Shoes\n\n## Pricing & Reviews\nPrice: 190 GBP.\nAvailability: In stock.\n\n## Description\nAs versatile as a Swiss army knife. The mid-cut waterproof Traverse Mid GTX for women is perfectly suited for mountaineering and has impressive grip and nimble speed. Do the edges between trail running and mountaineering blur a bit on your outdoor adventures? Do you like to move lightly, easily and efficiently on any terrain to get more out of each day? Then the Traverse Mid GTX shoe is made for you! It combines the best of both worlds: Light and versatile, like a trail runner, but with the protection, comfort and grip of a mountain shoe. The perfect multisport partner when you don’t abide by any limits on the mountain. The integrated waterproof GORE-TEX membrane ensures your feet always stay dry in adverse conditions or on wet surfaces. In addition, the Traverse GTX mid-cut model offers additional support for your ankles and keeps out rocks and dirt. The comfortable yet athletic, snug-fitting construction fully wraps your feet securely and firmly without constricting. The upper material’s dual construction that covers the entire midsole guarantees extra support, making the shoe especially abrasion-resistant and durable. It is also very breathable – sweaty feet don’t have a chance. A seamless tongue has strategically placed cushioning to prevent pressure points and to lend that extra bit of comfort on",
+      "thumbnail": "https://oberalp.imgix.net/4df6ab54-d8f7-44f6-aecf-820f264e76e3.png?type=still",
+      "published_at": "2026-12-11T06:01:09.000Z",
+      "detected_at": "2026-12-13T09:08:44.524373+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "b4bb5017a28d015c",
+      "url": "https://www.dynafit.com/de-de/ultra-12-laufweste-08-0000049018",
+      "title": "Ultra 12 Laufweste",
+      "brand": "Dynafit",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Ultra 12 Laufweste\nBrand: Dynafit\nCategory: Rucksäcke > Laufwesten & Gürtel\n\n## Pricing & Reviews\nPrice: 98 EUR.\nAvailability: Out of stock.\n\n## Description\nAlles dabei auf den Trails: Die Ultra 12 Unisex Laufweste wurde für ambitionierte Ultraläufer:innen entwickelt und überzeugt mit durchdachtem Design und perfektem Sitz. Die 190 g leichte und performanceorientierte Ultra 12 Laufweste sitzt wie eine zweite Haut und bietet Dir schnellen und einfachen Zugriff auf Equipment und Verpflegung, ohne dass Du hierfür die Weste abnehmen musst. Sie ist in insgesamt 12 Fächer unterteilt, die alle während des Laufens zugänglich sind und über viel Platz verfügen. So kannst Du perfekt Ordnung halten und hast immer das zur Hand, was Du benötigst. Außerdem besitzt die Ultra 12 eine abnehmbare wasserdichte Tasche für Smartphone und Co., die Du flexibel in der Laufweste verstauen kannst. Besonderes Augenmerk haben die Entwickler auf die Passform gelegt, denn nichts ist beim Laufen störender als eine Laufweste, die auf und ab hüpft. Ein unelastische Mesh dient daher als Basis für die Ultra 12 und garantiert perfekte Stabilität auch während rasanter Downhills. Falls Du mit weniger Ausrüstung unterwegs bist, kann das Rückenfach durch zwei Häkchen komprimiert werden, damit alles kompakt und nahe am Rücken sitzt. Die Passform der Weste kann zudem über die doppelten elastischen Verschlüsse und die seitliche Regulation perfekt an Deine Größe und Körperform angepasst werden. Ein weiteres Highlight",
+      "thumbnail": "https://oberalp.imgix.net/136f2877-b17d-47b6-b9dd-9878e47b5f05.mp4?type=video",
+      "published_at": "2026-12-11T00:38:18.000Z",
+      "detected_at": "2026-12-13T09:08:44.524545+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "7427734128dcff06",
+      "url": "https://www.dynafit.com/en-us/traverse-2-mountainieering-shoe-men-08-0000064119",
+      "title": "Traverse 2 Mountainieering Shoe Men",
+      "brand": "Dynafit",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Traverse 2 Mountainieering Shoe Men\nBrand: Dynafit\nCategory: Shoes > Mountaineering Shoes\n\n## Pricing & Reviews\nPrice: 169.95 USD.\nAvailability: Out of stock.\n\n## Description\nA shoe crafted for the versatile mountain athlete, merging the worlds of trail running and light mountaineering. The DYNAFIT Traverse 2 blends the lightness and versatility of trail running footwear with the comfort, protection and stability of a mountaineering shoe. A comfortable, running inspired, midsole is paired with both a protective upper and a quicklacing system to always ensure a great fit and perfect stability. The Pomoca outsole designed with aggressive 5,5mm lugs ensures optimal grip on both dry surfaces and wet terrains.",
+      "thumbnail": "https://oberalp.imgix.net/73db6fae-f27c-434d-b9d5-44b5c64f835a.png?type=still",
+      "published_at": "2026-12-11T00:17:44.000Z",
+      "detected_at": "2026-12-13T09:08:44.524591+00:00",
+      "data": {},
+      "status": "novy"
+    },
+    {
+      "id": "2cea1da1904e291a",
+      "url": "https://www.hoka.com/en/ph/womens-shoes/kaha-3-gtx/197634762227.html",
+      "title": "HOKA ® Kaha 3 GTX for Women | HOKA ®",
+      "brand": "Hoka",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "HOKA ® Kaha 3 GTX for Women | HOKA ®\n\n# Kaha 3 GTX \n\n ₱ 15,495.00 ₱ 6,000.00 Original price 15495.00 PHP Now 6000.00 PHP \n\n \n\n Size in US: \n\n Out of Stock \n\n 5.5 \n\n Fit recommendation: Go up by a half size larger than usual for your ideal fit. \n\n Out of Stock \n\n Sold Out - Join the Waitlist! \n\n## Details\n\n Pinnacle plushness with weather-ready capabilities. \n\n A long-haul adventure hiker that’s cushier and more durable than ever before, the Kaha returns in a sleek new package. Geared for day hikes and multi-day adventures, our cushy sockliner combats foot... \n\n A long-haul adventure hiker that’s cushier and more durable than ever before, the Kaha returns in a sleek new package. Geared for day hikes and multi-day adventures, our cushy sockliner combats foot fatigue while a dual density sugarcane EVA midsole provides a bit more bounce than its predecessor. HOKA’s first-ever mid-cut hiker with GORE-TEX Invisible Fit, the Kaha 3 GTX features a durable toe cap, Achilles-friendly heel collar to mitigate pressure, and Vibram® Megagrip outsole for toothy traction on lose terrain. \n\nBest for:\n\nHiking\n\n Features: \n\n- Leather Working Group Gold-Rated waterproof nubuck leather \n- One-piece Vibram® Megagrip with Traction Lug and 4mm lugs \n- Quick-lace metal top hooks \n- GORE-TEX Invisible Fit footwear fabric with 71% recycled polyester face fabric \n- Dual-density midsole with 30% sugarcane EVA \n\n- PU Sockliner made with 50% bio-renewable Susterra® propanediol\n- 100% Recycled polyester qua",
+      "thumbnail": "",
+      "published_at": "2026-12-10T23:59:26.000Z",
+      "detected_at": "2026-12-13T09:08:44.761290+00:00",
+      "data": {},
+      "status": "novy"
     }
   ]
 }
