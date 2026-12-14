@@ -87,6 +87,14 @@
         "trideni": 0.01137,
         "novinka": 0.26643
       }
+    },
+    "2026-W51": {
+      "usd": 0.08301,
+      "volani": 4,
+      "polozky": {
+        "trideni": 0.00553,
+        "novinka": 0.07748
+      }
     }
   }
 }
