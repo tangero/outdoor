@@ -581,3 +581,11 @@
   url: "/batohy/lowe-alpine-airzone-ultra-nd26/"
   variants:
   - Lowe Alpine AirZone Ultra ND
+- name: Salomon Ultra Glide 4
+  url: "/boty/salomon-ultra-glide-4/"
+  variants:
+  - Salomon Ultra Glide
+- name: Mammut Aenergy 18
+  url: "/batohy/mammut-aenergy-18/"
+  variants:
+  - Mammut Aenergy

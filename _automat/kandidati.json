@@ -637,7 +637,7 @@
       "priorita": 4,
       "duvod": "Stránka konkrétního trekkingového batohu, v databázi zatím není.",
       "trideno_at": "2026-10-19T05:01:23.512043+00:00",
-      "pokus_at": "2026-11-27T06:07:40.104525+00:00"
+      "pokus_at": "2026-12-15T06:04:31.655985+00:00"
     },
     {
       "id": "2b145296588c67bc",
@@ -33407,12 +33407,14 @@
       "published_at": "2026-12-10T21:43:16.000Z",
       "detected_at": "2026-12-12T09:08:03.720708+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Salomon Ultra Glide 4",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Trailová běžecká bota, zatím nerecenzovaná.",
-      "trideno_at": "2026-12-12T09:08:27.729115+00:00"
+      "trideno_at": "2026-12-12T09:08:27.729115+00:00",
+      "pokus_at": "2026-12-15T06:04:58.734221+00:00",
+      "soubor": "_posts/boty/2026-12-15-salomon-ultra-glide-4.md"
     },
     {
       "id": "1fc36744c46062f8",
@@ -33445,13 +33447,14 @@
       "published_at": "2026-12-11T03:57:42.000Z",
       "detected_at": "2026-12-12T09:08:03.969893+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "chybi_obrazek",
       "model": "La Sportiva Prodigio Hike GTX",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Turistická bota pro rychlé túry, nerecenzovaná.",
       "trideno_at": "2026-12-12T09:08:27.729157+00:00",
-      "novinka": "chybi_obrazek"
+      "novinka": "chybi_obrazek",
+      "pokus_at": "2026-12-15T06:04:06.861218+00:00"
     },
     {
       "id": "c2a8fd5a33d3b98d",
@@ -34264,14 +34267,16 @@
       "published_at": "2026-12-13T11:32:31.000Z",
       "detected_at": "2026-12-14T09:13:04.652811+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Mammut Aenergy 18",
       "rubrika": "batohy",
       "priorita": 3,
       "duvod": "Lehký turistický batoh, nerecenzovaný model.",
       "trideno_at": "2026-12-14T09:13:37.389426+00:00",
       "novinka": "_novinky/2026-12-14-mammut-aenergy-18.md",
-      "novinka_at": "2026-12-14T09:14:43.144747+00:00"
+      "novinka_at": "2026-12-14T09:14:43.144747+00:00",
+      "pokus_at": "2026-12-15T06:09:29.345035+00:00",
+      "soubor": "_posts/batohy/2026-12-15-mammut-aenergy-18.md"
     },
     {
       "id": "5f778fa6bf542aea",
