@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-15T09:10:32.150288+00:00",
+  "last_run": "2026-12-16T09:08:16.361095+00:00",
   "sources": {
     "zpacks-news": {
       "last_check": "2026-04-23T18:48:07.145642+00:00",
@@ -273,8 +273,18 @@
       ]
     },
     "osprey": {
-      "last_check": "2026-12-15T09:10:29.552990+00:00",
+      "last_check": "2026-12-16T09:08:14.363894+00:00",
       "items": [
+        {
+          "url": "https://www.osprey.com/atmos-ag-50-backpacking-pack",
+          "hash": "7baaff7b5ea8a963",
+          "detected_at": "2026-12-16T09:08:14.363802+00:00"
+        },
+        {
+          "url": "https://www.osprey.com/aethertm-pro-75",
+          "hash": "2ac5d97532ad906c",
+          "detected_at": "2026-12-16T09:08:14.363880+00:00"
+        },
         {
           "url": "https://www.osprey.com/daylitetm-plus-driftshade-backpack",
           "hash": "c405bf3c66d5b0ad",
@@ -903,7 +913,7 @@
       ]
     },
     "gregory": {
-      "last_check": "2026-12-15T09:10:29.707143+00:00",
+      "last_check": "2026-12-16T09:08:14.455268+00:00",
       "items": [
         {
           "url": "https://eu.gregorypacks.com/uk-en/gregory-x-garmin.html",
@@ -1203,8 +1213,23 @@
       ]
     },
     "deuter": {
-      "last_check": "2026-12-15T09:10:29.920770+00:00",
+      "last_check": "2026-12-16T09:08:14.635752+00:00",
       "items": [
+        {
+          "url": "https://www.deuter.com/us-en/futura-pro-36/4046051185446",
+          "hash": "f28cbdeca7d62c29",
+          "detected_at": "2026-12-16T09:08:14.635186+00:00"
+        },
+        {
+          "url": "https://www.deuter.com/us-en/aircontact-core-60-10/4046051191362",
+          "hash": "ff69d05ba1aa7cf2",
+          "detected_at": "2026-12-16T09:08:14.635211+00:00"
+        },
+        {
+          "url": "https://www.deuter.com/us-en/aircontact-ultra-45-5-sl/4046051172040",
+          "hash": "240970cf273df188",
+          "detected_at": "2026-12-16T09:08:14.635220+00:00"
+        },
         {
           "url": "https://www.deuter.com/us-en/futura-air-trek-45-10-sl/4046051171944",
           "hash": "b4851c9ebd1ae3c0",
@@ -1618,7 +1643,7 @@
       ]
     },
     "lowe-alpine": {
-      "last_check": "2026-12-15T09:10:30.053168+00:00",
+      "last_check": "2026-12-16T09:08:14.736954+00:00",
       "items": [
         {
           "url": "https://lowealpine.com/us/",
@@ -1853,7 +1878,7 @@
       ]
     },
     "black-diamond": {
-      "last_check": "2026-12-15T09:09:44.483512+00:00",
+      "last_check": "2026-12-16T09:07:32.021513+00:00",
       "items": [
         {
           "url": "https://www.blackdiamondequipment.com/products/mission-mx-mitts",
@@ -2518,7 +2543,7 @@
       ]
     },
     "bach": {
-      "last_check": "2026-12-15T09:10:30.188442+00:00",
+      "last_check": "2026-12-16T09:08:14.861989+00:00",
       "items": [
         {
           "url": "https://www.bachpacks.com/",
@@ -2538,8 +2563,33 @@
       ]
     },
     "salomon": {
-      "last_check": "2026-12-15T09:10:30.413075+00:00",
+      "last_check": "2026-12-16T09:08:15.019731+00:00",
       "items": [
+        {
+          "url": "https://www.salomon.com/en-us/product/speedcross-6-gore-tex-lg9214/L47584100",
+          "hash": "c0d0b07e91b4da9b",
+          "detected_at": "2026-12-16T09:08:15.019206+00:00"
+        },
+        {
+          "url": "https://www.salomon.com/en-gb/product/xa-pro-3d-v9-gore-tex-lifelong-li8801",
+          "hash": "716b9a74de8bf3e8",
+          "detected_at": "2026-12-16T09:08:15.019231+00:00"
+        },
+        {
+          "url": "https://www.salomon.com/en-us/product/genesis-mid-gore-tex-li9249",
+          "hash": "207ce00a69aa7c59",
+          "detected_at": "2026-12-16T09:08:15.019391+00:00"
+        },
+        {
+          "url": "https://www.salomon.com/en-us/product/x-ultra-5-gore-tex-li6285",
+          "hash": "effca4e112a7c3d8",
+          "detected_at": "2026-12-16T09:08:15.019549+00:00"
+        },
+        {
+          "url": "https://www.salomon.com/en-us/product/xa-pro-3d-v9-gore-tex-li3151/L49199100",
+          "hash": "8408506e38a49834",
+          "detected_at": "2026-12-16T09:08:15.019721+00:00"
+        },
         {
           "url": "https://www.salomon.com/en-us/product/ultra-glide-4-wide-li9131",
           "hash": "b1ca7bf8a1e3f077",
@@ -2988,8 +3038,23 @@
       ]
     },
     "la-sportiva": {
-      "last_check": "2026-12-15T09:10:30.594898+00:00",
+      "last_check": "2026-12-16T09:08:15.186825+00:00",
       "items": [
+        {
+          "url": "https://www.lasportiva.com/gb/shoes-trail-running-prodigio-2-man-zfrs106",
+          "hash": "61a958c3dd52e70c",
+          "detected_at": "2026-12-16T09:08:15.186648+00:00"
+        },
+        {
+          "url": "https://www.lasportiva.com/en/shoes-hiking-ultra-raptor-ii-gtx-man-zfhs146-outlet",
+          "hash": "6a5262266818ef43",
+          "detected_at": "2026-12-16T09:08:15.186771+00:00"
+        },
+        {
+          "url": "https://www.lasportiva.com/en/shoes-trail-running-cyklon-cross-gtx-man-zfrs096",
+          "hash": "8ec32769b1ca6fb2",
+          "detected_at": "2026-12-16T09:08:15.186780+00:00"
+        },
         {
           "url": "https://www.lasportiva.com/en/shoes-hiking-ultra-raptor-ii-mid-wide-gtx-man-zfhs047-outlet",
           "hash": "27f0de80b5bb842d",
@@ -3263,7 +3328,7 @@
       ]
     },
     "scarpa": {
-      "last_check": "2026-12-15T09:10:02.480863+00:00",
+      "last_check": "2026-12-16T09:07:48.245430+00:00",
       "items": [
         {
           "url": "https://www.scarpa.com/products/veloce-v-lv-built-for-training-low-volume-70117-000-1",
@@ -3898,8 +3963,28 @@
       ]
     },
     "mammut": {
-      "last_check": "2026-12-15T09:10:30.801837+00:00",
+      "last_check": "2026-12-16T09:08:15.372136+00:00",
       "items": [
+        {
+          "url": "https://www.mammut.com/us/en/products/2530-03172-40294/lithium-20",
+          "hash": "5caab93451b296f9",
+          "detected_at": "2026-12-16T09:08:15.371676+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/de/en/products/2530-01220-00791/ducan-22",
+          "hash": "32b97a51b16e6eae",
+          "detected_at": "2026-12-16T09:08:15.371701+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/us/en/products/2610-01981-50226/tour-30-removable-airbag-3-0",
+          "hash": "f5d5feb02a8ccb26",
+          "detected_at": "2026-12-16T09:08:15.371850+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/de/en/products/3030-05540-0001/ducan-iii-low-gtx-women",
+          "hash": "8ca1d93af2fa6841",
+          "detected_at": "2026-12-16T09:08:15.371997+00:00"
+        },
         {
           "url": "https://www.mammut.com/us/en/products/3030-05221/aenergy-hike-low-gtx-women",
           "hash": "75467dc94dd1f7c9",
@@ -4343,7 +4428,7 @@
       ]
     },
     "lowa": {
-      "last_check": "2026-12-15T09:10:30.963987+00:00",
+      "last_check": "2026-12-16T09:08:15.465017+00:00",
       "items": [
         {
           "url": "https://us.lowa.com/blogs/adventures/two-left-feet-on-mexicos-highest-peak",
@@ -4563,7 +4648,7 @@
       ]
     },
     "tecnica": {
-      "last_check": "2026-12-15T09:10:31.102440+00:00",
+      "last_check": "2026-12-16T09:08:15.561443+00:00",
       "items": [
         {
           "url": "https://www.blizzard-tecnica.com/global/en/collection/women/shoes/agate",
@@ -4723,7 +4808,7 @@
       ]
     },
     "garmont": {
-      "last_check": "2026-12-15T09:09:46.570728+00:00",
+      "last_check": "2026-12-16T09:07:33.867955+00:00",
       "items": [
         {
           "url": "https://www.garmont.com/products/t8-extreme-evo-gtx-wide-coyote-002784",
@@ -5123,8 +5208,23 @@
       ]
     },
     "dynafit": {
-      "last_check": "2026-12-15T09:10:31.285146+00:00",
+      "last_check": "2026-12-16T09:08:15.754076+00:00",
       "items": [
+        {
+          "url": "https://www.dynafit.com/traverse-running-shoes-women-08-0000064079",
+          "hash": "c54f0f1231cc710e",
+          "detected_at": "2026-12-16T09:08:15.753864+00:00"
+        },
+        {
+          "url": "https://www.dynafit.com/de-at/elevation-20-rucksack-08-0000049022",
+          "hash": "891dca9dfe3c3552",
+          "detected_at": "2026-12-16T09:08:15.753994+00:00"
+        },
+        {
+          "url": "https://www.dynafit.com/en-gb/ultra-pro-2-running-shoes-men-08-0000064097",
+          "hash": "bbcce98fd3944d47",
+          "detected_at": "2026-12-16T09:08:15.754033+00:00"
+        },
         {
           "url": "https://www.dynafit.com/ultra-100-v3-gore-tex_-running-shoes-men-08-0000064123",
           "hash": "35d519dc78e08ec5",
@@ -5338,8 +5438,463 @@
       ]
     },
     "keen": {
-      "last_check": "2026-12-15T09:09:58.348465+00:00",
+      "last_check": "2026-12-16T09:07:44.582162+00:00",
       "items": [
+        {
+          "url": "https://www.keenfootwear.com/products/mens-wander-alloy-naval-academy",
+          "hash": "d5e0129646adf761",
+          "detected_at": "2026-12-16T09:07:44.578761+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-roam-old-rose-vintage-indigo",
+          "hash": "38528b6ebc4fe1cd",
+          "detected_at": "2026-12-16T09:07:44.579147+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-roam-birch-lavender-lustre",
+          "hash": "5aaa3b497b85886f",
+          "detected_at": "2026-12-16T09:07:44.579255+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-moxie-sandal-vaporwave",
+          "hash": "efe5cffca2759940",
+          "detected_at": "2026-12-16T09:07:44.579266+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-martini-olive-safari",
+          "hash": "a299d7d12636157f",
+          "detected_at": "2026-12-16T09:07:44.579379+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-seacamp-ii-cnx-tiny-garden",
+          "hash": "32fc4386415cc554",
+          "detected_at": "2026-12-16T09:07:44.579386+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-seacamp-ii-cnx-skyways",
+          "hash": "dbd3e00760151813",
+          "detected_at": "2026-12-16T09:07:44.579392+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-seacamp-ii-cnx-purple-haze-mono",
+          "hash": "4ab544e53befe408",
+          "detected_at": "2026-12-16T09:07:44.579398+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-seacamp-ii-cnx-purple-haze-mono",
+          "hash": "b9f4b3edb8d31281",
+          "detected_at": "2026-12-16T09:07:44.579404+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-seacamp-ii-cnx-mykonos-blue-mono",
+          "hash": "c1b2e0e3f8d092b3",
+          "detected_at": "2026-12-16T09:07:44.579409+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-seacamp-ii-cnx-mykonos-blue-mono",
+          "hash": "40b1a57d40ff688a",
+          "detected_at": "2026-12-16T09:07:44.579415+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-newport-h2-summit-camo",
+          "hash": "7804abeed0498ed8",
+          "detected_at": "2026-12-16T09:07:44.579420+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-newport-h2-summit-camo",
+          "hash": "db0878629e15d48d",
+          "detected_at": "2026-12-16T09:07:44.579426+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-newport-h2-pop-block-pink-icing",
+          "hash": "740d8a28932e8796",
+          "detected_at": "2026-12-16T09:07:44.579430+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-newport-h2-pop-block-pink-icing",
+          "hash": "ebfe84cc9f699f05",
+          "detected_at": "2026-12-16T09:07:44.579435+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-newport-h2-pop-block-granite-green",
+          "hash": "25045446b6700657",
+          "detected_at": "2026-12-16T09:07:44.579440+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-newport-h2-pop-block-granite-green",
+          "hash": "44e67bdb0cacb77b",
+          "detected_at": "2026-12-16T09:07:44.579445+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-newport-h2-azure-blue-peach-tree",
+          "hash": "263281dca4e82661",
+          "detected_at": "2026-12-16T09:07:44.579450+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-newport-h2-azure-blue-peach-tree",
+          "hash": "162cd00c39776467",
+          "detected_at": "2026-12-16T09:07:44.579455+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-newport-h2-asagiri-tie-dye",
+          "hash": "188f3757e2f537d8",
+          "detected_at": "2026-12-16T09:07:44.579460+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-newport-h2-asagiri-tie-dye",
+          "hash": "b2d6a785e4e78ef2",
+          "detected_at": "2026-12-16T09:07:44.579464+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-hyperport-h2-neon-o-rama",
+          "hash": "fb40c08a7e84f5b8",
+          "detected_at": "2026-12-16T09:07:44.579469+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-hyperport-h2-neon-o-rama",
+          "hash": "c570f1b279fd7481",
+          "detected_at": "2026-12-16T09:07:44.579475+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-hyperport-h2-alloy-evening-primrose",
+          "hash": "7fce6a6a40e34213",
+          "detected_at": "2026-12-16T09:07:44.579480+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-hyperport-h2-alloy-evening-primrose",
+          "hash": "6f202c76a081045a",
+          "detected_at": "2026-12-16T09:07:44.579485+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-hyperport-h2-lavender-lustre-thistle",
+          "hash": "e6c8dc62d4a4905a",
+          "detected_at": "2026-12-16T09:07:44.579491+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/toddlers-hyperport-h2-lavender-lustre-thistle",
+          "hash": "2f714f3f425d1f17",
+          "detected_at": "2026-12-16T09:07:44.579496+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-hyperport-h2-lavender-lustre-thistle",
+          "hash": "ca9cd3f13b5038dc",
+          "detected_at": "2026-12-16T09:07:44.579617+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-wander-desert-sage-birch",
+          "hash": "fbe60ae6b78cf2c6",
+          "detected_at": "2026-12-16T09:07:44.579622+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-roam-orion-blue-khaki",
+          "hash": "bc64d975af755793",
+          "detected_at": "2026-12-16T09:07:44.579727+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-roam-birch-moon-rock",
+          "hash": "ff75efe78a13cc5a",
+          "detected_at": "2026-12-16T09:07:44.579733+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-targhee-iv-waterproof-silver-birch-black",
+          "hash": "7851affcd465be75",
+          "detected_at": "2026-12-16T09:07:44.579820+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-targhee-iv-waterproof-martini-olive-moss",
+          "hash": "d70f69cc7becbd6d",
+          "detected_at": "2026-12-16T09:07:44.579960+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-targhee-iv-mid-waterproof-wide-sea-turtle-roasted-pecan",
+          "hash": "7059985ac690372f",
+          "detected_at": "2026-12-16T09:07:44.580072+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-targhee-iv-mid-waterproof-martini-olive-moss",
+          "hash": "e67bca6b13fc8220",
+          "detected_at": "2026-12-16T09:07:44.580107+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-targhee-apex-waterproof-sage-abbey-stone",
+          "hash": "d02c58f1cb0641c9",
+          "detected_at": "2026-12-16T09:07:44.580142+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-targhee-apex-waterproof-chive-moss",
+          "hash": "4c054dbfdd000db7",
+          "detected_at": "2026-12-16T09:07:44.580151+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-targhee-apex-waterproof-moon-rock-carrot-curl",
+          "hash": "d6f99a8b5e0d24d6",
+          "detected_at": "2026-12-16T09:07:44.580161+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-targhee-apex-mid-waterproof-deep-taupe-warm-taupe",
+          "hash": "41f20094ec257bba",
+          "detected_at": "2026-12-16T09:07:44.580169+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-targhee-apex-mid-waterproof-magnet-carrot-curl",
+          "hash": "2e4671cee0572a7f",
+          "detected_at": "2026-12-16T09:07:44.580301+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-targhee-apex-ltr-mid-waterproof-moon-rock-plum-wine",
+          "hash": "b2fd30884e59c3a1",
+          "detected_at": "2026-12-16T09:07:44.580423+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-targhee-apex-ltr-mid-waterproof-black-brindle",
+          "hash": "c8752de5f48e432b",
+          "detected_at": "2026-12-16T09:07:44.580433+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-targhee-apex-ltr-mid-waterproof-moon-rock-abbey-stone",
+          "hash": "9aa7ea9df6be18e4",
+          "detected_at": "2026-12-16T09:07:44.580443+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-hightrail-ii-waterproof-deep-taupe-warm-taupe",
+          "hash": "3991858282340cbb",
+          "detected_at": "2026-12-16T09:07:44.580452+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-hightrail-ii-waterproof-alloy-skyway",
+          "hash": "fb41b83bc1b29230",
+          "detected_at": "2026-12-16T09:07:44.580562+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-hightrail-ii-waterproof-birch-desert-sage",
+          "hash": "317a7e937795b929",
+          "detected_at": "2026-12-16T09:07:44.580571+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-hightrail-ii-waterproof-black-magnet",
+          "hash": "83f2806f588bc559",
+          "detected_at": "2026-12-16T09:07:44.580580+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/little-kids-hyperflt-pink-icing-wax-yellow",
+          "hash": "22eb8d97bfa2c3c1",
+          "detected_at": "2026-12-16T09:07:44.580692+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/toddlers-hyperflt-pink-icing-wax-yellow",
+          "hash": "0b560397428881ec",
+          "detected_at": "2026-12-16T09:07:44.580701+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/big-kids-hyperflt-pink-icing-wax-yellow",
+          "hash": "35255c2413b2db9a",
+          "detected_at": "2026-12-16T09:07:44.580828+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-hightrail-ii-waterproof-safari-keen-maple",
+          "hash": "942d1c67363cfbe7",
+          "detected_at": "2026-12-16T09:07:44.580975+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-hightrail-ii-waterproof-dark-olive-black",
+          "hash": "453e81f7a6cc07a9",
+          "detected_at": "2026-12-16T09:07:44.580987+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-hightrail-ii-mid-waterproof-wide-bison-symphonic-sunset",
+          "hash": "d21d258ec132e288",
+          "detected_at": "2026-12-16T09:07:44.580997+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-hightrail-ii-mid-waterproof-wide-abbey-stone-martini-olive",
+          "hash": "1d49d080a10315ca",
+          "detected_at": "2026-12-16T09:07:44.581136+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-hightrail-ii-mid-waterproof-abbey-stone-martini-olive",
+          "hash": "b71955a9c5caadc6",
+          "detected_at": "2026-12-16T09:07:44.581146+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-hightrail-ii-mid-waterproof-black-steel-grey",
+          "hash": "66aaebf46db0f285",
+          "detected_at": "2026-12-16T09:07:44.581156+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-hightrail-ii-mid-waterproof-safari-martini-olive",
+          "hash": "e109a72c50b43f72",
+          "detected_at": "2026-12-16T09:07:44.581165+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-zerraport-ii-deep-taupe-black",
+          "hash": "d666d8d2fcbc8cea",
+          "detected_at": "2026-12-16T09:07:44.581174+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-shanti-arts-silver-silver-birch",
+          "hash": "b8bfb7c8a393af87",
+          "detected_at": "2026-12-16T09:07:44.581283+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-ks86-birch",
+          "hash": "932534effe30d144",
+          "detected_at": "2026-12-16T09:07:44.581391+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-zionic-very-berry-black",
+          "hash": "77b066cc949d8718",
+          "detected_at": "2026-12-16T09:07:44.581400+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-zionic-ballad-blue-silver-birch",
+          "hash": "b8f0104046651abf",
+          "detected_at": "2026-12-16T09:07:44.581408+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-zionic-desert-sage-silver-birch",
+          "hash": "b32ec786b2215aca",
+          "detected_at": "2026-12-16T09:07:44.581417+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-zionic-bronze-green-desert-sage",
+          "hash": "cf540a06800021b6",
+          "detected_at": "2026-12-16T09:07:44.581425+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-zionic-alloy-vapor",
+          "hash": "f67cf8a6faf2f326",
+          "detected_at": "2026-12-16T09:07:44.581433+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-zionic-magnet-rooibos-tea",
+          "hash": "a6f2c45aa6b2911a",
+          "detected_at": "2026-12-16T09:07:44.581441+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-zionic-rooibos-tea-black",
+          "hash": "dba48bb15d7b0008",
+          "detected_at": "2026-12-16T09:07:44.581450+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-zionic-bronze-green-desert-sage",
+          "hash": "b279f02b2c1e7fbc",
+          "detected_at": "2026-12-16T09:07:44.581458+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-zionic-symphonic-sunset-black",
+          "hash": "88bc8cdb5f88bca6",
+          "detected_at": "2026-12-16T09:07:44.581466+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-ruffle-desert-sage-birch",
+          "hash": "166e04592e2edf8c",
+          "detected_at": "2026-12-16T09:07:44.581474+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-ruffle-cork-birch",
+          "hash": "49431f083cec7d36",
+          "detected_at": "2026-12-16T09:07:44.581482+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-ruffle-faded-denim-birch",
+          "hash": "da7c59f17a32d4d8",
+          "detected_at": "2026-12-16T09:07:44.581490+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-nylon-java-cameo-rose",
+          "hash": "c8bbf6b1cf1cab86",
+          "detected_at": "2026-12-16T09:07:44.581503+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-nylon-bronze-green-silver-birch",
+          "hash": "8e5b5fd0375e9189",
+          "detected_at": "2026-12-16T09:07:44.581512+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-rocks-sp-black-black",
+          "hash": "bef65dda54904b84",
+          "detected_at": "2026-12-16T09:07:44.581520+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-rocks-sp-brindle-birch",
+          "hash": "aafc83fd40e64f8b",
+          "detected_at": "2026-12-16T09:07:44.581636+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-rocks-sp-martini-olive-safari",
+          "hash": "ac306ab5e233c5b3",
+          "detected_at": "2026-12-16T09:07:44.581647+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-rocks-sp-magnet-black",
+          "hash": "ac4a1684aa287f19",
+          "detected_at": "2026-12-16T09:07:44.581656+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-lavender-lustre-abbey-stone",
+          "hash": "d723d6768a40b4d8",
+          "detected_at": "2026-12-16T09:07:44.581664+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-birch-birch",
+          "hash": "7eecd86e4a6970a4",
+          "detected_at": "2026-12-16T09:07:44.581672+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-bison-ballad-blue",
+          "hash": "2b85b9483776f9e6",
+          "detected_at": "2026-12-16T09:07:44.581679+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-desert-sage-cameo-rose",
+          "hash": "632c6da7b340b0a7",
+          "detected_at": "2026-12-16T09:07:44.581687+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-chipmunk-silver-birch",
+          "hash": "ed43fa612a4bb981",
+          "detected_at": "2026-12-16T09:07:44.581693+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-jasper-faded-denim-silver-birch",
+          "hash": "c07629c27bee3cfd",
+          "detected_at": "2026-12-16T09:07:44.581701+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-keen-maple-birch",
+          "hash": "11222a92044b6942",
+          "detected_at": "2026-12-16T09:07:44.581709+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-jasper-black-magnet",
+          "hash": "357a179634da58ff",
+          "detected_at": "2026-12-16T09:07:44.581717+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/mens-hyperport-h2-wide-brindle-black",
+          "hash": "0f00c73f698d91cf",
+          "detected_at": "2026-12-16T09:07:44.581725+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-elle-mila-backstrap-desert-sage-safari",
+          "hash": "c6aaf606b8240bc8",
+          "detected_at": "2026-12-16T09:07:44.581849+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-elle-backstrap-wide-black-black",
+          "hash": "418bf8860fcef832",
+          "detected_at": "2026-12-16T09:07:44.581984+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-elle-backstrap-wide-birch-safari",
+          "hash": "cf8889534e2265c1",
+          "detected_at": "2026-12-16T09:07:44.582093+00:00"
+        },
+        {
+          "url": "https://www.keenfootwear.com/products/womens-elle-backstrap-black-black",
+          "hash": "fec09b667d182c2f",
+          "detected_at": "2026-12-16T09:07:44.582103+00:00"
+        },
         {
           "url": "https://www.keenfootwear.com/products/all-gender-uneek-mule-wk-sycamore-black",
           "hash": "a310ff62c62f6a00",
@@ -6503,8 +7058,13 @@
       ]
     },
     "hoka": {
-      "last_check": "2026-12-15T09:10:31.594539+00:00",
+      "last_check": "2026-12-16T09:08:15.926406+00:00",
       "items": [
+        {
+          "url": "https://www.hoka.com/en/ph/speedgoat-gtx/speedgoat-7-gtx/198605965432.html",
+          "hash": "22d45fde22b2be69",
+          "detected_at": "2026-12-16T09:08:15.926235+00:00"
+        },
         {
           "url": "https://www.hoka.com/en/ph/womens-shoes/kaha-3-low-gtx/197634764184.html",
           "hash": "cb2ec9b736077e93",
@@ -6763,7 +7323,7 @@
       ]
     },
     "merrell": {
-      "last_check": "2026-12-15T09:10:31.743958+00:00",
+      "last_check": "2026-12-16T09:08:16.033061+00:00",
       "items": [
         {
           "url": "https://www.merrell.com/US/en/early-holiday-sale/?clickref=1011lDNe3pEx",
@@ -6928,7 +7488,7 @@
       ]
     },
     "inov-8": {
-      "last_check": "2026-12-15T09:10:31.867979+00:00",
+      "last_check": "2026-12-16T09:08:16.150507+00:00",
       "items": [
         {
           "url": "https://www.inov-8.com/us/roclite-g-275-womens-trail-running-shoes?colours=867",
@@ -7048,7 +7608,7 @@
       ]
     },
     "therm-a-rest": {
-      "last_check": "2026-12-15T09:10:11.688550+00:00",
+      "last_check": "2026-12-16T09:07:57.032000+00:00",
       "items": [
         {
           "url": "https://www.thermarest.com/products/lightning-tails",
@@ -7268,7 +7828,7 @@
       ]
     },
     "sea-to-summit": {
-      "last_check": "2026-12-15T09:10:07.676626+00:00",
+      "last_check": "2026-12-16T09:07:53.349187+00:00",
       "items": [
         {
           "url": "https://seatosummit.com/products/watercell-cap",
@@ -7803,7 +8363,7 @@
       ]
     },
     "klymit": {
-      "last_check": "2026-12-15T09:10:32.024228+00:00",
+      "last_check": "2026-12-16T09:08:16.245722+00:00",
       "items": [
         {
           "url": "https://klymit.com/blogs/gift-guides/holiday",
@@ -7993,7 +8553,7 @@
       ]
     },
     "pajak": {
-      "last_check": "2026-12-15T09:10:32.150229+00:00",
+      "last_check": "2026-12-16T09:08:16.361004+00:00",
       "items": [
         {
           "url": "https://pajaksport.com/11-outerwear/",
@@ -8338,7 +8898,7 @@
       ]
     },
     "big-agnes": {
-      "last_check": "2026-12-15T09:10:15.342328+00:00",
+      "last_check": "2026-12-16T09:08:00.577801+00:00",
       "items": [
         {
           "url": "https://bigagnes.com/products/compression-stuff-sack",
@@ -8498,7 +9058,7 @@
       ]
     },
     "nemo": {
-      "last_check": "2026-12-15T09:10:17.385410+00:00",
+      "last_check": "2026-12-16T09:08:02.601012+00:00",
       "items": [
         {
           "url": "https://nemoequipment.com/products/vantage-26-liter-endless-promise-backpack-2025",
@@ -8528,7 +9088,7 @@
       ]
     },
     "hyperlite-mountain-gear": {
-      "last_check": "2026-12-15T09:10:19.321043+00:00",
+      "last_check": "2026-12-16T09:08:04.632801+00:00",
       "items": [
         {
           "url": "https://www.hyperlitemountaingear.com/products/unbound-removable-hip-belt",
@@ -8548,7 +9108,7 @@
       ]
     },
     "zpacks": {
-      "last_check": "2026-12-15T09:10:27.219236+00:00",
+      "last_check": "2026-12-16T09:08:12.097302+00:00",
       "items": [
         {
           "url": "https://zpacks.com/products/zpacks-foldable-trail-hat-5-panel",
@@ -8833,7 +9393,7 @@
       ]
     },
     "gossamer-gear": {
-      "last_check": "2026-12-15T09:10:29.343063+00:00",
+      "last_check": "2026-12-16T09:08:14.198177+00:00",
       "items": [
         {
           "url": "https://www.gossamergear.com/products/the-crotch-pot",
