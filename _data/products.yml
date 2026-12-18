@@ -589,3 +589,7 @@
   url: "/batohy/mammut-aenergy-18/"
   variants:
   - Mammut Aenergy
+- name: Nemo Resolve 15L
+  url: "/batohy/nemo-resolve-15l/"
+  variants:
+  - Nemo Resolve

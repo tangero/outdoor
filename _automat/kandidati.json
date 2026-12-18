@@ -30245,7 +30245,7 @@
         ],
         "variants": 3
       },
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Nemo Resolve 15L",
       "rubrika": "batohy",
       "priorita": 3,
@@ -30254,7 +30254,9 @@
       "novinka": "neplatna",
       "novinka_problemy": [
         "zmiňuje vznik textu nebo podklady"
-      ]
+      ],
+      "pokus_at": "2026-12-18T06:03:53.138740+00:00",
+      "soubor": "_posts/batohy/2026-12-18-nemo-resolve-15l.md"
     },
     {
       "id": "98d27cc49384a80e",
@@ -35016,12 +35018,20 @@
         ],
         "variants": 14
       },
-      "status": "vhodny",
+      "status": "neproslo_kontrolou",
       "model": "Keen Targhee IV WP",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Nová generace turistické boty Targhee, recenze jsou jen u verze II a III.",
-      "trideno_at": "2026-12-16T09:08:33.183271+00:00"
+      "trideno_at": "2026-12-16T09:08:33.183271+00:00",
+      "pokus_at": "2026-12-18T06:08:32.470982+00:00",
+      "problemy": [
+        {
+          "tvrzeni": "Mastershoe popisuje jen širší střih a vodotěsnou membránu, o prodyšnosti nic neuvádí, a tak se u nás opíráme jen o zkušenosti testerů.",
+          "problem": "Podklad Mastershoe o prodyšnosti mluví: uvádí, že podšívka a membrána dávají „waterproof yet breathable“ nošení. Tvrzení, že Mastershoe o prodyšnosti nic neuvádí, je v rozporu s podkladem.",
+          "zavaznost": "vysoka"
+        }
+      ]
     },
     {
       "id": "d70f69cc7becbd6d",
@@ -36216,13 +36226,14 @@
       "published_at": "2026-12-15T21:49:34.000Z",
       "detected_at": "2026-12-17T09:07:47.702702+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "chybi_obrazek",
       "model": "La Sportiva Prodigio 2 GTX",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Trailová běžecká bota pro dlouhé náročné tratě.",
       "trideno_at": "2026-12-17T09:08:05.306389+00:00",
-      "novinka": "chybi_obrazek"
+      "novinka": "chybi_obrazek",
+      "pokus_at": "2026-12-18T06:03:05.739259+00:00"
     },
     {
       "id": "18bbc914da925bf7",
