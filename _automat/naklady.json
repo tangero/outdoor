@@ -98,6 +98,13 @@
         "recenze-kontrola": 0.10903,
         "recenze-oprava": 0.84684
       }
+    },
+    "2026-W52": {
+      "usd": 0.14856,
+      "volani": 4,
+      "polozky": {
+        "novinka": 0.14856
+      }
     }
   }
 }

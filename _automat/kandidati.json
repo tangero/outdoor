@@ -37400,7 +37400,11 @@
       "rubrika": "batohy",
       "priorita": 4,
       "duvod": "Trekový batoh s novým větším objemem, zájem čtenářů o ženskou verzi expedičního batohu.",
-      "trideno_at": "2026-12-20T09:07:21.169140+00:00"
+      "trideno_at": "2026-12-20T09:07:21.169140+00:00",
+      "novinka": "neplatna",
+      "novinka_problemy": [
+        "zmiňuje vznik textu nebo podklady"
+      ]
     },
     {
       "id": "19f26f81a300ea97",
@@ -37419,7 +37423,9 @@
       "rubrika": "batohy",
       "priorita": 3,
       "duvod": "Turistický denní batoh z kategorie ski touring, použitelný i pro hiking; nerecenzovaný model.",
-      "trideno_at": "2026-12-20T09:07:21.169231+00:00"
+      "trideno_at": "2026-12-20T09:07:21.169231+00:00",
+      "novinka": "_novinky/2026-12-21-deuter-updays-26.md",
+      "novinka_at": "2026-12-21T09:11:12.830365+00:00"
     },
     {
       "id": "e937ba5d555cd76e",
@@ -37457,7 +37463,9 @@
       "rubrika": "boty",
       "priorita": 3,
       "duvod": "Turistická vysoká bota s membránou GORE-TEX, nová varianta řady X Ultra.",
-      "trideno_at": "2026-12-20T09:07:21.169310+00:00"
+      "trideno_at": "2026-12-20T09:07:21.169310+00:00",
+      "novinka": "_novinky/2026-12-21-salomon-x-ultra-360-mid-gtx.md",
+      "novinka_at": "2026-12-21T09:11:23.645846+00:00"
     },
     {
       "id": "b3172dd0ce1322b1",
@@ -37592,7 +37600,9 @@
       "rubrika": "boty",
       "priorita": 3,
       "duvod": "Lehká horská bota s GORE-TEX pro turistiku a alpinismus, nerecenzovaný model.",
-      "trideno_at": "2026-12-20T09:07:21.169536+00:00"
+      "trideno_at": "2026-12-20T09:07:21.169536+00:00",
+      "novinka": "_novinky/2026-12-21-dynafit-transalper-2-mid-gtx.md",
+      "novinka_at": "2026-12-21T09:10:58.832856+00:00"
     }
   ]
 }
