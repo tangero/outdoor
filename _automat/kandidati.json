@@ -3116,7 +3116,7 @@
       "priorita": 4,
       "duvod": "Nová verze trekové boty Forge GTX, dosud nerecenzovaná generace.",
       "trideno_at": "2026-10-19T16:02:43.621404+00:00",
-      "pokus_at": "2026-11-27T06:09:28.540617+00:00"
+      "pokus_at": "2026-12-22T06:09:28.584633+00:00"
     },
     {
       "id": "3b5307bd3baaeb1c",
@@ -3712,7 +3712,7 @@
       "priorita": 3,
       "duvod": "Konkrétní batoh Gregory, dámská verze; model není mezi recenzovanými.",
       "trideno_at": "2026-10-19T16:02:53.377888+00:00",
-      "pokus_at": "2026-12-01T06:06:32.609466+00:00"
+      "pokus_at": "2026-12-22T06:03:43.857549+00:00"
     },
     {
       "id": "a029e875733f2cfb",
@@ -4135,7 +4135,7 @@
       "priorita": 4,
       "duvod": "Turistická bota Moab Speed 2 GORE-TEX; v seznamu je Merrell Moab 3, ale Speed 2 je jiný model.",
       "trideno_at": "2026-10-19T16:03:02.416385+00:00",
-      "pokus_at": "2026-12-01T06:06:17.502096+00:00"
+      "pokus_at": "2026-12-22T06:14:51.180411+00:00"
     },
     {
       "id": "402ee1e8e7852a46",
@@ -33368,14 +33368,18 @@
       "published_at": "2026-12-10T23:23:03.000Z",
       "detected_at": "2026-12-12T09:08:03.132901+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "chyba",
       "model": "Deuter Aircontact Core 60+10",
       "rubrika": "batohy",
       "priorita": 5,
       "duvod": "Nový model trekového batohu Deuter Aircontact Core, zatím nerecenzovaný.",
       "trideno_at": "2026-12-12T09:08:27.729088+00:00",
       "novinka": "_novinky/2026-12-12-deuter-aircontact-core-60-10.md",
-      "novinka_at": "2026-12-12T09:09:07.124824+00:00"
+      "novinka_at": "2026-12-12T09:09:07.124824+00:00",
+      "pokus_at": "2026-12-22T06:05:11.724126+00:00",
+      "problemy": [
+        "Odpověď uříznuta na max_tokens (recenze-kontrola)."
+      ]
     },
     {
       "id": "5b45c821a0421fe8",
@@ -34550,13 +34554,14 @@
       "published_at": "2026-12-14T10:46:55.000Z",
       "detected_at": "2026-12-15T09:10:30.594850+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "chybi_obrazek",
       "model": "La Sportiva Ultra Raptor II Mid GTX",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Trailová a turistická střední bota s membránou GTX; na webu zatím není recenzovaná.",
       "trideno_at": "2026-12-15T09:10:43.580206+00:00",
-      "novinka": "chybi_obrazek"
+      "novinka": "chybi_obrazek",
+      "pokus_at": "2026-12-22T06:04:35.151875+00:00"
     },
     {
       "id": "765f50a1133a0d11",
@@ -36383,12 +36388,13 @@
       "published_at": "2026-12-14T18:29:30.000Z",
       "detected_at": "2026-12-17T09:07:48.741452+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "chybi_obrazek",
       "model": "Hoka Mafate X",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Nový trailový běžecký model pro ultra závody.",
-      "trideno_at": "2026-12-17T09:08:05.306639+00:00"
+      "trideno_at": "2026-12-17T09:08:05.306639+00:00",
+      "pokus_at": "2026-12-22T06:03:14.211069+00:00"
     },
     {
       "id": "72f7d7efa9f5a973",
@@ -37262,12 +37268,20 @@
       "published_at": "2026-12-16T15:18:47.000Z",
       "detected_at": "2026-12-19T09:06:39.551049+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "neproslo_kontrolou",
       "model": "Mammut Lithium 30",
       "rubrika": "batohy",
       "priorita": 3,
       "duvod": "Dámská verze turistického batohu Mammut Lithium 30, stejný model jako pánský.",
-      "trideno_at": "2026-12-19T09:06:49.721945+00:00"
+      "trideno_at": "2026-12-19T09:06:49.721945+00:00",
+      "pokus_at": "2026-12-22T06:15:11.821724+00:00",
+      "problemy": [
+        {
+          "tvrzeni": "Deuter Trail 30: 1200 g, vynikající větrání zad podle naší tabulky.",
+          "problem": "Odkaz na interní tabulku recenzovaných produktů je zmínka o interním obsahu webu, která nepatří do textu pro čtenáře. Hodnocení větrání je sice v tabulce doloženo, ale odvolání na tabulku je nepřípustné.",
+          "zavaznost": "vysoka"
+        }
+      ]
     },
     {
       "id": "001bed0854e96119",
@@ -37395,7 +37409,7 @@
       "published_at": "2026-12-18T01:23:50.000Z",
       "detected_at": "2026-12-20T09:07:03.550492+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "neproslo_kontrolou",
       "model": "Osprey Ariel Pro 75",
       "rubrika": "batohy",
       "priorita": 4,
@@ -37404,6 +37418,19 @@
       "novinka": "neplatna",
       "novinka_problemy": [
         "zmiňuje vznik textu nebo podklady"
+      ],
+      "pokus_at": "2026-12-22T06:10:12.422351+00:00",
+      "problemy": [
+        {
+          "tvrzeni": "Proti: vysoká cena. Srovnání: Ceny srovnatelných krosen v ověřené podobě nemáme.",
+          "problem": "Tvrzení o vysoké ceně nemá oporu. Packtally uvádí Ariel Pro 75 za přibližně 233 €, zatímco srovnatelné 65–80litrové batohy tam stojí přibližně 218–248 €, takže cena je v běžném rozmezí. Recenze tvrdí, že srovnatelné ceny nemá, ačkoli je podklad obsahuje. Relativní označení ceny jako vysoké tak nemá oporu.",
+          "zavaznost": "vysoka"
+        },
+        {
+          "tvrzeni": "Pro koho je ideální: Pro ženy, které chystají trek na týden až dva a víc a potřebují odnést jídlo na celou dobu. Závěr: na běžné vícedenní i zimní túry bychom zvolili Ariel 65.",
+          "problem": "Doporučení si vzájemně odporují. Závěr posílá běžné vícedenní treky na Ariel 65, zatímco sekce Pro koho posílá treky na týden až dva na Pro. Outdoorcrunch přitom uvádí, že verze PRO je zbytečná, pokud nejde o přechod nebo alpskou expedici, a pro 4–5denní treky doporučuje Ariel 65 nebo Plus verze. Čtenář tak nedostane jednoznačné doporučení pro běžný vícedenní trek.",
+          "zavaznost": "vysoka"
+        }
       ]
     },
     {
