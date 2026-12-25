@@ -246,7 +246,8 @@ def writer_schema(rubrika: str) -> dict:
         params["vaha"] = {**num_or_null, "description": "hmotnost samotné powerbanky v gramech podle textu výrobce nebo testu. "
                           "Hmotnost variant z katalogu e-shopu bývá i s obalem: nepoužívej ji, raději null"}
         params["kapacita"] = {**num_or_null, "description": "udávaná kapacita článků v mAh, číslo bez jednotky a oddělovačů"}
-        params["energie"] = {**num_or_null, "description": "energie ve Wh, jen když ji podklady výslovně uvádějí; nedopočítávej"}
+        params["energie"] = {**num_or_null, "description": "jmenovitá energie článků ve Wh, jen když ji uvádí výrobce. Hodnotu "
+                             "naměřenou v testu (využitelnou) sem nepiš, je nižší; nedopočítávej, raději null"}
         params["vykon"] = {**num_or_null, "description": "nejvyšší výstupní výkon ve W z jednoho portu"}
         params["porty"] = {"type": "string", "description": "výstupy stručně, např. „2× USB-C“ nebo „USB-C, USB-A“"}
         params["kryti"] = {"type": ["string", "null"], "description": "stupeň krytí, např. IP67; neuvedeno = null"}
@@ -338,6 +339,7 @@ MODEL_WINDOW = 12  # slov, ve kterých se musí celý název modelu sejít
 
 def _words(text: str) -> list[str]:
     text = unicodedata.normalize("NFD", text.lower())
+    text = re.sub(r"(?<!\d)(\d{1,3})[\s,.'’](000)(?!\d)", r"\1\2", text)  # „10'000 mAh“, „10 000 mAh“ → 10000
     text = "".join(ch for ch in text if not unicodedata.combining(ch))
     return [re.sub(r"\.0$", "", w) for w in re.findall(r"\d+(?:\.\d+)?|[a-z]+", text)]
 

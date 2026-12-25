@@ -387,9 +387,11 @@ def parse_scrape(source: dict[str, Any], since: datetime) -> list[dict[str, Any]
             if thumb_node:
                 if thumb_node.name == "img":
                     thumbnail = thumb_node.get("src", "") or thumb_node.get("data-src", "")
+                elif thumb_node.name == "meta":
+                    thumbnail = thumb_node.get("content", "")
                 else:
                     thumbnail = thumb_node.get_text(strip=True)
-                thumbnail = urljoin(base_url or list_url, thumbnail)
+                thumbnail = urljoin(base_url or list_url, thumbnail) if thumbnail else ""
 
         if title and link:
             items.append({"title": title, "url": link, "snippet": snippet, "thumbnail": thumbnail})

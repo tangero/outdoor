@@ -246,6 +246,19 @@ class Powerbanky(unittest.TestCase):
         self.assertEqual(lib.model_key("Nitecore NB10000 Gen 4 Power Bank"), lib.model_key("Nitecore NB10000 Gen4"))
         self.assertNotEqual(lib.model_key("Nitecore NB10000 Gen 3"), lib.model_key("Nitecore NB10000 Gen 4"))
 
+    def test_oddelovace_tisicu_ve_zdrojich(self):
+        for t in ("Sunslice Gravity 10'000 mAh", "Sunslice Gravity 10 000 mAh", "Sunslice Gravity 10,000mAh"):
+            self.assertTrue(recenze.names_exact_model(t, "Sunslice Gravity 10000", "Sunslice"), t)
+        self.assertFalse(recenze.names_exact_model("Sunslice Gravity 20'000 mAh", "Sunslice Gravity 10000", "Sunslice"))
+
+    def test_obrazek_z_meta(self):
+        html = '<div class="p"><a class="n" href="/x/">TYR <span>10000 mAh</span></a><meta itemprop="image" content="https://cdn.cz/a.jpg"></div>'
+        zdroj = {"name": "Viking", "list_url": "https://a.cz/v/", "item_selector": "div.p", "title_selector": "a.n",
+                 "link_selector": "a.n", "thumbnail_selector": "meta[itemprop=image]"}
+        with mock.patch.object(monitor, "fetch_url", return_value=html):
+            p = monitor.parse_scrape(zdroj, None)[0]
+        self.assertEqual((p["thumbnail"], p["title"]), ("https://cdn.cz/a.jpg", "TYR 10000 mAh"))
+
     def test_katalogova_hmotnost_se_nepouzije(self):
         c = {**C, "data": {"grams": [204]}}
         self.assertIn("204", novinky.describe(c))
@@ -254,7 +267,8 @@ class Powerbanky(unittest.TestCase):
 
 class HledaneModely(unittest.TestCase):
     def test_model_a_vlastnost(self):
-        for t in ("warmpeace viking 300", "salomon x ultra 4 gtx", "husky boston 5", "sir joseph rimo iii 600"):
+        for t in ("warmpeace viking 300", "salomon x ultra 4 gtx", "husky boston 5", "sir joseph rimo iii 600",
+                  "spacák sir joseph rimo 1000", "spacák solitaire 1000", "sunslice gravity 10000"):
             self.assertTrue(hledane_modely.je_model(t), t)
         for t in ("spacák do -10", "spacák do mínus 20", "batoh 40 l", "karimatka 140x200", "stan pro 2 osoby",
                   "4camping spacak", "powerbanka 20000", "swissten powerbanka 30000 mah", "karimatka 200cm", "péřový spacák"):

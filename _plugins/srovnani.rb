@@ -91,7 +91,7 @@ module Jekyll
         k = cislo(d["kapacita"])
         return "Powerbanky" unless k
         if k <= 10_000 then "Powerbanky do 10 000 mAh"
-        elsif k <= 20_000 then "Powerbanky 10 000–20 000 mAh"
+        elsif k <= 20_000 then "Powerbanky 10 001–20 000 mAh"
         else "Powerbanky nad 20 000 mAh"
         end
       when "boty"
@@ -115,9 +115,9 @@ module Jekyll
       "Stany pro tři a více" => "stanů pro tři a více", "Stany" => "stanů",
       "Letní spacáky" => "letních spacáků", "Třísezónní spacáky" => "třísezónních spacáků",
       "Zimní spacáky" => "zimních spacáků",
-      "Powerbanky do 10 000 mAh" => "powerbank do 10 000 mAh",
-      "Powerbanky 10 000–20 000 mAh" => "powerbank s 10 000–20 000 mAh",
-      "Powerbanky nad 20 000 mAh" => "powerbank nad 20 000 mAh", "Powerbanky" => "powerbank",
+      "Powerbanky do 10 000 mAh" => "powerbank do 10 000 mAh",
+      "Powerbanky 10 001–20 000 mAh" => "powerbank s 10 001–20 000 mAh",
+      "Powerbanky nad 20 000 mAh" => "powerbank nad 20 000 mAh", "Powerbanky" => "powerbank",
     }.freeze
 
     def s_jednotkou(v, jednotka)

@@ -83,7 +83,7 @@
   icon: "/assets/icon/powerbank.svg"
   rada:
     - { rozsah: "do 10 000 mAh", nazev: "Víkend, jen telefon" }
-    - { rozsah: "10 000–20 000 mAh", nazev: "Tři až pět dní" }
+    - { rozsah: "10 001–20 000 mAh", nazev: "Tři až pět dní" }
     - { rozsah: "nad 20 000 mAh", nazev: "Dlouhý trek, víc zařízení" }
   doporuceni:
     - { nazev: "Na víkend", podminky: { kapacita_do: 10000 } }

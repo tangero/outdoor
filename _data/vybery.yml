@@ -134,7 +134,7 @@
   podminky: { kapacita_do: 10000 }
   razeni: vaha
   tipy: [hodnoceni, vaha]
-  uvod: "Powerbanky na jednodenní a víkendové túry, seřazené od nejlehčí. Telefon z nich nabijete jednou až dvakrát."
+  uvod: "Powerbanky na jednodenní a víkendové túry, seřazené od nejlehčí. Model s 10 000 mAh nabije telefon asi dvakrát, s 5 000 mAh jednou a menší je jen na dobití v nouzi."
   rada: "Hmotnost srovnávejte jen u powerbank s podobnou kapacitou. Nejlehčí model v tabulce může mít poloviční kapacitu, a tedy i poloviční výdrž."
 
 - rubrika: powerbanky

@@ -30,7 +30,7 @@ TEMATA = {
 # Čísla s jednotkou, rozměr nebo teplota popisují vlastnost, ne model („batoh 40 l“, „spacák do -10“).
 VLASTNOST_RE = re.compile(r"\b(?:osob\w*|litr\w*|l|cm|kg|g|mm|denn\w*|stup\w*|let|rok\w*|kč|sekund\w*|ložnic\w*)\b|"
                           r"\d+\s?(?:l|cm|mm|kg)\b|\d+\s?x\s?\d+|°|(?:^|\s)-\s?\d+|\bm[ií]nus\b|"
-                          r"\b(?:do|od|pro|se)\s\d+|\b4camping\b|\d\s?mah\b|\b\d+\s?000\b", re.I)
+                          r"\b(?:do|od|pro|se)\s\d+|\b4camping\b|\d\s?mah\b|power\s?bank\w*.*\b\d+\s?000\b|\b\d+\s?000\b.*power\s?bank", re.I)
 DRUH_RE = re.compile(r"\b(?:batoh\w*|bot[ay]|karimatk\w*|stan\w*|spac[aá]k\w*|spac[ií]|pytel|pytle|power\s?bank\w*|"
                      r"p[aá]nsk\w*|d[aá]msk\w*)\b", re.I)
 

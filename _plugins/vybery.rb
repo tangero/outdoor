@@ -74,7 +74,9 @@ module Jekyll
         when "komfort_od" then (v = teplota(d["komfort"])) && v >= mez
         when "kapacita_od" then (v = cislo(d["kapacita"])) && v >= mez
         when "kapacita_do" then (v = cislo(d["kapacita"])) && v <= mez
-        when "energie_do" then (v = cislo(d["energie"])) && v <= mez
+        when "energie_do"
+          # Pojistka: naměřená (využitelná) energie je nižší než jmenovitá, proto kontrola i z kapacity při 3,7 V.
+          (v = cislo(d["energie"])) && v <= mez && (cislo(d["kapacita"]) || 0) * 3.7 / 1000 <= mez
         when "sex", "tvar", "typ", "napln" then d[klic].to_s.downcase == mez
         else raise "Neznámá podmínka výběru: #{klic}"
         end
