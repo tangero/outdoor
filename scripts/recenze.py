@@ -5,7 +5,7 @@ Automatické psaní recenzí z kandidátů ve stavu `vhodny` (_automat/kandidati
 Postup pro každý produkt:
   1. rešerše – stránka výrobce + nezávislé testy a srovnání (TinyFish Search/Fetch, záložně Exa),
   2. text recenze s redakčním verdiktem (Sonnet) a strukturovanými parametry,
-  3. kontrola faktů a redakční kvality (Haiku), při závažném problému až dvě opravy,
+  3. kontrola faktů a redakční kvality (Haiku), při závažném problému až tři opravy,
   4. zápis do _posts/<rubrika>/ a do _data/products.yml (automatické prolinkování).
 
 Bez aspoň dvou nezávislých zdrojů se recenze nepíše (stav `malo_zdroju`, nový pokus za 14 dní).
@@ -38,12 +38,13 @@ except ImportError:
         return re.sub(r"[-\s]+", "-", text).strip("-")
 
 MIN_SOURCES = 2
-FIX_ROUNDS = 2
+FIX_ROUNDS = 3
 MAX_SOURCES = 6
 SOURCE_CHARS = 12000
 RETRY_AFTER_DAYS = 14
 BRAND_PAUSE_DAYS = 14
-EST_COST_PER_REVIEW = 0.45  # USD, horní odhad: psaní ~0,11 + až 2 opravy po ~0,10 + kontroly
+EST_COST_PER_REVIEW = 0.30  # USD, horní odhad: psaní ~0,15 + až 3 opravy z cache po ~0,03 + kontroly
+MAX_FREE_FAILURES = 15  # kandidáti bez obrázku nebo zdrojů nic nestojí, do pokusů se nepočítají
 
 SKIP_DOMAINS = ("youtube.com", "youtu.be", "facebook.com", "instagram.com", "pinterest.",
                 "tiktok.com", "x.com", "twitter.com", "amazon.", "ebay.", "aliexpress.")
@@ -183,6 +184,9 @@ CHECK_SCHEMA = {
 }
 
 
+FIXABLE_FIELDS = ("telo", "title", "pro", "proti", "zduvodneni_hodnoceni")
+
+
 def writer_schema(rubrika: str) -> dict:
     num_or_null = {"type": ["number", "null"]}
     params: dict = {
@@ -222,6 +226,33 @@ def writer_schema(rubrika: str) -> dict:
     }
 
 
+def draft_schema(rubrika: str) -> dict:
+    """Společné schéma pro psaní i opravy. Musí být stejné: jiné schéma by zrušilo cache podkladů."""
+    return {
+        "type": "object",
+        "properties": {
+            "recenze": {"anyOf": [writer_schema(rubrika), {"type": "null"}],
+                        "description": "Celá recenze; při opravě null, pokud stačí `opravy`"},
+            "opravy": {
+                "type": "array",
+                "description": "Výměny úseků textu při opravě; při psaní nové recenze prázdné",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "pole": {"type": "string", "enum": list(FIXABLE_FIELDS)},
+                        "puvodni": {"type": "string", "description": "Přesný úsek, který je v poli právě jednou"},
+                        "nove": {"type": "string", "description": "Náhrada; prázdná = úsek smazat"},
+                    },
+                    "required": ["pole", "puvodni", "nove"],
+                    "additionalProperties": False,
+                },
+            },
+        },
+        "required": ["recenze", "opravy"],
+        "additionalProperties": False,
+    }
+
+
 # --------------------------------------------------------------------------- #
 # Výběr a rešerše
 # --------------------------------------------------------------------------- #
@@ -229,6 +260,17 @@ def writer_schema(rubrika: str) -> dict:
 def domain(url: str) -> str:
     host = urlparse(url).netloc.lower()
     return host[4:] if host.startswith("www.") else host
+
+
+def maker_domain(url: str) -> str:
+    """Doména výrobce bez subdomén: us.lowa.com → lowa.com, www.inov-8.com.mx → inov-8.com.mx."""
+    parts = domain(url).split(".")
+    national = len(parts) > 2 and len(parts[-1]) == 2 and parts[-2] in ("co", "com", "net", "org")
+    return ".".join(parts[-3 if national else -2:])
+
+
+def on_domain(url: str, base: str) -> bool:
+    return domain(url) == base or domain(url).endswith("." + base)
 
 
 def model_tokens(model: str, brand: str) -> list[str]:
@@ -306,30 +348,82 @@ def pick_candidates(queue: dict, count: int, only_id: str | None,
     return picked
 
 
-MD_IMAGE_RE = re.compile(r"!\[[^\]]*\]\((https?://[^)\s]+)\)")
+BAD_IMAGE_RE = re.compile(r"\.svg|logo|icon|sprite|badge|flag|payment|placeholder", re.I)
+NOT_PRODUCT_RE = re.compile(r"/(?:blogs?|news|stories|support|search)(?:/|$)", re.I)
 
 
-def page_images(markdown: str) -> list[str]:
-    """Obrázky produktu z markdownu stránky (bez log, ikon a SVG)."""
-    out = []
-    for url in MD_IMAGE_RE.findall(markdown):
-        low = url.lower()
-        if any(x in low for x in (".svg", "logo", "icon", "sprite", "badge", "flag", "payment")):
+def page_url(c: dict) -> str:
+    """Platná stránka produktu: nalezená náhrada za zrušenou adresu, jinak ta z monitoru."""
+    return c.get("url_aktualni") or c["url"]
+
+
+VARIANT_WORDS = {"gtx", "gore", "goretex", "wp", "waterproof", "mid", "low", "lo", "high", "pro", "plus", "max", "ultra",
+                 "lite", "lt", "light", "evo", "air", "insulated", "sl", "nd", "boa", "kids", "junior"}
+
+
+def same_model(text: str, model: str, brand: str) -> bool:
+    """Je v krátkém textu (název, adresa) přesně tenhle model? Musí sedět i číslo generace
+    („Forge 2.0“ × „Forge 3.0“) a nesmí přibýt jiné číslo („Transalper“ × „Transalper 24“) ani varianta („Forge“ × „Forge GTX“)."""
+    def words(t: str) -> set[str]:
+        t = re.sub(r"gore[- ]?tex", "gtx", t.lower())
+        return set(re.findall(r"[a-z]+|\d+", t))
+    wanted = words(model) - words(brand)
+    found = words(text)
+    extra = {w for w in found - words(model) - words(brand) if w.isdigit() or w in VARIANT_WORDS}
+    return bool(wanted) and wanted <= found and not extra
+
+
+def page_images(page: dict, model: str, brand: str) -> list[str]:
+    """Obrázky ze stránky výrobce: og:image, pak ty, které mají model v názvu souboru.
+
+    Ostatní vynecháváme, na stránce bývají i fotky jiných produktů.
+    """
+    named = [u for u in page.get("image_links") or []
+             if same_model(urlparse(u).path.rsplit("/", 1)[-1], model, brand)]
+    return [u for u in dict.fromkeys((page.get("og_images") or []) + named) if not BAD_IMAGE_RE.search(u)]
+
+
+def find_maker_url(c: dict) -> str:
+    """Najde u stejného výrobce novou adresu produktu, když ta z fronty už neplatí."""
+    maker = maker_domain(c["url"])
+    for r in lib.tinyfish_search(f"{c['model']} {maker}"):
+        if not on_domain(r["url"], maker):
             continue
-        if re.search(r"\.(jpe?g|png|webp)(\?|$)", low) or "/image" in low:
-            out.append(url)
-    return out
+        if NOT_PRODUCT_RE.search(urlparse(r["url"]).path) or r["url"] == c["url"]:
+            continue
+        if same_model(r["title"], c["model"], c["brand"]):
+            return r["url"]
+    return ""
 
 
-def research(c: dict, variants: list[str] | None = None) -> tuple[list[dict], list[str]]:
-    """Vrátí (podklady [{url, title, text, druh: vyrobce|nezavisly}], obrázky ze stránky výrobce)."""
-    model, brand = c["model"], c["brand"]
-    maker = domain(c["url"])
-    sources = []
+def maker_page(c: dict, max_chars: int = SOURCE_CHARS) -> dict:
+    """Stránka produktu u výrobce ({} když není). Zrušenou adresu zkusí nahradit novou.
 
-    page = lib.fetch_pages([c["url"]], max_chars=SOURCE_CHARS).get(c["url"])
-    maker_text = (page or {}).get("text", "")
-    images = page_images(maker_text)
+    Přesměrování na jinou stránku platí, jen když její název přesně odpovídá modelu.
+    """
+    def fits(page: dict, asked: str) -> bool:
+        if not page or not mentions_model(page["title"] + " " + page["text"], c["model"], c["brand"]):
+            return False
+        same_url = urlparse(page["url"]).path.rstrip("/") == urlparse(asked).path.rstrip("/")
+        return same_url or same_model(page["title"], c["model"], c["brand"])
+
+    url = page_url(c)
+    page = lib.fetch_pages([url], max_chars=max_chars).get(url) or {}
+    if fits(page, url):
+        return page
+    found = find_maker_url(c)
+    if found and found != url:
+        new = lib.fetch_pages([found], max_chars=max_chars).get(found) or {}
+        if fits(new, found):
+            log(f"   Nová adresa u výrobce: {found}")
+            c["url_aktualni"] = found
+            return new
+    return {}
+
+
+def maker_source(c: dict, page: dict, variants: list[str] | None = None) -> list[dict]:
+    """Podklad od výrobce: text stránky a data z katalogu."""
+    maker_text = page.get("text", "")
     extra = []
     data = c.get("data") or {}
     if data.get("grams"):
@@ -340,10 +434,16 @@ def research(c: dict, variants: list[str] | None = None) -> tuple[list[dict], li
         extra.append("Varianty produktu v katalogu výrobce: " + "; ".join(variants[:12]))
     if c.get("snippet") and c["snippet"] not in maker_text:
         extra.append("Popis z katalogu výrobce: " + c["snippet"])
-    if maker_text or extra:
-        sources.append({"url": c["url"], "title": (page or {}).get("title") or c["title"],
-                        "text": "\n".join(extra + [maker_text])[:SOURCE_CHARS], "druh": "vyrobce"})
+    if not maker_text and not extra:
+        return []
+    return [{"url": page_url(c), "title": page.get("title") or c["title"],
+             "text": "\n".join(extra + [maker_text])[:SOURCE_CHARS], "druh": "vyrobce"}]
 
+
+def independent_sources(c: dict) -> list[dict]:
+    """Nezávislé testy a zkušenosti majitelů [{url, title, text, druh}]."""
+    model, brand = c["model"], c["brand"]
+    maker = maker_domain(c["url"])
     result_sets = []
     seen = set()
     for q in (f"{model} review", f"{model} test", f"{model} vs", f"{model} alternatives",
@@ -352,7 +452,7 @@ def research(c: dict, variants: list[str] | None = None) -> tuple[list[dict], li
         for r in lib.tinyfish_search(q):
             u = r["url"]
             d = domain(u)
-            if d == maker or any(s in d for s in SKIP_DOMAINS) or u in seen:
+            if on_domain(u, maker) or any(s in d for s in SKIP_DOMAINS) or u in seen:
                 continue
             seen.add(u)
             found.append(u)
@@ -381,8 +481,8 @@ def research(c: dict, variants: list[str] | None = None) -> tuple[list[dict], li
                 independent.append({"url": r["url"], "title": r["title"], "text": r["text"], "druh": "nezavisly"})
             if len(independent) >= MAX_SOURCES:
                 break
-    log(f"   Podklady: výrobce {len(sources)}, nezávislé {len(independent)}")
-    return sources + independent, images
+    log(f"   Nezávislé podklady: {len(independent)}")
+    return independent
 
 
 def peers_table(reviews: list[dict], rubrika: str) -> str:
@@ -417,16 +517,27 @@ def format_sources(sources: list[dict]) -> str:
 # Psaní, kontrola, zápis
 # --------------------------------------------------------------------------- #
 
-def write_review(c: dict, sources: list[dict], reviews: list[dict]) -> dict:
+def writer_prompt(c: dict, sources: list[dict], reviews: list[dict]) -> tuple[str, dict]:
+    """Společný začátek pro psaní i opravy (system, blok s podklady), který se drží v cache."""
     rubrika = c["rubrika"]
     system = SYSTEM_WRITER + "\n\nUkázka jazyka existující recenze z rubriky; " \
         "neopisuj její obsah a u verdiktu dodrž výše uvedená nová pravidla:\n<ukazka>\n" \
         + style_sample(reviews, rubrika) + "\n</ukazka>"
-    user = (f"Napiš recenzi produktu {c['model']} do rubriky {rubrika}.\n\n"
-            f"Už recenzované produkty v rubrice (pro srovnání a kalibraci hodnocení):\n"
-            f"<recenzovane>\n{peers_table(reviews, rubrika)}\n</recenzovane>\n\n"
-            f"Podklady:\n{format_sources(sources)}")
-    return lib.claude_json(lib.MODEL_WRITER, system, user, writer_schema(rubrika), "recenze-psani")
+    context = (f"Už recenzované produkty v rubrice (pro srovnání a kalibraci hodnocení):\n"
+               f"<recenzovane>\n{peers_table(reviews, rubrika)}\n</recenzovane>\n\n"
+               f"Podklady:\n{format_sources(sources)}")
+    return system, {"type": "text", "text": context, "cache_control": {"type": "ephemeral"}}
+
+
+def write_review(c: dict, prompt: tuple[str, dict]) -> dict:
+    system, context = prompt
+    task = (f"Napiš recenzi produktu {c['model']} do rubriky {c['rubrika']}. "
+            "Vrať ji v poli `recenze`, pole `opravy` nech prázdné.")
+    result = lib.claude_json(lib.MODEL_WRITER, system, [context, {"type": "text", "text": task}],
+                             draft_schema(c["rubrika"]), "recenze-psani")
+    if not result.get("recenze"):
+        raise RuntimeError("Model nevrátil text recenze.")
+    return result["recenze"]
 
 
 PUBLISHED_FIELDS = ("title", "model", "parametry", "pro", "proti", "hodnoceni", "telo")
@@ -437,35 +548,57 @@ def check_review(draft: dict, sources: list[dict], reviews: list[dict], rubrika:
     user = (f"Recenze ke kontrole:\n<recenze>\n{json.dumps(published, ensure_ascii=False, indent=1)}\n</recenze>\n\n"
             f"Už recenzované produkty:\n<recenzovane>\n{peers_table(reviews, rubrika)}\n</recenzovane>\n\n"
             f"Podklady:\n{format_sources(sources)}")
-    result = lib.claude_json(lib.MODEL_TRIAGE, SYSTEM_CHECK, user, CHECK_SCHEMA, "recenze-kontrola", effort="high")
+    result = lib.claude_json(lib.MODEL_TRIAGE, SYSTEM_CHECK, user, CHECK_SCHEMA, "recenze-kontrola", effort="high",
+                             max_tokens=32000)
     return result.get("problemy", [])
 
 
-def fix_review(c: dict, draft: dict, problems: list[dict], sources: list[dict], reviews: list[dict]) -> dict:
-    rubrika = c["rubrika"]
-    user = (f"Oprav recenzi produktu {c['model']}. Kontrola faktů a redakční kvality našla tyto problémy:\n"
+def apply_fixes(draft: dict, fixes: list[dict]) -> tuple[dict, int]:
+    """Vymění úseky textu. Úsek, který v poli není právě jednou, přeskočí. Vrací (recenze, počet výměn)."""
+    out, applied = dict(draft), 0
+    for f in fixes:
+        field, old = f["pole"].lower(), f["puvodni"]
+        if field not in FIXABLE_FIELDS or not old or out[field].count(old) != 1:
+            log(f"   Oprava nesedí na text: {old[:80]}", verbose_only=True)
+            continue
+        out[field] = out[field].replace(old, f["nove"])
+        applied += 1
+    if applied:
+        out["telo"] = re.sub(r"\n{3,}", "\n\n", re.sub(r"(?<=\S) {2,}(?=\S)", " ", out["telo"]))
+    return out, applied
+
+
+def fix_review(c: dict, draft: dict, problems: list[dict], prompt: tuple[str, dict], last: bool = False) -> dict:
+    system, context = prompt
+    task = (f"Oprav recenzi produktu {c['model']}. Kontrola faktů a redakční kvality našla tyto problémy:\n"
             + "\n".join(f"- „{p['tvrzeni']}“: {p['problem']}" for p in problems)
             + "\n\nChybná tvrzení oprav podle podkladů nebo je odstraň; chybějící praktické závěry doplň. "
-            "Zbytek textu zachovej.\n\n"
-            f"<recenze>\n{json.dumps(draft, ensure_ascii=False, indent=1)}\n</recenze>\n\n"
-            f"Už recenzované produkty:\n<recenzovane>\n{peers_table(reviews, rubrika)}\n</recenzovane>\n\n"
-            f"Podklady:\n{format_sources(sources)}")
-    system = SYSTEM_WRITER
-    return lib.claude_json(lib.MODEL_WRITER, system, user, writer_schema(rubrika), "recenze-oprava")
+            "Stejnou chybu oprav všude, kde se v recenzi opakuje. Zbytek textu neměň.\n"
+            "Opravy vrať v poli `opravy` jako výměny celých vět (`puvodni` opiš přesně a tak dlouhé, "
+            "aby bylo v poli jen jednou) a `recenze` nech null. Celou recenzi vrať v poli `recenze` jen tehdy, "
+            "když je potřeba změnit parametry nebo známku.\n"
+            + ("Je to poslední oprava: sporná tvrzení vypusť a žádná nová fakta nepřidávej.\n" if last else "")
+            + f"\n<recenze>\n{json.dumps(draft, ensure_ascii=False, indent=1)}\n</recenze>")
+    result = lib.claude_json(lib.MODEL_WRITER, system, [context, {"type": "text", "text": task}],
+                             draft_schema(c["rubrika"]), "recenze-oprava")
+    if result.get("recenze"):
+        return result["recenze"]
+    fixed, applied = apply_fixes(draft, result.get("opravy") or [])
+    log(f"   Opraveno úseků: {applied} z {len(result.get('opravy') or [])}", verbose_only=True)
+    return fixed
 
 
 def find_image(c: dict, page_imgs: list[str]) -> str:
-    """První použitelný obrázek (náhled z monitoru → Shopify → og:image → stránka → Exa).
+    """První použitelný obrázek (náhled z monitoru → Shopify → stránka → og:image → Exa).
 
     S CLOUDINARY_URL ho nahraje do Cloudinary a vrátí nahranou URL; jinak (nebo když
     nahrání selže) bere obrázek, který projde přes Cloudinary fetch.
     """
     log(f"   Obrázky ze stránky výrobce: {len(page_imgs)}", verbose_only=True)
     tried = set()
-    for get in (lambda: [c.get("thumbnail") or ""], lambda: shopify_images(c["url"]),
-                lambda: [og_image(c["url"])], lambda: page_imgs[:3], lambda: [lib.exa_image(c["url"])]):
-        for url in get():
-            url = "https:" + url if url.startswith("//") else url
+    for get in (lambda: [c.get("thumbnail") or ""], lambda: shopify_images(page_url(c)),
+                lambda: page_imgs[:5], lambda: [og_image(page_url(c))], lambda: [lib.exa_image(page_url(c))]):
+        for url in (v for u in get() if u for v in lib.image_variants("https:" + u if u.startswith("//") else u)):
             if url and url not in tried and not re.search(r"logo|og[-_]?image|placeholder", url, re.I):
                 tried.add(url)
                 uploaded = lib.upload_image(url, slugify(c["model"]))
@@ -495,9 +628,13 @@ def og_image(page_url: str) -> str:
     if lib.requests is None:
         return ""
     try:
-        page = lib.requests.get(page_url, headers={"User-Agent": lib.USER_AGENT}, timeout=20).text
+        resp = lib.requests.get(page_url, headers={"User-Agent": lib.USER_AGENT}, timeout=20)
+        resp.raise_for_status()  # chybové stránky mívají og:image s obecnou fotkou
+        page = resp.text
     except Exception:
         return ""
+    if urlparse(resp.url).path.rstrip("/") != urlparse(page_url).path.rstrip("/"):
+        return ""  # přesměrováno jinam, fotka může patřit jinému produktu
     m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', page, flags=re.I) \
         or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', page, flags=re.I)
     return html.unescape(m.group(1)) if m else ""
@@ -596,16 +733,20 @@ def process(c: dict, reviews: list[dict], dry_run: bool, variants: list[str] | N
         c["status"] = "duplicitni"
         c["duplicita"] = existing[lib.model_key(c["model"])]
         return f"už recenzováno ({c['duplicita']})"
-    sources, page_imgs = research(c, variants)
-    if len([s for s in sources if s["druh"] == "nezavisly"]) < MIN_SOURCES:
-        c["status"] = "malo_zdroju"
-        return "málo nezávislých zdrojů"
-    image = find_image(c, page_imgs)
+    # Obrázek před rešerší: chybí nejčastěji a jeho hledání je rychlé.
+    page = maker_page(c)
+    image = find_image(c, page_images(page, c["model"], c["brand"]))
     if not image:
         c["status"] = "chybi_obrazek"
         return "chybí obrázek"
+    independent = independent_sources(c)
+    if len(independent) < MIN_SOURCES:
+        c["status"] = "malo_zdroju"
+        return "málo nezávislých zdrojů"
+    sources = maker_source(c, page, variants) + independent
 
-    draft = write_review(c, sources, reviews)
+    prompt = writer_prompt(c, sources, reviews)
+    draft = write_review(c, prompt)
     for round_no in range(FIX_ROUNDS + 1):
         problems = [p for p in check_review(draft, sources, reviews, c["rubrika"]) if p["zavaznost"] == "vysoka"]
         if not problems:
@@ -614,7 +755,7 @@ def process(c: dict, reviews: list[dict], dry_run: bool, variants: list[str] | N
         for p in problems:
             log(f"     - {p['tvrzeni'][:100]}: {p['problem'][:160]}")
         if round_no < FIX_ROUNDS:
-            draft = fix_review(c, draft, problems, sources, reviews)
+            draft = fix_review(c, draft, problems, prompt, last=round_no == FIX_ROUNDS - 1)
     if problems:
         c["status"] = "neproslo_kontrolou"
         c["problemy"] = problems[:5]
@@ -675,11 +816,11 @@ def main():
 
     results = []
     written = 0
-    attempts = 0
+    attempts = free_failures = 0
     for c in picked:
-        if written >= args.pocet or attempts >= args.pocet * 4:
+        if written >= args.pocet or attempts >= args.pocet * 4 or free_failures >= MAX_FREE_FAILURES:
             break
-        attempts += 1
+        spent_before = lib.spent_this_week()
         if lib.spent_this_week() + EST_COST_PER_REVIEW > lib.weekly_limit():
             log(f"⛔ Další recenze by překročila týdenní limit {lib.weekly_limit()} USD.")
             break
@@ -696,6 +837,10 @@ def main():
         if args.dry_run and c.get("status") != "chyba":
             c["status"] = status_before
         log(f"   → {msg}")
+        if lib.spent_this_week() > spent_before:
+            attempts += 1
+        else:
+            free_failures += 1
         if msg.startswith("hotovo"):
             written += 1
         results.append(f"- {c['model']} ({c['rubrika']}): {msg}")
