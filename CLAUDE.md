@@ -36,7 +36,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   se sám sestaví a nasadí (Jekyll 4 včetně `_plugins/`). Ověření: `npx wrangler pages
   deployment list --project-name outdoor`.
 - **Jekyll 4 + kramdown (GFM)**, šablona Mediumish (Bootstrap, jQuery, lunr.js).
-  Pluginy: paginate, sitemap, feed, seo-tag. AdSense zapnutý v `_config.yml`.
+  Pluginy: paginate, sitemap, feed, seo-tag.
 - **Obsah:** recenze v `_posts/<rubrika>/RRRR-MM-DD-slug.md`, obecné články přímo
   v `_posts/`. Permalink `/:categories/:title/` → např. `/batohy/osprey-exos-48-osprey-exos-58/`.
   Krátké **novinky** výrobců jsou samostatná kolekce `_novinky/` (`/novinky/<slug>/`,
@@ -168,6 +168,9 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   `_posts/soubory z designu.zip`, soubor `Terminal`. Mazat jen na pokyn.
 
 ## Pracovní dohoda
+
+**Navázání.** Na začátku session si přečti `docs/todo.md` → `## Kde jsme skončili` a navaž na první krok.
+Složka `docs/` je jen lokální (`.git/info/exclude`): repozitář je veřejný a Jekyll by ji publikoval. Necommituj ji.
 
 **Než začneš.** U netriviálního úkolu (3+ kroků nebo zásah do buildu/deploye)
 napiš stručný plán a počkej na souhlas. Předpoklady vyslov nahlas.
