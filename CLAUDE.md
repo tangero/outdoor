@@ -22,7 +22,8 @@ python scripts/novinky.py --pocet 3 --dry-run --verbose       # novinky do _auto
 python -m unittest discover scripts     # testy automatu, bez sítě a zdarma
 gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý automat v Actions nanečisto
                                         # (pocet=0 jen novinky; -f limit=N kolik třídit, -f novinky=N,
-                                        #  -f rubrika=batohy,karimatky jen vybrané rubriky; i pro rezim=recenze)
+                                        #  -f rubrika=batohy,karimatky jen vybrané rubriky; i pro rezim=recenze,
+                                        #  ten s --ref <větev> commitne ostrou recenzi do větve, ne do main)
 ```
 
 - Klíče (`ANTHROPIC_API_KEY`, `EXA_API_KEY`, `TINYFISH_API_KEY`, `CLOUDINARY_URL`) jsou jen v GitHub
@@ -56,7 +57,8 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   boty podle `tvar`, spacáky podle komfortní teploty, powerbanky podle kapacity), pořadí podle hmotnosti (u bot podle hodnocení, váhy bot nejsou jednotné),
   zdůvodnění známky z řádku `**Hodnocení:** X/10` (automat ho doplní z `zduvodneni_hodnoceni`). Pod textem hodnocení reakcemi (`mg-comments`
   z vibecoding.cz, vypnutí `rating: false`, slug je `vybavenidoprirody-<cesta>` a nesmí se měnit,
-  ruční přepis `rating_slug`) a rozbalovací seznam `zdroje`. „Naše akce“ plní `assets/js/promo.js`
+  ruční přepis `rating_slug`) a rozbalovací seznam `zdroje`. Recenze jsou podepsané (`autor_recenzi` v `_config.yml`: řádek pod nadpisem
+  s odkazem na `/about` a `Person` v JSON-LD z `seo_recenze.rb`), ostatní články podpis nemají. „Naše akce“ plní `assets/js/promo.js`
   z `vibecoding.cz/api/active-promotion` (správa v admin/promo); bez odpovědi zůstane skrytý.
   Obě API vyžadují doménu webu v CORS allowlistu vibecoding.cz. Google AdSense je vypnutý.
 - **Reklamní blok Kronium.cz (`_includes/partner.html`, styly `prt*`):** na počítači pod nadpisem článku a rubriky (vidět hned po načtení), na mobilu až pod obsahem, tři produkty z `_data/partneri.yml`
@@ -142,7 +144,8 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   položky přenes do `_data/products.yml` (plugin čte jen ten). Automat zapisuje sám.
 - **Nový sledovaný výrobce:** záznam do `_automat/zdroje.yml`. Nejdřív zkus, jestli
   má `/products.json` (Shopify, zdarma; výprodeje a „seconds“ vyřaď přes `exclude_title`); jinak `exa` s doménou výrobce, nebo `tinyfish`
-  se stránkou novinek a `product_url_pattern`; české značky bez Shopify čte `scrape` z výpisu kategorie (CSS selektory, zdarma). Ověř `--dry-run --only <name>`.
+  se stránkou novinek a `product_url_pattern`; české značky bez Shopify čte `scrape` z výpisu kategorie (CSS selektory, zdarma). Ověř `--dry-run --only <name>`;
+  samotný `curl` u Shopify často vrací 429, i když monitoru katalog funguje.
 - **Commity:** krátce česky; automatické commity bota mají prefix `Auto:`, PR s
   recenzemi jsou z větví `recenze/<datum>`.
 
