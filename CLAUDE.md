@@ -102,7 +102,8 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
      psaní i opravy mají společný system, schéma a blok podkladů, jinak se zruší cache) →
      `_posts/<rubrika>/` + záznam do `_data/products.yml`. Workflow commitne články i stav
      fronty rovnou do `main` (majitel je prochází a opravuje dodatečně). Značky z posledních
-     14 dní dostávají přednost až po ostatních.
+     14 dní dostávají přednost až po ostatních. Nezávislý zdroj musí jmenovat celý model včetně čísla (`names_exact_model`),
+     u výrobců na doméně `.cz` se hledá i česky. Věty o „podkladech“ a interním přehledu (`META_RE`) jdou do oprav, zbylé recenzi zastaví.
   4. `novinky.py` (denně po třídění, 3 kusy, ~0,012 USD/ks, vlastní strop 0,5 USD/týden)
      napíše krátké představení čerstvých kandidátů (ne starých draftů) podle stránky výrobce,
      katalogu a existujících recenzí; závěrečný „Náš pohled“ doporučí použití a případnou
@@ -139,7 +140,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   položky přenes do `_data/products.yml` (plugin čte jen ten). Automat zapisuje sám.
 - **Nový sledovaný výrobce:** záznam do `_automat/zdroje.yml`. Nejdřív zkus, jestli
   má `/products.json` (Shopify, zdarma; výprodeje a „seconds“ vyřaď přes `exclude_title`); jinak `exa` s doménou výrobce, nebo `tinyfish`
-  se stránkou novinek a `product_url_pattern`. Ověř `--dry-run --only <name>`.
+  se stránkou novinek a `product_url_pattern`; české značky bez Shopify čte `scrape` z výpisu kategorie (CSS selektory, zdarma). Ověř `--dry-run --only <name>`.
 - **Commity:** krátce česky; automatické commity bota mají prefix `Auto:`, PR s
   recenzemi jsou z větví `recenze/<datum>`.
 
@@ -152,6 +153,11 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   Interní soubory (skripty, data automatu) patří do `_automat/` nebo do `exclude`.
 - **`workflow_dispatch` jde jen pro workflow, který už je na `main`** — proto je
   celý automat v jednom `monitor.yml` (dá se pustit `--ref <větev>`).
+- **Test automatu nic neukládá** (`rezim=test`): ani frontu, ani útratu do `_automat/naklady.json`. Třídění bere nejdřív staré položky fronty,
+  k čerstvě přidanému zdroji se malý `limit` nedostane. Než pustíš test nové rubriky, spočítej čekající položky a zadej `-f rubrika=…`.
+- **Nová rubrika:** zdroje a třídění musí jít do `main` společně, jinak třídění nové produkty zamítne. Po prvním třídění obnov
+  `hledanost.json`, nezměřené modely nemají přednost. Rubrika bez článků jde v nejbližším běhu recenzí na řadu první.
+- **`cislo` v `srovnani.rb` zahazuje znaménko.** Na teploty používej `teplota`.
 - **PR z Actions:** vyžaduje v Settings → Actions → General zapnuté „Allow GitHub
   Actions to create and approve pull requests". Bez toho workflow jen pushne větev
   `recenze/…` a vypíše varování.

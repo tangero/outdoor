@@ -1,5 +1,11 @@
 # Mediumish Jekyll Theme - Change Log
 
+## 2026-12-25 (spacáky)
+- Nová rubrika Spacáky: průvodce, filtry a řazení podle komfortní teploty, `/spacaky/prehled/`, srovnávací stránky od pěti recenzí. Zdroje Warmpeace, Sir Joseph, Husky, Pinguin a Yate.
+- Recenze: nezávislý zdroj musí jmenovat přesný model, věty o podkladech a interním přehledu kontrola nepustí.
+- `scripts/hledane_modely.py` ukládá hledané modely po rubrikách z Google Ads.
+- Reklamní blok je na počítači hned pod nadpisem článku a rubriky, na mobilu dál pod obsahem.
+
 ## 2026-12-25 (reklama)
 - Reklamní blok Kronium.cz pod recenzemi a v rubrikách, ceny a dostupnost denně z produktového feedu (`scripts/partneri.py`).
 
