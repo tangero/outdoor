@@ -57,7 +57,7 @@ Jak jsem se rozhodl já? Sepsal jsem si pár modelů na papírek, rozhodl se kou
 
 ## A co boty a sandály Keen?
 
-Často se mě na ně lidé ptají. Mají obecně širší střih, takže sednou lidem s širším chodidlem. Lidé si ale zvykli brát do hor jejich sandály, a to nejsou boty do terénu. Jsou skvělé na prašné cestě pár kilometrů od hotelu nebo k vodě, ale nic víc.
+Často se mě na ně lidé ptají. Mají obecně širší střih, takže sednou lidem s širším chodidlem. Lidé si ale zvykli brát do hor jejich sandály, třeba Hyperporty nebo Astoria, a to nejsou boty do náročného terénu. Jsou skvělé na prašné cestě pár kilometrů od hotelu nebo k vodě, ale nic víc. Do hor hledejte spíš uzavřené trekové modely.
 
 ## Jak se o boty starat
 

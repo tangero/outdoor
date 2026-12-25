@@ -6,7 +6,7 @@ nadpis: "Karimatky: nafukovací, samonafukovací a pěnové"
 description: "Jak vybrat karimatku podle R-faktoru, typu, tloušťky a váhy. Recenze a srovnání nafukovacích, samonafukovacích i pěnových karimatek na léto i zimu."
 name: "karimatky"
 permalink: /karimatky/
-uvod: "Na léto stačí karimatka s R-faktorem do 3, od jara do podzimu volte 3 až 5 a na sníh nad 5. Nafukovací je nejlehčí a nejskladnější, samonafukovací pohodlná a univerzální, pěnová levná a prakticky nezničitelná."
+uvod: "Na léto stačí karimatka s R-faktorem do 3, od jara do podzimu volte 3 až 5 a na sníh nad 5. Nafukovací se nejlíp sbalí a při stejném teple bývá nejlehčí, samonafukovací pohodlná a univerzální, pěnová levná a prakticky nezničitelná."
 ---
 
 Je to prosté: jak si ustelete, tak se vyspíte. Karimatka dělá měkkost, ale hlavně izoluje od chladu ze země. Ve dvaceti se dá leccos přežít, s přibývajícím věkem ale budete chtít lepší tepelný komfort. Pokud jezdíte do přírody přes noc, vyplatí se investovat do karimatky i spacáku.
@@ -15,7 +15,7 @@ Je to prosté: jak si ustelete, tak se vyspíte. Karimatka dělá měkkost, ale 
 
 | Typ | Výhody | Nevýhody | Komu sedne |
 | --- | --- | --- | --- |
-| Nafukovací | lehká, malá po sbalení, silná vrstva pod tělem | dá se propíchnout, některé šustí | treky, kde nesete všechno na zádech |
+| Nafukovací | malá po sbalení, často lehká, silná vrstva pod tělem | dá se propíchnout, některé šustí | treky, kde nesete všechno na zádech |
 | Samonafukovací | pohodlná, stabilní, část vzduchu nasaje sama | těžší a objemnější | kempování, auto, kratší túry |
 | Pěnová | levná, nedá se propíchnout, hned připravená | objemná, tenká a méně izoluje | léto, sezení, podložka pod jinou karimatku |
 
@@ -43,11 +43,11 @@ Nafukovací karimatku v zimě plňte vakem nebo pumpou, ne dechem. Vlhkost z dec
 
 ## Tloušťka, šířka a délka
 
-- **Tloušťka** rozhoduje o pohodlí, ne o teple. Kdo spí na boku, ocení aspoň 6 cm, na zádech stačí méně.
+- **Tloušťka** rozhoduje hlavně o pohodlí. Kdo spí na boku, ocení aspoň 6 cm, na zádech stačí méně.
 - **Šířka** kolem 51 cm je běžný základ. Pokud se v noci otáčíte, hledejte širší verzi.
 - **Délka** může být kratší, když chcete šetřit váhu. Pod nohy si dáte prázdný batoh.
 
-Tlustá karimatka bez izolační výplně může studit, protože vzduch uvnitř proudí. Nenechte se proto zmást výškou a dívejte se na R-faktor.
+U pěnových karimatek ze stejného materiálu znamená větší tloušťka i víc tepla. U nafukovacích to neplatí: tlustý model bez izolační výplně může studit, protože vzduch uvnitř proudí. Různé typy proto porovnávejte podle R-faktoru.
 
 ## Kolik má karimatka vážit
 

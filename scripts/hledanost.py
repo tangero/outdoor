@@ -60,9 +60,10 @@ def main() -> None:
         if r.status_code != 200:
             sys.exit(f"Google Ads API: {r.status_code} {re.sub(r'[0-9]{6,}', '#', r.text[:300])}")
         nalezeno.update(precti(r.json().get("results", [])))
-    modely = {d: nalezeno.get(d, 0) for d in dotazy}
+    # Co Google nevrátil, to neměříme jako nulu: recenze.py řadí nezměřené modely doprostřed.
+    modely = {d: nalezeno[d] for d in dotazy if d in nalezeno}
     lib.save_json(lib.DEMAND_PATH, {"aktualizovano": lib.now_iso(), "modely": modely})
-    print(f"✅ {len(modely)} modelů, z toho {sum(v >= lib.DEMAND_HIGH for v in modely.values())} "
+    print(f"✅ {len(modely)} z {len(dotazy)} modelů, z toho {sum(v >= lib.DEMAND_HIGH for v in modely.values())} "
           f"s hledaností aspoň {lib.DEMAND_HIGH} měsíčně")
 
 

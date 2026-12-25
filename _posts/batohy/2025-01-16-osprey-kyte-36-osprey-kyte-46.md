@@ -10,19 +10,19 @@ vaha: 1500
 objem: 36
 material: 210D nylonová ripstop, 420HD nylon
 sex: ženy
-pro: Nastavitelný Anti-Gravity zádový systém, integrovaný plášť proti dešti, ergonomické uložení vybavení.
+pro: Nastavitelný zádový systém AirScape, integrovaný plášť proti dešti, ergonomické uložení vybavení.
 proti: Vyšší hmotnost proti ultraleicht modelům, omezené boční přístupové kapsy.
 hodnoceni: 9
 ---
 
 
-Osprey Kyte 36 je nejprodávanější model v řadě, určený pro vícedenní trekking s nosností do 14 kg. Jeho silnou stránkou je kombinace nastavitelného zádového systému Anti-Gravity a logického členění prostoru. Kyte 46 nabízí větší objem pro delší expedice, ale zachovává stejnou konstrukci. Oba batohy jsou optimalizovány pro ženskou anatomii – užší ramenní popruhy a tvarovaný bederní pás. Popularitu si získaly díky ventilaci zad a univerzálnímu využití na středně náročné trasy.
+Osprey Kyte 36 je nejprodávanější model v řadě, určený pro vícedenní trekking s nosností do 14 kg. Jeho silnou stránkou je kombinace nastavitelného zádového systému AirScape a logického členění prostoru. Kyte 46 nabízí větší objem pro delší expedice, ale zachovává stejnou konstrukci. Oba batohy jsou optimalizovány pro ženskou anatomii – užší ramenní popruhy a tvarovaný bederní pás. Popularitu si získaly díky ventilaci zad a univerzálnímu využití na středně náročné trasy.
 
 ![Osprey Kyte 36](https://res.cloudinary.com/dvwv5cne3/image/fetch/w_auto,h_450,c_fill,g_auto,f_auto,q_auto/https://www.trekitt.co.uk/images/products/archive/k/ky/kyte_36_s19_side_icelake_green_web.jpg?width=1920&format=webp)
 
 ## Klíčové parametry a konstrukce
-- **Zádový systém Anti-Gravity**: Pěnové lamely přiléhají k zádům bez tlakových bodů. Umožňuje nastavení délky torsa (S/M nebo M/L).
-- **Ventilace AirScape**: Mezera mezi zády a batohem vytvořená profilovanou meshovou strukturou.
+- **Zádový systém AirScape**: Pěnové lamely přiléhají k zádům bez tlakových bodů. Umožňuje nastavení délky torsa (S/M nebo M/L).
+- **Ventilace**: Mezera mezi zády a batohem vytvořená profilovanou meshovou strukturou.
 - **Materiál**: 210D nylonová ripstop v tělese, 420HD nylon na dně. Odolává abrasi, ale není zcela odolný proti ostrým hranám skal.
 - **Příslušenství**: Integrovaný plášť proti dešti v samostatné kapse, boční kompresní popruhy s možností upevnění trekových holí, spodní přístup k hlavnímu úložnému prostoru.
 
@@ -40,8 +40,8 @@ Osprey Kyte 36 je nejprodávanější model v řadě, určený pro vícedenní t
 
 | Parametr           | Osprey Kyte 36      | Deuter Futura Pro 34 | Gregory Jade 38      |
 |--------------------|---------------------|-----------------------|-----------------------|
-| **Zádový systém**  | Anti-Gravity        | VariQuick             | Response A3           |
-| **Ventilace**       | AirScape (vzduchová mezera) | AirContact (3D mesh) | Venturi (kanály)      |
+| **Zádový systém**  | AirScape            | VariQuick             | Response A3           |
+| **Ventilace**       | profilovaná pěna se síťovinou | AirContact (3D mesh) | Venturi (kanály)      |
 | **Hmotnost**        | 1500 g              | 1350 g                | 1450 g                |
 | **Plášť proti dešti** | Integrovaný      | Nutno dokoupit        | Integrovaný           |
 | **Cena (přibližně)**| 3 900 Kč           | 3 500 Kč              | 3 700 Kč              |
@@ -53,7 +53,7 @@ Kyte 36 je vhodný pro turistky plánující 2–4 denní túry s nutností nosi
 Pro jednodenní výlety bez potřeby nosit stan je Kyte 36 zbytečně objemný – lépe poslouží Osprey Tempest 20. Kyte 46 doporučuji pro expedice s nosností nad 15 kg, kde využijete dodatečný objem a pevnější konstrukci.
 
 ## Závěrečné zhodnocení
-Osprey Kyte 36 a 46 nabízí kompromis mezi nosností a komfortem. Anti-Gravity systém minimalizuje únavu zad při plném naložení, ale za cenu vyšší hmotnosti. Konkurence sází na lehčí materiály, ale často obětují ergonomii. Kyte 36 je bezpečná volba pro pravidelné turistky, které nechtějí experimentovat s neověřenými konstrukcemi.
+Osprey Kyte 36 a 46 nabízí kompromis mezi nosností a komfortem. Systém AirScape minimalizuje únavu zad při plném naložení, ale za cenu vyšší hmotnosti. Konkurence sází na lehčí materiály, ale často obětují ergonomii. Kyte 36 je bezpečná volba pro pravidelné turistky, které nechtějí experimentovat s neověřenými konstrukcemi.
 
 **Hodnocení:** 9/10  
 Body strhávám za vyšší hmotnost a absenci bočního zipu. Přidávám za univerzálnost a integrovanou ochranu proti dešti.

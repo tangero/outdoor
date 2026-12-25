@@ -56,7 +56,7 @@ Hlídejte hlavně celkovou váhu na zádech. Prázdný batoh je jen její malá 
 
 ## Materiál a déšť
 
-Batohy se šijí hlavně z nylonu a polyesteru. Nylon je při stejné váze odolnější, polyester levnější. Číslo s písmenem D (denier) udává tloušťku vlákna: vyšší hodnota obvykle znamená odolnější a těžší látku.
+Batohy se šijí hlavně z nylonu a polyesteru. Nylon je při stejné váze odolnější, polyester levnější. Číslo s písmenem D (denier) udává hmotnost příze na 9 kilometrů délky: u stejného materiálu vyšší hodnota obvykle znamená odolnější a těžší látku.
 
 Vodoodpudivá úprava zadrží krátkou přeháňku, ne celodenní déšť, protože voda proniká švy a zipy. Počítejte proto s pláštěnkou na batoh a spacák i suché oblečení mějte uvnitř v nepromokavém vaku.
 
