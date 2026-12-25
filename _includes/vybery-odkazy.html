@@ -1,0 +1,10 @@
+{% comment %} Odkazy na srovnávací stránky rubriky (_plugins/vybery.rb). Parametry: rubrika, krome (URL aktuální stránky). {% endcomment %}
+{%- assign vybery = site.data.vybery_hotove | where: "rubrika", include.rubrika -%}
+{%- if include.krome -%}{%- assign vybery = vybery | where_exp: "v", "v.url != include.krome" -%}{%- endif -%}
+{%- if vybery.size > 0 -%}
+<ul class="hp-znacky">
+    {%- for v in vybery %}
+    <li><a href="{{ site.baseurl }}{{ v.url }}">{{ v.nazev }} <span class="hp-pocet">{{ v.pocet }}</span></a></li>
+    {%- endfor %}
+</ul>
+{%- endif -%}
