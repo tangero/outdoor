@@ -27,3 +27,18 @@ description: "Batohy, boty a karimatky z našich recenzí v přehledných tabulk
         {%- endfor %}
     </div>
 </section>
+
+{%- if site.data.vybery_hotove.size > 0 %}
+<section class="hp-sekce" aria-labelledby="srv-vybery">
+    <div class="hp-sekce__hlava">
+        <h2 id="srv-vybery">Podle použití</h2>
+    </div>
+    {%- for rubrika in site.data.rubriky -%}
+    {%- capture odkazy -%}{%- include vybery-odkazy.html rubrika=rubrika.name -%}{%- endcapture -%}
+    {%- if odkazy contains "<li>" %}
+    <h3 class="srv-rubrika">{{ rubrika.title }}</h3>
+    {{ odkazy }}
+    {%- endif -%}
+    {%- endfor %}
+</section>
+{%- endif %}

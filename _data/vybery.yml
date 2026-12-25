@@ -1,0 +1,93 @@
+# Srovnávací stránky složené z parametrů recenzí (_plugins/vybery.rb, _layouts/vyber.html).
+# Stránka vznikne, jen když podmínkám vyhoví aspoň 5 recenzí; nová recenze se zařadí sama.
+#   podminky: vaha_do (g, méně než), objem_od/objem_do (l), r_nad, sex, tvar
+#   vynechat: adresy recenzí, které podmínce vyhoví, ale na stránku nepatří
+#   razeni: vaha | objem | r | hodnoceni;  tipy: hodnoceni | vaha | r
+- rubrika: batohy
+  slug: do-1-kg
+  title: "Lehké batohy do 1 kg"
+  kratce: "Batohy do 1 kg"
+  description: "Batohy s hmotností do 1 kg z našich recenzí: hmotnost, objem a známka v jedné tabulce, nejlehčí a nejlépe hodnocené modely."
+  podminky: { vaha_do: 1000 }
+  razeni: vaha
+  tipy: [hodnoceni, vaha]
+  uvod: "Všechny batohy z našich recenzí, které prázdné váží méně než jeden kilogram. Najdete tu malé batohy na den i ultralehké modely na vícedenní treky, proto vedle hmotnosti sledujte i objem."
+  rada: "Nízká hmotnost má vždycky důvod: tenčí látku, jednodušší záda, slabší bederák nebo prostě malý objem. Porovnávejte proto batohy podobné velikosti a v recenzi si ověřte, jakou zátěž model ještě pohodlně unese."
+
+- rubrika: batohy
+  slug: 20-35-l
+  title: "Batohy na jednodenní túru: 20 až 35 litrů"
+  kratce: "Batohy 20–35 l"
+  description: "Batohy o objemu 20 až 35 litrů na jednodenní túru: srovnání recenzovaných modelů podle hmotnosti, objemu a známky."
+  podminky: { objem_od: 20, objem_do: 35 }
+  razeni: hodnoceni
+  tipy: [hodnoceni, vaha]
+  uvod: "Do batohu o objemu 20 až 35 litrů se vejde výbava na celodenní túru: vrstva navíc, nepromokavá bunda, jídlo a voda. Tady jsou všechny modely této velikosti, které jsme recenzovali."
+  rada: "Na léto a lehkou výbavu stačí spodní hranice, na podzim a do hor se hodí spíš 28 litrů a víc. Při stejném objemu rozhoduje hlavně zádový systém: odvětraná síť chladí, záda přiléhající k tělu zase líp drží v terénu."
+
+- rubrika: batohy
+  slug: od-60-l
+  title: "Velké trekové batohy od 60 litrů"
+  kratce: "Batohy od 60 l"
+  description: "Trekové batohy od 60 litrů na týden a déle: srovnání recenzovaných modelů podle hmotnosti, objemu a známky."
+  podminky: { objem_od: 60 }
+  razeni: hodnoceni
+  tipy: [hodnoceni, vaha]
+  uvod: "Batohy od 60 litrů jsou na týdenní a delší treky se stanem, spacákem a zásobou jídla. V tabulce jsou všechny takové modely z našich recenzí."
+  rada: "U velkého batohu je důležitější nosný systém než pár ušetřených stovek gramů. Nejlehčí modely počítají s lehkou výbavou; pokud nesete těžký náklad, vybírejte podle bederáku a nastavení zad a batoh si před koupí zkuste naložený."
+
+- rubrika: batohy
+  slug: damske
+  title: "Dámské batohy"
+  kratce: "Dámské batohy"
+  description: "Dámské turistické a trekové batohy z našich recenzí: srovnání podle objemu, hmotnosti a známky."
+  podminky: { sex: "ženy" }
+  razeni: objem
+  tipy: [hodnoceni, vaha]
+  uvod: "Batohy, které výrobci nabízejí v dámském střihu, od malých na jednodenní výlet po velké trekové. Seřazené jsou podle objemu."
+  rada: "Dámský střih obvykle znamená kratší záda, užší a jinak tvarované popruhy a upravený bederák. Rozhoduje ale délka vašich zad, ne štítek: pokud vám sedí unisex model, není důvod se mu vyhýbat."
+
+- rubrika: karimatky
+  slug: do-500-g
+  title: "Lehké karimatky do 500 g"
+  kratce: "Karimatky do 500 g"
+  description: "Karimatky s hmotností do 500 g z našich recenzí: hmotnost, R-faktor a známka v jedné tabulce."
+  podminky: { vaha_do: 500 }
+  razeni: vaha
+  tipy: [hodnoceni, vaha, r]
+  uvod: "Karimatky z našich recenzí, které váží méně než 500 gramů. U každé je vedle hmotnosti i R-faktor, protože dvě stejně lehké karimatky mohou izolovat úplně jinak."
+  rada: "Pro letní noci stačí R-faktor do 3, na jaro a podzim hledejte 3 až 5. Hmotnost výrobci uvádějí pro konkrétní velikost, širší a delší verze stejného modelu bude těžší."
+
+- rubrika: karimatky
+  slug: zimni
+  title: "Zimní karimatky s R-faktorem nad 5"
+  kratce: "Zimní karimatky"
+  description: "Karimatky na zimu s R-faktorem nad 5: srovnání recenzovaných modelů podle izolace, hmotnosti a známky."
+  podminky: { r_nad: 5 }
+  razeni: r
+  tipy: [r, vaha, hodnoceni]
+  uvod: "Na sněhu a zmrzlé zemi rozhoduje izolace zespodu. Tady jsou karimatky z našich recenzí s R-faktorem nad 5, seřazené od nejteplejší."
+  rada: "Pozor na hmotnost: v tabulce jsou lehké karimatky na záda i těžké do auta a základního tábora. R-faktory se sčítají, takže ke karimatce, kterou už máte, můžete na zimu přidat pěnovou podložku."
+
+- rubrika: boty
+  slug: nizke
+  title: "Nízké turistické a trailové boty"
+  kratce: "Nízké boty"
+  description: "Nízké turistické a trailové boty z našich recenzí: srovnání podle určení a známky."
+  podminky: { tvar: "nízké" }
+  vynechat: ["/boty/scarpa-drago-xt/"]   # lezečka
+  razeni: hodnoceni
+  tipy: [hodnoceni]
+  uvod: "Nízké boty z našich recenzí, od běžeckých trailových po turistické s pevnější podešví. Seřazené jsou podle známky."
+  rada: "Nízká bota je lehčí a pohyblivější, kotník ale nepodrží. S těžkým batohem nebo v suti zvažte střední výšku. Verze s membránou udrží sucho v mokré trávě, v horku je v ní ale tepleji a pomaleji schne."
+
+- rubrika: boty
+  slug: vysoke
+  title: "Vysoké boty do hor a na trek"
+  kratce: "Vysoké boty"
+  description: "Vysoké trekové a horské boty z našich recenzí: srovnání podle určení a známky."
+  podminky: { tvar: "vysoké" }
+  razeni: hodnoceni
+  tipy: [hodnoceni]
+  uvod: "Vysoké boty z našich recenzí na treky s těžkým batohem, skalnatý terén a zimní hory. Seřazené jsou podle známky."
+  rada: "Trekové a expediční boty se liší hlavně tuhostí podešve: tužší drží na skále a s mačkami, na dlouhé cestě po rovině ale unaví. Podívejte se proto nejdřív na sloupec Určení a teprve potom na známku."

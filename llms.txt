@@ -20,6 +20,9 @@ Jazyk: čeština. Web: {{ site.url }}/
 - [Přehled bot]({{ "/boty/prehled/" | absolute_url }}): tabulka trekových bot a pohorek
 - [Přehled karimatek]({{ "/karimatky/prehled/" | absolute_url }}): tabulka karimatek podle typu
 - [Srovnání]({{ "/srovnani/" | absolute_url }}): srovnání modelů
+{%- for v in site.data.vybery_hotove %}
+- [{{ v.title }}]({{ v.url | absolute_url }}): {{ v.pocet_text }}
+{%- endfor %}
 
 ## Nejnovější recenze
 {% for p in site.posts limit:30 %}
