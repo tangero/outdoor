@@ -328,7 +328,7 @@ tr:hover {
     box-shadow: 0 0 0 1px var(--hp-linka), var(--hp-stin);
 }
 .cl-karta__obr { background: var(--hp-plocha); display: flex; align-items: center; justify-content: center; padding: 1.5rem; min-height: 300px; }
-.cl-karta__obr img { width: 100%; max-width: 380px; height: auto; mix-blend-mode: multiply; }
+.cl-karta__obr img { width: 100%; max-width: 380px; height: auto; aspect-ratio: 1 / 1; object-fit: contain; mix-blend-mode: multiply; }
 .cl-karta__telo { padding: 1.75rem 2rem; display: flex; flex-direction: column; gap: 1.25rem; min-width: 0; }
 .cl-verdikt { display: flex; gap: 1.1rem; align-items: flex-start; }
 .cl-znamka {
@@ -478,8 +478,10 @@ tr:hover {
 }
 .hl__o-webu:hover, .hl__o-webu.active { color: var(--hp-akcent); text-decoration: none; }
 .hl-hledani { position: relative; display: flex; align-items: center; flex: 0 1 210px; min-width: 120px; margin: 0; }
-/* kontejner výsledků je prázdný, modální okno má position: fixed */
-.hl__vpravo > #lunrsearchresults { width: 0; height: 0; }
+.hl-hledani__stav {
+    position: fixed; top: 76px; right: 1rem; z-index: 1040; margin: 0; padding: .6rem 1rem;
+    border-radius: 10px; background: var(--hp-text); color: #fff; font-size: .9rem;
+}
 .hl-hledani__ikona { position: absolute; left: .8rem; color: var(--hp-tlumeny); pointer-events: none; }
 .mediumnavigation .hl-hledani .form-control {
     width: 100%; min-width: 0; height: 40px; padding-left: 2.3rem;
@@ -784,3 +786,23 @@ tr:hover {
 
 /* SEO: viditelný, ale nenápadný H1 na titulce */
 .hp-h1 { font-size: 1.35rem; font-weight: 700; margin: 1rem 0 .5rem; }
+
+/* =====================================================================
+   Srovnávací stránky z parametrů recenzí (vyb-*, _layouts/vyber.html)
+   ===================================================================== */
+.vyb section { margin-top: 2.25rem; }
+.vyb h2 { font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+.vyb-uvod { max-width: 68ch; margin: .75rem 0 0; font-size: 1.1rem; line-height: 1.6; }
+.vyb-tipy { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; }
+.vyb-tip { padding: 1.25rem; border: 1px solid var(--hp-linka); border-radius: 16px; background: #fff; }
+.vyb-tip img { display: block; width: 100%; height: auto; margin-bottom: 1rem; }
+.vyb-tip h3 { font-size: 1.2rem; font-weight: 700; margin: .25rem 0 .4rem; }
+.vyb-tip h3 a { color: var(--hp-text); }
+.vyb-tip p:not(.hp-stitek):not(.hp-meta) { margin: .6rem 0 0; font-size: .95rem; line-height: 1.5; }
+.vyb-odkazy { margin: 0 0 1.5rem; }
+.srv-rubrika { font-size: 1.1rem; font-weight: 600; margin: 1.25rem 0 .75rem; }
+@media (min-width: 768px) and (max-width: 991px) {
+    /* bez panelu filtrů je na tabletu místo na všechny sloupce */
+    .vyb .kat-tabulka td:nth-last-child(2):not(.kat-tabulka__znamka),
+    .vyb .kat-tabulka thead th:nth-last-child(2) { display: table-cell; }
+}

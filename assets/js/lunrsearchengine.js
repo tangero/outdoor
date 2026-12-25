@@ -30,12 +30,16 @@ var idx = lunr(function () {
         this.add(doc)
     }, this)
 });
+// Znaky, které lunr bere jako operátory: „AirZone Trek 45:55“ by jinak skončilo chybou.
+function bez_operatoru(term) {
+    return term.replace(/[:~^*+]/g, ' ').replace(/(^|\s)-+/g, ' ');
+}
 function lunr_search(term) {
     document.getElementById('lunrsearchresults').innerHTML = '<ul></ul>';
     if(term) {
         document.getElementById('lunrsearchresults').innerHTML = "<p>Search results for '" + term + "'</p>" + document.getElementById('lunrsearchresults').innerHTML;
         //put results on the screen.
-        var results = idx.search(term);
+        var results = idx.search(bez_operatoru(term));
         if(results.length>0){
             //console.log(idx.search(term));
             //if results
@@ -62,7 +66,7 @@ function lunr_search(term) {
     if(term) {
         document.getElementById('modtit').innerHTML = "<h5 class='modal-title'>Výsledky pro „" + $('<i>').text(term).html() + "“</h5>" + document.getElementById('modtit').innerHTML;
         //put results on the screen.
-        var results = idx.search(term);
+        var results = idx.search(bez_operatoru(term));
         if(results.length>0){
             //console.log(idx.search(term));
             //if results

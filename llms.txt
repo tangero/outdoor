@@ -21,6 +21,9 @@ Jazyk: čeština. Web: {{ site.url }}/
 - [Přehled karimatek]({{ "/karimatky/prehled/" | absolute_url }}): tabulka karimatek podle typu
 - [Přehled stanů]({{ "/stany/prehled/" | absolute_url }}): tabulka stanů od nejlehčího
 - [Srovnání]({{ "/srovnani/" | absolute_url }}): srovnání modelů
+{%- for v in site.data.vybery_hotove %}
+- [{{ v.title }}]({{ v.url | absolute_url }}): {{ v.pocet_text }}
+{%- endfor %}
 
 ## Nejnovější recenze
 {% for p in site.posts limit:30 %}

@@ -36,6 +36,9 @@ Bez JavaScriptu se ukáže celá tabulka; filtry, řazení a „Načíst další
     </section>
     {% endif %}
 
+    {% capture vybery %}{% include vybery-odkazy.html rubrika=page.name %}{% endcapture %}
+    {% if vybery contains "<li>" %}<nav class="vyb-odkazy" aria-label="Srovnání podle použití">{{ vybery }}</nav>{% endif %}
+
     {% if k.pocet > 0 %}
     {% if k.filtry.size == 0 %}{% assign bez_filtru = ' style="display:none"' %}{% endif %}
     <div class="kat-telo"{% if bez_filtru %} style="grid-template-columns: minmax(0, 1fr)"{% endif %}>

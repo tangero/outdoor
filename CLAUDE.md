@@ -67,6 +67,9 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   kapitoly průvodce do `page.kapitoly`. Rubrika dostane katalog, jen když má v `_data/rubriky.yml` klíč `filtry`
   (dále `rada`, `sloupce`, `razeni`; prázdné rubriky `prazdna` a `vyzva`). Bez JS se ukáže celá tabulka.
   Pozor: `mediumish.js` nastavuje odsazení obsahu podle výšky prvního `<header>` na stránce, v obsahu ho nepoužívej.
+- **Srovnávací stránky (`/batohy/do-1-kg/` apod.):** zadání a texty v `_data/vybery.yml`, stránky skládá `_plugins/vybery.rb`
+  z front matter recenzí (`_layouts/vyber.html`, styly `vyb-*`), bez AI. Pod 5 vyhovujících recenzí stránka nevznikne.
+  Odkazy v rubrice, na `/srovnani/` a v `llms.txt` přibývají samy (`_includes/vybery-odkazy.html`).
 - **Rubriky:** kolekce `_categories/*.md` + `_data/rubriky.yml`. Srovnávací tabulky
   `batohy/prehled.md`, `boty/prehled.md`, `karimatky/prehled.md` (Liquid nad front matter).
 - **Vlastní pluginy (`_plugins/`):** `product_linker.rb` po renderu převede zmínky

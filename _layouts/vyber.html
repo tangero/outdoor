@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{% comment %} Srovnávací stránka z parametrů recenzí. Data počítá _plugins/vybery.rb, texty jsou v _data/vybery.yml. {% endcomment %}
+<div class="kat vyb">
+    <div class="kat-hlava">
+        <p class="kat-drobky"><a href="{{ site.baseurl }}/">Titulka</a> <span aria-hidden="true">/</span> <a href="{{ site.baseurl }}/{{ page.vyber_rubrika }}/">{{ page.rubrika_nazev }}</a> <span aria-hidden="true">/</span> {{ page.title }}</p>
+        <div class="kat-hlava__radek">
+            <h1>{{ page.title }} <span class="kat-hlava__pocet">{{ page.pocet_text }}</span></h1>
+        </div>
+        <p class="vyb-uvod">{{ page.uvod }}</p>
+    </div>
+
+    <section aria-labelledby="vyb-tipy">
+        <h2 id="vyb-tipy">Které vybrat</h2>
+        <div class="vyb-tipy">
+            {% for t in page.tipy %}
+            <article class="vyb-tip">
+                {% if t.thumbnail != "" %}<img src="{% include cld.html u=t.thumbnail t="w_480,h_360,c_pad,b_white,f_auto,q_auto" %}" alt="{{ t.model | escape }}" width="480" height="360" loading="lazy">{% endif %}
+                <p class="hp-stitek">{{ t.duvod }}</p>
+                <h3><a href="{{ site.baseurl }}{{ t.url }}">{{ t.model }}</a></h3>
+                <p class="hp-meta">{{ t.popis }}</p>
+                {% if t.pro %}<p><b>Pro:</b> {{ t.pro }}</p>{% endif %}
+                {% if t.proti %}<p><b>Proti:</b> {{ t.proti }}</p>{% endif %}
+            </article>
+            {% endfor %}
+        </div>
+    </section>
+
+    <section aria-labelledby="vyb-tabulka">
+        <h2 id="vyb-tabulka">Všechny modely</h2>
+        <table class="kat-tabulka">
+            <thead>
+                <tr>
+                    <th scope="col">Model</th>
+                    {% for s in page.sloupce %}<th scope="col">{{ s.nazev }}</th>{% endfor %}
+                    <th scope="col" class="kat-tabulka__znamka">Známka</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for r in page.radky %}
+                <tr class="kat-radek">
+                    <th scope="row" class="kat-radek__model">
+                        <a href="{{ site.baseurl }}{{ r.url }}">
+                            <span class="kat-radek__foto">{% if r.thumbnail != "" %}<img src="{% include cld.html u=r.thumbnail t="w_144,h_144,c_pad,b_white,f_auto,q_auto" %}" alt="" loading="lazy" width="72" height="72">{% endif %}</span>
+                            <span class="kat-radek__texty">
+                                <span class="kat-radek__nazev">{{ r.nazev }}</span>
+                                {% if r.podtitulek %}<span class="kat-radek__podtitulek">{{ r.podtitulek }}</span>{% endif %}
+                                <span class="kat-radek__parametry">{% for s in page.sloupce %}{% assign h = r.hodnoty[s.klic] %}{% if h %}<span>{{ h }}</span>{% endif %}{% endfor %}</span>
+                            </span>
+                        </a>
+                    </th>
+                    {% for s in page.sloupce %}<td class="kat-radek__hodnota">{{ r.hodnoty[s.klic] | default: "–" }}</td>{% endfor %}
+                    <td class="kat-tabulka__znamka">{% if r.hodnoceni %}<span class="kat-znamka" title="Hodnocení {{ r.hodnoceni }} z 10">{{ r.hodnoceni }}</span>{% endif %}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+
+    <section aria-labelledby="vyb-rada">
+        <h2 id="vyb-rada">Na co si dát pozor</h2>
+        <p class="vyb-uvod">{{ page.rada }}</p>
+        <p><a class="hp-odkaz" href="{{ site.baseurl }}/{{ page.vyber_rubrika }}/#pruvodce">Průvodce výběrem <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    {% capture odkazy %}{% include vybery-odkazy.html rubrika=page.vyber_rubrika krome=page.url %}{% endcapture %}
+    {% if odkazy contains "<li>" %}
+    <section aria-labelledby="vyb-dalsi">
+        <h2 id="vyb-dalsi">Další srovnání</h2>
+        {{ odkazy }}
+    </section>
+    {% endif %}
+</div>
