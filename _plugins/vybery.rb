@@ -8,6 +8,7 @@ module Jekyll
     priority :low
 
     MINIMUM = 5
+    Varianta = Struct.new(:data, :url, :date)
     TIPY = { "hodnoceni" => "Nejlépe hodnocen%s", "vaha" => "Nejlehčí", "r" => "Nejteplejší" }.freeze
     # Koncovka podle rodu: nejlépe hodnocený batoh, hodnocená karimatka, hodnocené boty
     KONCOVKY = { "karimatky" => "á", "boty" => "é" }.freeze
@@ -15,7 +16,8 @@ module Jekyll
     def generate(site)
       nastaveni = Array(site.data["rubriky"]).to_h { |r| [r["name"], r] }
       hotove = Array(site.data["vybery"]).filter_map do |v|
-        clanky = site.posts.docs.select { |p| p.data["model"] && rubrika(p) == v["rubrika"] && vyhovuje?(p, v["podminky"]) && !Array(v["vynechat"]).include?(p.url) }
+        clanky = site.posts.docs.select { |p| p.data["model"] && rubrika(p) == v["rubrika"] }
+                     .flat_map { |p| varianty(p) }.select { |p| vyhovuje?(p, v["podminky"]) && !Array(v["vynechat"]).include?(p.url) }
                      .sort_by { |p| -p.date.to_i }.uniq { |p| p.data["model"] }
         next if clanky.size < MINIMUM
 
@@ -26,11 +28,30 @@ module Jekyll
 
     private
 
+    # Recenze dvou velikostí („vaha: 900 (Aeon 27), 1100 (Aeon 35)“) se posuzuje po velikostech:
+    # objem je poslední číslo v závorce, název odpovídající část pole `model`.
+    def varianty(p)
+      hmotnosti = p.data["vaha"].to_s.scan(/(\d+)\s*\(([^)]*)\)/)
+      return [p] if hmotnosti.size < 2
+
+      hmotnosti.map do |vaha, popisek|
+        objem = popisek[/(\d+)\D*\z/, 1]
+        model = p.data["model"].to_s.split(",").map(&:strip).find { |m| objem && m.match?(/\b#{objem}\b/) }
+        return [p] unless model
+
+        znacka = p.data["znacka"].to_s
+        model = "#{znacka} #{model}" unless znacka.empty? || model.downcase.start_with?(znacka.downcase)
+        titulek = [model, nazev_a_podtitulek(p).last].compact.join(": ")
+        Varianta.new(p.data.merge("vaha" => vaha.to_i, "objem" => objem.to_i, "model" => model, "title" => titulek),
+                     p.url, p.date)
+      end
+    end
+
     def vyhovuje?(p, podminky)
       d = p.data
       podminky.all? do |klic, mez|
         case klic
-        when "vaha_do" then (v = cislo(d["vaha"])) && v <= mez
+        when "vaha_do" then (v = cislo(d["vaha"])) && v < mez # stejně jako filtry v katalogu
         when "objem_od" then (v = cislo(d["objem"])) && v >= mez
         when "objem_do" then (v = cislo(d["objem"])) && v <= mez
         when "r_nad" then (v = cislo(d["R-faktor"])) && v > mez

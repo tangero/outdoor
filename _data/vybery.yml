@@ -1,6 +1,6 @@
 # Srovnávací stránky složené z parametrů recenzí (_plugins/vybery.rb, _layouts/vyber.html).
 # Stránka vznikne, jen když podmínkám vyhoví aspoň 5 recenzí; nová recenze se zařadí sama.
-#   podminky: vaha_do (g včetně), objem_od/objem_do (l), r_nad, sex, tvar
+#   podminky: vaha_do (g, méně než), objem_od/objem_do (l), r_nad, sex, tvar
 #   vynechat: adresy recenzí, které podmínce vyhoví, ale na stránku nepatří
 #   razeni: vaha | objem | r | hodnoceni;  tipy: hodnoceni | vaha | r
 - rubrika: batohy
@@ -11,7 +11,7 @@
   podminky: { vaha_do: 1000 }
   razeni: vaha
   tipy: [hodnoceni, vaha]
-  uvod: "Všechny batohy z našich recenzí, které prázdné váží nejvýš jeden kilogram. Najdete tu malé batohy na den i ultralehké modely na vícedenní treky, proto vedle hmotnosti sledujte i objem."
+  uvod: "Všechny batohy z našich recenzí, které prázdné váží méně než jeden kilogram. Najdete tu malé batohy na den i ultralehké modely na vícedenní treky, proto vedle hmotnosti sledujte i objem."
   rada: "Nízká hmotnost má vždycky důvod: tenčí látku, jednodušší záda, slabší bederák nebo prostě malý objem. Porovnávejte proto batohy podobné velikosti a v recenzi si ověřte, jakou zátěž model ještě pohodlně unese."
 
 - rubrika: batohy
@@ -55,7 +55,7 @@
   podminky: { vaha_do: 500 }
   razeni: vaha
   tipy: [hodnoceni, vaha, r]
-  uvod: "Karimatky z našich recenzí, které váží nejvýš 500 gramů. U každé je vedle hmotnosti i R-faktor, protože dvě stejně lehké karimatky mohou izolovat úplně jinak."
+  uvod: "Karimatky z našich recenzí, které váží méně než 500 gramů. U každé je vedle hmotnosti i R-faktor, protože dvě stejně lehké karimatky mohou izolovat úplně jinak."
   rada: "Pro letní noci stačí R-faktor do 3, na jaro a podzim hledejte 3 až 5. Hmotnost výrobci uvádějí pro konkrétní velikost, širší a delší verze stejného modelu bude těžší."
 
 - rubrika: karimatky
