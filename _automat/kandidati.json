@@ -43937,7 +43937,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:47.701454+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sir Joseph Rimo Scout III 950",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Dospělý spacák pro scouting a přespávání v přírodě, nový model rodiny Rimo, ale spíše okrajový táborový produkt.",
+      "trideno_at": "2026-12-25T12:29:14.033433+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "b444caceafbce475",
@@ -43951,7 +43958,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:47.701579+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sir Joseph Rimo Scout III 700",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Dospělý spacák pro scouting a táboření, varianta Rimo Scout III, spíše okrajový táborový produkt.",
+      "trideno_at": "2026-12-25T12:29:14.033498+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "c469f29019ed9793",
@@ -43965,7 +43979,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:47.701688+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sir Joseph Tonka",
+      "rubrika": "spacaky",
+      "priorita": 1,
+      "duvod": "Péřový spacák pro dovolenou pod stanem, v karavanu nebo na chatě, spíše okrajový lifestyle produkt bez zaměření na turistiku.",
+      "trideno_at": "2026-12-25T12:29:14.033528+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "d73bb6214f2dfa78",
@@ -43979,7 +44000,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:47.701810+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Sir Joseph Kiki Down",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský péřový spacák, rubrika vylučuje dětské spacáky.",
+      "trideno_at": "2026-12-25T12:29:14.033551+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "16a0daa172e7752f",
@@ -43993,7 +44021,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:47.701911+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sir Joseph Teton 560",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Letní quilt pro turistiku a spaní na karimatce, quilty do rubriky patří.",
+      "trideno_at": "2026-12-25T12:29:14.033572+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "7862b48d8cbb7dc6",
@@ -44007,7 +44042,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.859515+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Motar",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický třísezónní spacák pro dospělé, rozpočtová řada Husky.",
+      "trideno_at": "2026-12-25T12:29:14.033594+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "a265f182883f07c6",
@@ -44021,7 +44063,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.859640+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Majesty",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický třísezónní dámský spacák, dámská verze stejného modelu jako pánská Majesty.",
+      "trideno_at": "2026-12-25T12:29:14.033615+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "89f6b6570d4720c4",
@@ -44035,7 +44084,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.859775+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Mantilla",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Ultralehký třísezónní spacák vhodný na turistiku a trek.",
+      "trideno_at": "2026-12-25T12:29:14.033640+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "7e1a18ead67056b9",
@@ -44049,7 +44105,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.859921+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Musset Short",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Ultralehký třísezónní zkrácený spacák pro turistiku.",
+      "trideno_at": "2026-12-25T12:29:14.033661+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "fa3250139f73d7f8",
@@ -44063,7 +44126,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860043+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Mini",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Ultralehký letní spacák, vhodný na turistiku, ale spíše okrajová varianta.",
+      "trideno_at": "2026-12-25T12:29:14.033683+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "a23ce150796a8abf",
@@ -44077,7 +44147,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860161+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Dexter Short",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Péřový zimní spacák, zkrácená varianta pro turistiku a expedice.",
+      "trideno_at": "2026-12-25T12:29:14.033703+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "9fef5780bbf25358",
@@ -44091,7 +44168,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860266+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Drumy",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Péřový třísezónní spacák pro turistiku, spíše rozpočtový model.",
+      "trideno_at": "2026-12-25T12:29:14.033723+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "e6bb23d00936ea8f",
@@ -44105,7 +44189,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860389+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Thermopro Fraser",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Třísezónní spacák řady Thermopro, rozpočtový model pro turistiku.",
+      "trideno_at": "2026-12-25T12:29:14.033741+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "31518fdb54f52a07",
@@ -44119,7 +44210,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860480+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Thermopro Fleury",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Zimní spacák řady Thermopro, rozpočtový model pro turistiku.",
+      "trideno_at": "2026-12-25T12:29:14.033762+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "d0b4316bcd2f1a2c",
@@ -44133,7 +44231,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860564+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Thermopro Fuego",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Letní spacák řady Thermopro, rozpočtový model pro turistiku.",
+      "trideno_at": "2026-12-25T12:29:14.033782+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "75aea55a30649ed9",
@@ -44147,7 +44252,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860662+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Enjoy Long",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický zimní spacák pro dospělé, rozpočtový model.",
+      "trideno_at": "2026-12-25T12:29:14.033802+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "fdec1db4a389ab3e",
@@ -44161,7 +44273,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860752+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Enjoy Short",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický zimní spacák pro dospělé, zkrácená varianta řady Enjoy.",
+      "trideno_at": "2026-12-25T12:29:14.033821+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "f8274f9b4262023f",
@@ -44175,7 +44294,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860843+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Enemy",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický třísezónní spacák pro dospělé, rozpočtový model.",
+      "trideno_at": "2026-12-25T12:29:14.033842+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "1e865be3801a802d",
@@ -44189,7 +44315,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.860928+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Gala",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Dekový letní spacák pro dospělé, spíše pohodlnější a okrajový model.",
+      "trideno_at": "2026-12-25T12:29:14.033859+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "784b32060f337ea8",
@@ -44203,7 +44336,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861061+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Husky Kids Galy",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, rubrika vylučuje dětské spacáky.",
+      "trideno_at": "2026-12-25T12:29:14.033874+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "402db277e0fd1947",
@@ -44217,7 +44357,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861172+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Ember",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický třísezónní dámský spacák, dámská verze modelu Ember.",
+      "trideno_at": "2026-12-25T12:29:14.033891+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "05f5ada14430e057",
@@ -44231,7 +44378,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861294+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Husky Super Light 2.0 Cover",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Bivakovací pytel, rubrika vylučuje bivakovací pytle.",
+      "trideno_at": "2026-12-25T12:29:14.033907+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "9d171b157c8fac0f",
@@ -44245,7 +44399,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861400+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Husky Underquilt Nesto",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Hamaka a její podložka, rubrika vylučuje hamaky a jejich podložky.",
+      "trideno_at": "2026-12-25T12:29:14.033928+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "eadc487e1c5e506d",
@@ -44259,7 +44420,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861516+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Trekmates Emergency Bivi",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Bivakovací pytel, rubrika vylučuje bivakovací pytle.",
+      "trideno_at": "2026-12-25T12:29:14.033945+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "88d3d17700a7273d",
@@ -44273,7 +44441,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861604+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Husky Kids Magic",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, rubrika vylučuje dětské spacáky.",
+      "trideno_at": "2026-12-25T12:29:14.033963+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "952d9a643429cf2e",
@@ -44287,7 +44462,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861695+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, rubrika spacáky je pro dospělé.",
+      "trideno_at": "2026-12-25T12:29:22.202246+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "eb767161c604a2eb",
@@ -44301,7 +44483,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861791+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Vložka do spacáku, nepatří do rubriky.",
+      "trideno_at": "2026-12-25T12:29:22.202297+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "882a99f3a8ffa7a0",
@@ -44315,7 +44504,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.861920+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Bivakovací pytel, nepatří do rubriky spacáky.",
+      "trideno_at": "2026-12-25T12:29:22.202315+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "93fbc03f2b02b548",
@@ -44329,7 +44525,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.862031+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Hamaka, mimo rubriky.",
+      "trideno_at": "2026-12-25T12:29:22.202330+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "06a7206eddb14314",
@@ -44343,7 +44546,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.862133+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Hamaka, mimo rubriky.",
+      "trideno_at": "2026-12-25T12:29:22.202358+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "37b2824413974e2b",
@@ -44357,7 +44567,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:51.862224+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Husky Gizmo",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Dekový třísezónní spacák pro dospělé; syntetický, běžný model z outdoorového segmentu, ale spíše okrajový.",
+      "trideno_at": "2026-12-25T12:29:22.202379+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "c8d850dee145c2a0",
@@ -44371,7 +44588,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.243537+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Lava 250",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Letní péřový spacák pro turistiku, nový v nabídce, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202409+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "bd34965a371f9a39",
@@ -44385,7 +44609,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.243649+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Lava 350",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Letní péřový spacák pro turistiku, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202436+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "271204af2f0aa08b",
@@ -44399,7 +44630,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.243737+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Magma 900",
+      "rubrika": "spacaky",
+      "priorita": 4,
+      "duvod": "Zimní péřový spacák pro turistiku a expedice, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202461+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "9a0a9e63ea07942f",
@@ -44413,7 +44651,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.243828+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Magma 1000",
+      "rubrika": "spacaky",
+      "priorita": 4,
+      "duvod": "Zimní péřový spacák pro chladné podmínky, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202487+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "3049cd4d0cfc3959",
@@ -44427,7 +44672,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.243906+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Blaze 400",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Lehký péřový dekový spacák pro turistiku, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202512+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "59931e62539b83c1",
@@ -44441,7 +44693,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.243984+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Blaze 700",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Teplý péřový dekový spacák, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202536+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "c7ce292af16542f8",
@@ -44455,7 +44714,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244103+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Lite Mummy CCS",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Extrémně skladný letní spacák pro cyklisty a turisty, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202558+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "8829b2de25f0e49b",
@@ -44469,7 +44735,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244200+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Micra CCS",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Skladný letní spacák, popis je stručný, okrajovější model.",
+      "trideno_at": "2026-12-25T12:29:22.202583+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "10c1674adb96cf8a",
@@ -44483,7 +44756,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244286+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Topas CCS",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Třísezónní sbalitelný spacák pro turistiku, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202606+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "e9502444fc54b9dc",
@@ -44497,7 +44777,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244370+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Spirit CCS",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Zimní sbalitelný spacák pro mírný mráz, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202630+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "a514d441a10c57b7",
@@ -44511,7 +44798,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244457+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Expert CCS",
+      "rubrika": "spacaky",
+      "priorita": 4,
+      "duvod": "Zimní spacák pro extrémní podmínky, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202654+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "437b5bd2e87e7ea5",
@@ -44525,7 +44819,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244536+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Tramp PFM",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Letní mumiový spacák do teplejších podmínek, okrajovější model.",
+      "trideno_at": "2026-12-25T12:29:22.202677+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "199917cd009818f4",
@@ -44539,7 +44840,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244629+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Savana PFM",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Letní spacák s duté vlákno, běžnější model.",
+      "trideno_at": "2026-12-25T12:29:22.202701+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "37d6d21c2d271293",
@@ -44553,7 +44861,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244714+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Savana",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Dámská varianta letního spacáku Savana; stejný model jako pánská verze, ale recenze pro Savana PFM ještě není.",
+      "trideno_at": "2026-12-25T12:29:22.202724+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "274c387df30a07f2",
@@ -44567,7 +44882,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244811+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, mimo rubriku.",
+      "trideno_at": "2026-12-25T12:29:22.202747+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "0c3e6d0584197ff0",
@@ -44581,7 +44903,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244894+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Mistral PFM",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Třísezónní spacák pro kempování a cestování autem, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202767+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "cfa91b1b99c7f46b",
@@ -44595,7 +44924,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.244991+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Mistral",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Dámská varianta třísezónního spacáku Mistral, stejný model.",
+      "trideno_at": "2026-12-25T12:29:22.202791+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "dcabdb86ea671e16",
@@ -44609,7 +44945,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245100+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, mimo rubriku.",
+      "trideno_at": "2026-12-25T12:29:22.202814+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "4976d1ffc7c57217",
@@ -44623,7 +44966,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245192+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Comfort PFM",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Zimní spacák pro kempování a auto, spíše komfortní model, nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:29:22.202833+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "ac9fbca0bd047abd",
@@ -44637,7 +44987,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245290+00:00",
       "data": {},
-      "status": "novy"
+      "status": "duplicitni",
+      "model": "Pinguin Comfort PFM",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Dámská varianta zimního spacáku, spíše pro kempování autem, proto nižší priorita.",
+      "trideno_at": "2026-12-25T12:29:39.362980+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "00b6a0ae09ec2429",
@@ -44651,7 +45008,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245386+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Pinguin Comfort Junior PFM",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, rubrika spacáky je pro dospělé.",
+      "trideno_at": "2026-12-25T12:29:39.363040+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "97d2a088c690a631",
@@ -44665,7 +45029,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245476+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Trekking PFM",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Třísezónní spacák pro trek v neobvyklých velikostech.",
+      "trideno_at": "2026-12-25T12:29:39.363067+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "4d0f1dce9bf2a6a8",
@@ -44679,7 +45050,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245564+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Blizzard PFM",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Třísezónní dekový spacák pro turistiku, transformovatelný na přikrývku.",
+      "trideno_at": "2026-12-25T12:29:39.363088+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "ec682648b8ca4d09",
@@ -44693,7 +45071,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245649+00:00",
       "data": {},
-      "status": "novy"
+      "status": "duplicitni",
+      "model": "Pinguin Blizzard PFM",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Širší varianta řady Blizzard, stejný model jiné šířky, nerecenzováno.",
+      "trideno_at": "2026-12-25T12:29:39.363128+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "f80f716aa1b13873",
@@ -44707,7 +45092,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245739+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Pinguin Blizzard Junior PFM",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, mimo rubriky.",
+      "trideno_at": "2026-12-25T12:29:39.363148+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "eae8630be2024155",
@@ -44721,7 +45113,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245830+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Safari PFM",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Letní dekový spacák, spíše okrajový produkt.",
+      "trideno_at": "2026-12-25T12:29:39.363166+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "0b97475adf08db38",
@@ -44735,7 +45134,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245912+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Travel PFM",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Letní dekový spacák, cestovní variant, spíše okrajový.",
+      "trideno_at": "2026-12-25T12:29:39.363182+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "a1f58022baf85383",
@@ -44749,7 +45155,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.245991+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Magma 630",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Lehký sbalitelný třísezónní spacák s kachním peřím.",
+      "trideno_at": "2026-12-25T12:29:39.363199+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "23e3c1b10dc8ddd0",
@@ -44763,7 +45176,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.246085+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Pinguin Lite Blanket",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Extrémně skladný letní spacák na kolo, ultralehký okrajový model.",
+      "trideno_at": "2026-12-25T12:29:39.363219+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "71cd514d3028d020",
@@ -44777,7 +45197,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.246187+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Pinguin Liner Blanket",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Vložka do spacáku, nejde o spacák.",
+      "trideno_at": "2026-12-25T12:29:39.363243+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "66d534d4dfaab3b4",
@@ -44791,7 +45218,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:54.246279+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Pinguin Liner Mummy",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Vložka do spacáku, nejde o spacák.",
+      "trideno_at": "2026-12-25T12:29:39.363261+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "e68b898f509d9ebb",
@@ -44805,7 +45239,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.071225+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Yate Anseris 700",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Péřový spacák L s vakem na uložení.",
+      "trideno_at": "2026-12-25T12:29:39.363280+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "387f4f8216e547a4",
@@ -44819,7 +45260,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.071359+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Yate Anaso 500",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický spacák XL, barevná varianta, spíše okrajový.",
+      "trideno_at": "2026-12-25T12:29:39.363298+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "413cbd3db4086541",
@@ -44833,7 +45281,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.071499+00:00",
       "data": {},
-      "status": "novy"
+      "status": "duplicitni",
+      "model": "Yate Anaso 500",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Stejný model Anaso 500 v jiné barvě.",
+      "trideno_at": "2026-12-25T12:29:39.363317+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "1118082a8797ff38",
@@ -44847,7 +45302,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.071634+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Yate Anseris 900",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Péřový spacák XL+ s vyšší tepelnou izolací.",
+      "trideno_at": "2026-12-25T12:29:39.363334+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "025bc82545aaebb2",
@@ -44861,7 +45323,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.071749+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Yate Mons 200",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický spacák z dutého vlákna, spíše okrajový.",
+      "trideno_at": "2026-12-25T12:29:39.363353+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "566b273db25387f9",
@@ -44875,7 +45344,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.071858+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Yate Mons 500",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický spacák z dutého vlákna, spíše okrajový.",
+      "trideno_at": "2026-12-25T12:29:39.363375+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "472a0b0e9f456a3c",
@@ -44889,7 +45365,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.071982+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Yate Anseris 700 Heat",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Péřový spacák, varianta HEAT, odlišný model od Anseris 700.",
+      "trideno_at": "2026-12-25T12:29:39.363394+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "f0e818b6d385493f",
@@ -44903,7 +45386,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.072111+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Highlander Creature",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, mimo rubriky.",
+      "trideno_at": "2026-12-25T12:29:39.363413+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "d9debad207fb6b8f",
@@ -44917,7 +45407,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.072225+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Highlander Creature",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, mimo rubriky.",
+      "trideno_at": "2026-12-25T12:29:39.363430+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "f0bef24263cedb2e",
@@ -44931,7 +45428,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.072325+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Highlander Creature",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, mimo rubriky.",
+      "trideno_at": "2026-12-25T12:29:39.363446+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "b5177f2dcdfb68b4",
@@ -44945,7 +45449,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.072422+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Highlander Creature",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, mimo rubriky.",
+      "trideno_at": "2026-12-25T12:29:39.363462+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "57099d8922d0b18d",
@@ -44959,7 +45470,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:57.072531+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Highlander Creature",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, mimo rubriky.",
+      "trideno_at": "2026-12-25T12:29:39.363480+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "c7984af0e5d8b9d2",
@@ -44987,7 +45505,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Summit 10",
+      "rubrika": "powerbanky",
+      "priorita": 4,
+      "duvod": "Nová odolná solární-ready powerbanka 12000 mAh do přírody, jiná generace než Summit 10000.",
+      "trideno_at": "2026-12-25T12:29:39.363496+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "636d1160c77ee0b3",
@@ -45013,7 +45538,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Summit Air",
+      "rubrika": "powerbanky",
+      "priorita": 4,
+      "duvod": "Ultralehká powerbanka 8000 mAh odolná mrazu do -40 °C pro zimní outdoor, nový model se zájmem čtenářů.",
+      "trideno_at": "2026-12-25T12:29:58.905613+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "22ad18776b153284",
@@ -45039,7 +45571,14 @@
         ],
         "variants": 2
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Carbo 20",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Odolná powerbanka 20 000 mAh s USB-C 65W, vhodná i do přírody, zatím nerecenzovaná.",
+      "trideno_at": "2026-12-25T12:29:58.905672+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "9254017acea4e933",
@@ -45065,7 +45604,14 @@
         ],
         "variants": 3
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Pocket 5",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Magnetická kapesní powerbanka s vestavěným kabelem, spíše každodenní lifestyle produkt, proto nízká priorita.",
+      "trideno_at": "2026-12-25T12:29:58.905698+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "cd8d3a37b8b603bc",
@@ -45091,7 +45637,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore NB10000 Gen4",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Nová generace ultralehké powerbanky 10 000 mAh, jiná generace než dosud recenzované modely.",
+      "trideno_at": "2026-12-25T12:29:58.905720+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "e29e9a308cde3645",
@@ -45117,7 +45670,14 @@
         ],
         "variants": 2
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Carbo 10000 Gen2",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Lehká powerbanka 10 000 mAh s karbonovým pláštěm a vodotěsností, druhá generace, nerecenzováno.",
+      "trideno_at": "2026-12-25T12:29:58.905738+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "7025ccec89011013",
@@ -45143,7 +45703,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore NB Plus",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Ultralehká powerbanka 10 000 mAh vhodná na trail běh a kempování, nerecenzováno.",
+      "trideno_at": "2026-12-25T12:29:58.905759+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "dad393dc1f91caf9",
@@ -45169,7 +45736,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore NB Air",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Malá ultralehká powerbanka 5000 mAh, spíše doplněk na každodenní použití.",
+      "trideno_at": "2026-12-25T12:29:58.905776+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "e8e5b599cd21c586",
@@ -45195,7 +45769,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Pocket 10000",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Powerbanka 10 000 mAh s kabelem, z velké části městské použití, proto nižší priorita.",
+      "trideno_at": "2026-12-25T12:29:58.905794+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "eebf2fef5c8740aa",
@@ -45221,7 +45802,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore NB20000 Gen 3",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Lehčí a menší třetí generace powerbanky 20 000 mAh, jiný model než dosud recenzované.",
+      "trideno_at": "2026-12-25T12:29:58.905813+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "605798d79d0e0ba9",
@@ -45247,7 +45835,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Carbo 10000",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Starší ultralehká powerbanka 10 000 mAh, každodenní použití, nižší priorita.",
+      "trideno_at": "2026-12-25T12:29:58.905840+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "5332495c5e97a965",
@@ -45273,7 +45868,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Carbon Battery 6K",
+      "rubrika": "powerbanky",
+      "priorita": 1,
+      "duvod": "Kompaktní powerbanka 6000 mAh s USB-C, okrajový produkt s malou kapacitou.",
+      "trideno_at": "2026-12-25T12:29:58.905860+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "2c58e5ab06da4200",
@@ -45299,7 +45901,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore NB10000 Gen 2",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Druhá generace populární powerbanky 10 000 mAh, jiná generace než recenzovaný model, nerecenzováno.",
+      "trideno_at": "2026-12-25T12:29:58.905880+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "ba5e5f7935c4ece4",
@@ -45325,7 +45934,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore NW5000",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Magnetická powerbanka s bezdrátovým nabíjením 5000 mAh, spíše lifestyle produkt.",
+      "trideno_at": "2026-12-25T12:29:58.905900+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "5b8ede4838f00b3f",
@@ -45351,7 +45967,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Summit 10000",
+      "rubrika": "powerbanky",
+      "priorita": 4,
+      "duvod": "Powerbanka 10 000 mAh s vyhříváním pro nízké teploty do -40 °C, zajímavá pro zimní outdoor.",
+      "trideno_at": "2026-12-25T12:29:58.905916+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "3fc5c90f8c67a3b5",
@@ -45377,7 +46000,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Nitecore Summit 20000",
+      "rubrika": "powerbanky",
+      "priorita": 4,
+      "duvod": "Velká powerbanka 20 000 mAh pro nízké teploty s vyhříváním, zajímavá pro expedice.",
+      "trideno_at": "2026-12-25T12:29:58.905934+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "dd109b50f879cc2e",
@@ -45410,7 +46040,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "BioLite Charge 100 Max",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Velká 25 000 mAh powerbanka s 100W USB-C pro více zařízení, outdoor značka, nerecenzováno.",
+      "trideno_at": "2026-12-25T12:29:58.905953+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "a184906761048f9c",
@@ -45448,7 +46085,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "BioLite Charge 80 PD",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Střední powerbanka s USB-C PD spíše pro cestování, nižší priorita.",
+      "trideno_at": "2026-12-25T12:29:58.905972+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "24b56a9840c7333a",
@@ -45485,7 +46129,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "BioLite Charge 20 PD",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Malá powerbanka pro telefony a čelovky, spíše lifestyle produkt.",
+      "trideno_at": "2026-12-25T12:29:58.905985+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "ea11c2c6eebbeb21",
@@ -45524,7 +46175,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "BioLite Charge 40 PD",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Kapesní powerbanka s USB-C PD pro cestování a kempování, spíše městský produkt.",
+      "trideno_at": "2026-12-25T12:29:58.905997+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "f6808665ddfd21fc",
@@ -45581,7 +46239,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Goal Zero Sherpa 100AC",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Powerbanka s AC výstupem 95 Wh, na hranici s elektrickými stanicemi, proto nižší priorita.",
+      "trideno_at": "2026-12-25T12:29:58.906007+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "5b5a33906b76dc96",
@@ -45638,7 +46303,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Goal Zero Sherpa 100PD",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Powerbanka 95 Wh s rychlým USB-C a bezdrátovým nabíjením, cestovní i outdoor použití.",
+      "trideno_at": "2026-12-25T12:29:58.906019+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "301942e101aa18c1",
@@ -45683,7 +46355,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Goal Zero Venture 35",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Voděodolná a prachotěsná IP67 powerbanka 9600 mAh určená do přírody.",
+      "trideno_at": "2026-12-25T12:29:58.906030+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "18f26c9ed95ced78",
@@ -45729,7 +46408,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Goal Zero Venture 75",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Odolná IP67 powerbanka 19 200 mAh s USB-C PD pro outdoor a nouzové použití.",
+      "trideno_at": "2026-12-25T12:29:58.906042+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "a09d82bbe94662f7",
@@ -45776,7 +46462,14 @@
         ],
         "variants": 3
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Goal Zero Flip 36",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Powerbanka 9600 mAh pro cestování a kempování, střední až nízký zájem.",
+      "trideno_at": "2026-12-25T12:29:58.906053+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "1dca270374235d2d",
@@ -45819,7 +46512,14 @@
         ],
         "variants": 3
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Goal Zero Flip 24",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Kompaktní powerbanka 6700 mAh spíše pro cestování, nižší priorita.",
+      "trideno_at": "2026-12-25T12:29:58.906064+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "5ace3e88b59bf27a",
@@ -45852,7 +46552,14 @@
         ],
         "variants": 3
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Goal Zero Flip 12",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Malá powerbanka s kapacitou 3350 mAh spíše pro běžné telefony, lifestyle produkt, proto priorita max. 2.",
+      "trideno_at": "2026-12-25T12:30:18.497079+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "c2f5fee7754af021",
@@ -45903,7 +46610,14 @@
         ],
         "variants": 6
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sunslice Gravity 20 Extreme Pro",
+      "rubrika": "powerbanky",
+      "priorita": 4,
+      "duvod": "Odolná outdoorová powerbanka 20000 mAh s IP67 a USB-C PD 60W, nová varianta řady Gravity.",
+      "trideno_at": "2026-12-25T12:30:18.497155+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "2510f60b9214ae07",
@@ -45954,7 +46668,14 @@
         ],
         "variants": 6
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sunslice Gravity 10 Extreme",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Odolná outdoorová powerbanka 10000 mAh s IP67, vhodná do přírody.",
+      "trideno_at": "2026-12-25T12:30:18.497185+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "eb7538ad583dbc0e",
@@ -45989,7 +46710,14 @@
         ],
         "variants": 3
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sunslice Electron",
+      "rubrika": "powerbanky",
+      "priorita": 4,
+      "duvod": "Solární powerbanka s integrovanými panely a akumulátorem určená pro turistiku a kempování, jeden produkt.",
+      "trideno_at": "2026-12-25T12:30:18.497214+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "1c03d7b38b828787",
@@ -46039,7 +46767,14 @@
         ],
         "variants": 6
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sunslice Gravity 20",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Outdoorová powerbanka 20000 mAh pro nabíjení i solární akumulaci, jiná verze než Extreme Pro.",
+      "trideno_at": "2026-12-25T12:30:18.497237+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "973d59d45bd42b8d",
@@ -46090,7 +46825,14 @@
         ],
         "variants": 6
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sunslice Gravity 10",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Powerbanka 10000 mAh pro outdoor a cyklisty, běžný model řady Gravity.",
+      "trideno_at": "2026-12-25T12:30:18.497259+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "7b467782b7669419",
@@ -46136,7 +46878,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sunslice Gravity 5",
+      "rubrika": "powerbanky",
+      "priorita": 2,
+      "duvod": "Malá lehká powerbanka 5000 mAh, okrajový produkt.",
+      "trideno_at": "2026-12-25T12:30:18.497280+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "749e0e5c247ffc5a",
@@ -46170,7 +46919,14 @@
         ],
         "variants": 4
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Sunslice Photon",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Malá solární powerbanka s integrovanými panely pro turistiku, jeden produkt.",
+      "trideno_at": "2026-12-25T12:30:18.497301+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "5c1bb4b508149a33",
@@ -46199,7 +46955,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Xtorm Go2",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Solární powerbanka 10000 mAh s karabinou a svítilnou pro kemp a festivaly.",
+      "trideno_at": "2026-12-25T12:30:18.497327+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "bb4b5558b93c625f",
@@ -46225,7 +46988,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Xtorm Flashlight Powerbank",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Jde o svítilnu s funkcí powerbanky, což rubrika vylučuje.",
+      "trideno_at": "2026-12-25T12:30:18.497348+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "5377946584fbae64",
@@ -46256,7 +47026,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Xtorm Xtreme Rugged XR201",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Voděodolná outdoorová powerbanka 10000 mAh IP65 s baterkou.",
+      "trideno_at": "2026-12-25T12:30:18.497370+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "1e5efcbc47c4a2f7",
@@ -46284,7 +47061,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Xtorm Rugged Flashlight Powerbank",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Kapacita 40000 mAh převyšuje limit rubriky a jde o kombinaci s baterkou.",
+      "trideno_at": "2026-12-25T12:30:18.497393+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "2f55f2d1dafe6b47",
@@ -46312,7 +47096,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Xtorm Rugged Solar",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Odolná solární powerbanka 10000 mAh pro outdoor, vhodná do přírody.",
+      "trideno_at": "2026-12-25T12:30:18.497417+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "6c7648d19d3cbf11",
@@ -46345,7 +47136,14 @@
         ],
         "variants": 1
       },
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Xtorm Xtreme Rugged XR202",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Voděodolná outdoorová powerbanka 20000 mAh IP65, jiná kapacita než XR201.",
+      "trideno_at": "2026-12-25T12:30:18.497435+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "a78d0d89df4f379a",
@@ -46359,7 +47157,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:24:13.993650+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Viking TYR III",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Solární outdoorová powerbanka 30000 mAh s LED svítilnou, na hranici limitu rubriky.",
+      "trideno_at": "2026-12-25T12:30:18.497452+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "f8692a4e3a8930ec",
@@ -46373,7 +47178,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:24:13.993801+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Viking TYR II",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Solární outdoorová powerbanka 20000 mAh s LED svítilnou.",
+      "trideno_at": "2026-12-25T12:30:18.497468+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "9a626c0390c840fa",
@@ -46387,7 +47199,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:24:13.993965+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Viking W24W",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Solární powerbanka 24000 mAh pro outdoor s LED světlem.",
+      "trideno_at": "2026-12-25T12:30:18.497486+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "d55d8e805394c7b1",
@@ -46401,7 +47220,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:24:13.994157+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Viking VIDAR II",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Kapacita 72000 mAh a 180W výkon, spíše elektrická stanice mimo rubriku.",
+      "trideno_at": "2026-12-25T12:30:18.497497+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "5496d51e7476776f",
@@ -46415,7 +47241,14 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:24:13.994296+00:00",
       "data": {},
-      "status": "novy"
+      "status": "vhodny",
+      "model": "Viking TYR I",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Solární outdoorová powerbanka 10000 mAh s LED svítilnou.",
+      "trideno_at": "2026-12-25T12:30:18.497508+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     },
     {
       "id": "4faa50e7ba97a068",
@@ -46429,7 +47262,455 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:24:13.994462+00:00",
       "data": {},
-      "status": "novy"
+      "status": "zamitnuty",
+      "model": "Viking VIDAR I",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Kapacita 38400 mAh a 160W výkon, spíše startovací nebo elektrická stanice mimo rubriku.",
+      "trideno_at": "2026-12-25T12:30:18.497518+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "b2bce9eb6d31cae3",
+      "url": "https://www.osprey.com/sportlite-30",
+      "title": "Osprey Sportlite™ 30 Hiking Backpack",
+      "brand": "Osprey",
+      "strategy": "exa",
+      "category_hint": "batohy",
+      "snippet": "# Osprey Sportlite™ 30 Hiking Backpack\nBrand: Osprey\nCategory: Outdoor Packs > Hiking Packs\n\n## Pricing & Reviews\nPrice: 135 USD.\nAvailability: In stock.\nCondition: New.\n\n## Description\nA straightforward, technical daypack with a top-loading design, AirScape™ backpanel, adjustable harness and padded hipbelt with pockets.",
+      "thumbnail": "https://www.osprey.com/media/catalog/product/s/p/sportlite30_s26_side_graphitepurple_hi-res.jpg",
+      "published_at": "2026-12-24T18:29:41.000Z",
+      "detected_at": "2026-12-25T12:28:27.959979+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Osprey Sportlite 30",
+      "rubrika": "batohy",
+      "priorita": 3,
+      "duvod": "Turistický denní batoh 30 l, nový model v nabídce značky Osprey.",
+      "trideno_at": "2026-12-25T12:30:18.497535+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "d8b5f185679c5bb9",
+      "url": "https://www.deuter.com/ca-en/duffel-pro-pack-30/4046051179797",
+      "title": "Duffel Pro Pack 30",
+      "brand": "Deuter",
+      "strategy": "exa",
+      "category_hint": "batohy",
+      "snippet": "# Duffel Pro Pack 30\nBrand: deuter\nCategory: Backpacks > Travel backpacks\n\n## Pricing & Reviews\nPrice: 190.4 CAD.\nAvailability: Out of stock.\nCondition: New.\nRated 5 from 2 reviews.\n\n## Variants\n- Color: neptune-nightblue / Size: M — 190.4 CAD, out of stock, SKU 4046051179780, GTIN 4046051179780, https://www.deuter.com/ca-en/duffel-pro-pack-30/4046051179780\n- Color: black / Size: M — 190.4 CAD, out of stock, SKU 4046051179773, GTIN 4046051179773, https://www.deuter.com/ca-en/duffel-pro-pack-30/4046051179773\n\n## Details\nModel: 3510026. UPC: 4046051179797\n\n## Description\nThe Duffel Pro Pack features the Contact back system with padded shoulder straps and grab handles. It has a pass-through sleeve at the back for securing to the pull-out handle of a wheeled suitcase or bag. Various pockets, compartments and a removable organizer unit keep contents well organized and offer enough space for minimalist one-bagging packers. A single padlock anchor point locks all zippers. Made from tough, durable materials, and with a stable base, plus carry-on dimensions, it's perfect for travel by bus, train or plane.",
+      "thumbnail": "https://www.deuter.com/media/b7/87/c9/1764627006/duffel-pro-pack-30-5-mineral-grove-3774683b0f74a5e53dc4ec094a480a51.png?ts=1785231184",
+      "published_at": "2026-12-24T04:22:28.000Z",
+      "detected_at": "2026-12-25T12:28:28.150943+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "Deuter Duffel Pro Pack 30",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Cestovní taška typu duffel, rubrika ji nezahrnuje.",
+      "trideno_at": "2026-12-25T12:30:18.497552+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "f5f08a24774b0bda",
+      "url": "https://www.mammut.com/at/en/products/2530-01330-0001/ducan-22-women",
+      "title": "Ducan 22 Women",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Ducan 22 Women\nBrand: Mammut\n\n## Pricing & Reviews\nPrice: 130 EUR.\nAvailability: In stock.\nRated 5 from 5 reviews.\n\n## Description\nThis pack combines lightweight comfort with on-the-go access during long days on the trail. The reworked, ventilated back system combines maximum airflow with strategic padding for a barely-there feel. A quick-access front mesh pocket and side water bottle pockets keep essentials within reach while the integrated, detachable rain cover shields your gear from wet weather. For ultimate comfort, the women’s fit features a shorter back length and hip belt as well as shoulder straps that are tailored to the female frame. With the perfect balance of function and modern styling, the women's Ducan 22-liter pack will quickly become your go-to for sunrise summits and leisurely miles.",
+      "thumbnail": "https://static.mammut.com/512/2530-01330-0001_main_286247.jpg",
+      "published_at": "2026-12-24T10:11:51.000Z",
+      "detected_at": "2026-12-25T12:28:28.711317+00:00",
+      "data": {},
+      "status": "duplicitni",
+      "model": "Mammut Ducan 22",
+      "rubrika": "batohy",
+      "priorita": 3,
+      "duvod": "Turistický batoh 22 l, dámská verze modelu Ducan, jiný model než recenzovaný Ducan Mid GTX.",
+      "trideno_at": "2026-12-25T12:30:18.497573+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "49b8e07ee4c1cf68",
+      "url": "https://www.dynafit.com/de-de/outlet",
+      "title": "Outlet | Dynafit® Deutschland",
+      "brand": "Dynafit",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "Outlet | Dynafit® Deutschland\n\n# Outlet\n\nOutlet Damen Outlet Herren Outlet Alle Produkte\n\nAlpine 3L Jacke Herren\n\nWasserdicht und sehr leicht\n\n175,00 € 250,00 €\n\nAlpine Wind Jacke Damen\n\nMinimalistisch und klein packbar\n\n91,00 € 130,00 €\n\nTraverse 3L Jacket Women\n\nLeicht, wasserdicht, atmungsaktiv\n\n175,00 € 250,00 €\n\nTransalper Primaloft Jacket Women\n\nLeicht, warm und vielseitig\n\n140,00 € 200,00 €\n\nTransalper Primaloft Jacke Herren\n\nLeicht, warm und vielseitig\n\n140,00 € 200,00 €\n\nTraverse Insulation Hooded Jacket Men\n\nLeichte Hybrid-Isolationsjacke\n\n126,00 € 180,00 €\n\nGraphic Cotton T-Shirt Damen \n\n#SPEEDUP Lifestyle für den Alltag.\n\n28,00 € 40,00 €\n\nElevation GORE-TEX® Jacket Herren\n\nWasserdicht, leicht und klein verpackbar für alpine Touren.\n\n280,00 € 400,00 €\n\nDNA Wind Jacke Herren\n\nLeichte, winddichte Trailrunning-Jacke.\n\n112,00 € 160,00 €\n\nTransalper 2 Mid GORE-TEX® Mountaineering Schuhe Herren\n\nHochfunktional und wasserdicht \n\n140,00 € 200,00 €\n\nTransalper 2 GORE-TEX® Mountaineering Herren\n\nModerner, wasserdichter Bergschuh \n\n133,00 € 190,00 €\n\nTrail Running Schuh Damen\n\nVielseitig und maximal gedämpft\n\n112,00 € 160,00 €\n\nTrail Running Schuh Herren\n\nVielseitig und maximal gedämpft\n\n112,00 € 160,00 €\n\nTrail Tank Herren\n\nLeistungsstark und luftig\n\n42,00 € 60,00 €\n\nDNA Wind Jacket Women \n\nLight, wind-resistant trail running jacket.\n\n112,00 € 160,00 €\n\nSky Shirt Damen\n\nLeichtes, hoch atmungsaktives Laufshirt.\n\n35,00 € 50,00 €\n\nDNA Ultra 2in1 Shorts Herren\n\nExtrem leichte un",
+      "thumbnail": "",
+      "published_at": "2026-12-24T09:32:53.000Z",
+      "detected_at": "2026-12-25T12:28:28.998480+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Stránka outletu s oblečením, není to konkrétní produkt z rubriky.",
+      "trideno_at": "2026-12-25T12:30:18.497599+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "b849b0dac0bf9b77",
+      "url": "https://www.hoka.com/en/ph/all-products/anacapa-low-gtx/197634090399.html",
+      "title": "All Gender Anacapa Low GTX",
+      "brand": "Hoka",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# All Gender Anacapa Low GTX\nBrand: HOKA\n\n## Pricing & Reviews\nPrice: 1800 PHP.\nAvailability: Out of stock.\n\n## Details\nModel: 197634090399\n\n## Description\nA day hiker designed with responsible manufacturing in mind, the Anacapa Low GTX is a low-profile take on the Anacapa Mid GTX. Engineered from lightweight leather certified by the Leather Working Group, the versatile silhouette employs recycled polyester in the collar, mesh and laces. This innovative style applies signature HOKA extended-heel geometry designed for a smooth ride on the trails.",
+      "thumbnail": "https://dms.deckers.com/hoka/image/upload/f_auto,q_auto,dpr_auto/b_rgb:f7f7f9/w_65/v1708201492/1136670-BCKCL_1.png?_s=RAABAB0",
+      "published_at": "2026-12-24T04:23:17.000Z",
+      "detected_at": "2026-12-25T12:28:29.127155+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Hoka Anacapa Low GTX",
+      "rubrika": "boty",
+      "priorita": 3,
+      "duvod": "Turistická nízká bota s membránou GTX, nízká verze jiná než recenzovaný Anacapa Mid GTX.",
+      "trideno_at": "2026-12-25T12:30:18.497618+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "8d85e1520ca9d0b1",
+      "url": "https://www.huskycz.cz/husky-plus-s24-blue",
+      "title": "Syntetický třísezónní rozšířený spacák Husky PLUS",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/4f/c0/2d/husky-stellar-02-03-w500-h500-e-4fc02d2d0008fa2c8a10850e77edce73.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521008+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Plus",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Syntetický třísezónní rozšířený spacák pro dospělé, spadá do rubriky spacáků a na webu zatím není recenzován.",
+      "trideno_at": "2026-12-25T12:30:28.834950+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "39b0416079bf4722",
+      "url": "https://www.huskycz.cz/huskys24-blue",
+      "title": "Syntetický třísezónní spacák Husky",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/98/8b/63/husky-stellar-02-w500-h500-e-988b633ea18ae7eb49685bc519991cbf.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521093+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Husky",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický třísezónní spacák pro dospělé; název je pouze značka, model není jasně pojmenován, proto je priorita nižší.",
+      "trideno_at": "2026-12-25T12:30:28.835002+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "e0d2e7e99c59ea32",
+      "url": "https://www.huskycz.cz/mikro-s24-dark-blue",
+      "title": "Ultralehký letní spacák Mikro",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/8a/bd/42/mikro-quarry-03-w500-h500-e-8abd4212a5eabb6e19f3e3f71a0936ba.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521178+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Mikro",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Ultralehký letní spacák pro dospělé, relevantní pro turistiku a zatím nerecenzovaný.",
+      "trideno_at": "2026-12-25T12:30:28.835025+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "5d833e630da2e178",
+      "url": "https://www.huskycz.cz/drafy-s24-blue-orange",
+      "title": "Péřový zimní spacák Drafy",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/dd/06/f9/drafy-autumn-blaze-02-w500-h500-e-dd06f9b59f6a26d7a4533ad97833250e.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521249+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Drafy",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Péřový zimní spacák pro dospělé, patří do rubriky spacáků a není recenzován.",
+      "trideno_at": "2026-12-25T12:30:28.835050+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "4da88dec6f948211",
+      "url": "https://www.huskycz.cz/spacaky-perove-drape-ladies-s24-blue-purple",
+      "title": "Péřový zimní dámský spacák Drape Ladies",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/1a/8b/6a/drape-ladies-bright-violet-02-w500-h500-e-1a8b6a0b91bab8d77be6e32fdbab7c20.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521326+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Drape",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Péřový zimní dámský spacák; dámská verze, model je stejný jako pánský a zatím nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:30:28.835067+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "1565ed7a600500f3",
+      "url": "https://www.huskycz.cz/fenela-w25-blue-khaki",
+      "title": "Thermopro zimní spacák Fenela",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/d7/f1/23/fenela-cedar-geeen-02-w500-h500-e-d7f12318bcf73b7dcda8763b3c8bdbe7.png",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521393+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Fenela",
+      "rubrika": "spacaky",
+      "priorita": 3,
+      "duvod": "Zimní spacák pro dospělé s Thermopro izolací, relevantní a nerecenzovaný.",
+      "trideno_at": "2026-12-25T12:30:28.835078+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "0d0cbf921b8baa76",
+      "url": "https://www.huskycz.cz/ember-long-s24-blue-grey",
+      "title": "Syntetický třísezónní spacák Ember Long",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/35/ed/1c/ember-atmosphere-02-02-w500-h500-e-35ed1c1e746024262d6eb4a749391691.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521464+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Ember Long",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický třísezónní spacák pro dospělé, ale spíše běžný model s menším zájmem čtenářů.",
+      "trideno_at": "2026-12-25T12:30:28.835090+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "2b19cd47c3cd75a5",
+      "url": "https://www.huskycz.cz/enjoy-plus-s24-blue-orange",
+      "title": "Syntetický zimní spacák Enjoy plus",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/c4/92/aa/enjoy-autumn-blaze-02-04-w500-h500-e-c492aa33f33b304c376850b501dfd89d.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521533+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Enjoy Plus",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický zimní spacák pro dospělé, nerecenzovaný, ale s menším významem.",
+      "trideno_at": "2026-12-25T12:30:28.835102+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "a830de89e62e82d5",
+      "url": "https://www.huskycz.cz/enjoy-s24-blue-orange",
+      "title": "Syntetický zimní spacák Enjoy",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/14/c2/2d/enjoy-autumn-blaze-02-w500-h500-e-14c22d12bf884d81c8e92a347efb21fb.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521599+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Enjoy",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický zimní spacák pro dospělé, nerecenzovaný, ale s menším významem.",
+      "trideno_at": "2026-12-25T12:30:28.835140+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "7c7ce0cce9ba3d3a",
+      "url": "https://www.huskycz.cz/kids-gizmo-s24-green",
+      "title": "Dekový třísezónní dětský spacák Kids Gizmo",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/2f/c9/cb/gizmo-kids-green-spruce-02-w500-h500-e-2fc9cbdc9a3052f65e140438d4c0cb22.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521671+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Dětský spacák, rubrika spacáků je pouze pro dospělé.",
+      "trideno_at": "2026-12-25T12:30:28.835162+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "1f9f1a968054081a",
+      "url": "https://www.huskycz.cz/maverick-blue",
+      "title": "Dekový třísezónní spacák Maverick",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/c9/b0/06/maverick-puritan-gray-02-w500-h500-e-c9b006df6e7fd0ddb1932c9e74a3cc3c.png",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521737+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Maverick",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Dekový třísezónní spacák pro dospělé, relevantní jako spací pytel nebo quilt, nerecenzovaný.",
+      "trideno_at": "2026-12-25T12:30:28.835178+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "71bf9fde83c76f6b",
+      "url": "https://www.huskycz.cz/ladies-majesty-plus-s24-pink",
+      "title": "Syntetický třísezónní dámský spacák Ladies Majesty Plus",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/4e/26/ef/husky-ladies-majesty-magenta-haze-02-02-w500-h500-e-4e26efb85e8dd847309e1d3af115c227.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521813+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Majesty Plus",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Syntetický třísezónní dámský spacák; model je stejný jako pánský a nebyl recenzován.",
+      "trideno_at": "2026-12-25T12:30:28.835191+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "a3c031fac605977e",
+      "url": "https://www.huskycz.cz/expedition-hammock-viz-obrazek",
+      "title": "Hamaka Expedition Hammock",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/8c/cc/25/TREKMATES-Expedition-Hammock-Hamaka-w500-h500-e-8ccc256d98550b850fcd47114d575ca2.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521892+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Hamaka, patří mimo rubriky webu.",
+      "trideno_at": "2026-12-25T12:30:28.835204+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "0b42316dd470f218",
+      "url": "https://www.huskycz.cz/trekmates-thermolite-cervena",
+      "title": "Vložka do spacáku TREKMATES THERMOLITE",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/0a/0d/44/7680-ww-ezgif.com-webp-to-jpg-converter-w500-h500-e-0a0d441345622ccb48e13cf5d98c780e.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.521965+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Vložka do spacáku, není v rubrikách webu.",
+      "trideno_at": "2026-12-25T12:30:28.835213+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "3e569acb9670cc18",
+      "url": "https://www.huskycz.cz/yate-hamaka-nomad-hammock-zelena",
+      "title": "Hamaka Highlander Nomad Hammock",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/44/d9/7e/YATE-hamaka-se-striskou-nomad-hammock-w500-h500-e-44d97e99766b922b48bc70e7f0e5c675.png",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.522045+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Hamaka, patří mimo rubriky webu.",
+      "trideno_at": "2026-12-25T12:30:28.835222+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "56292dd79388f9ed",
+      "url": "https://www.huskycz.cz/original-hammock-dark-green-army-green",
+      "title": "Hakama Original Hammock",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/8f/91/87/TICKET-TO-THE-MOON-hamaka-Original-Hammock-Dark-Green-Army-Green-01-w500-h500-e-8f9187deabbce79c88801378d70a3275.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-25T12:28:39.522140+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Hamaka, patří mimo rubriky webu.",
+      "trideno_at": "2026-12-25T12:30:28.835231+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
     }
   ]
 }
