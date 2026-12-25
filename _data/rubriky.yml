@@ -7,6 +7,11 @@
     - { rozsah: "20–35 l", nazev: "Jednodenní túra" }
     - { rozsah: "35–50 l", nazev: "Víkend" }
     - { rozsah: "50–80 l", nazev: "Týden a déle" }
+  # Nejlépe hodnocený model pro každé použití, počítá _plugins/vybery.rb; podmínky jako ve _data/vybery.yml.
+  doporuceni:
+    - { nazev: "Na jednodenní túru", podminky: { objem_od: 20, objem_do: 34 } }
+    - { nazev: "Na víkend", podminky: { objem_od: 35, objem_do: 49 } }
+    - { nazev: "Na týden a déle", podminky: { objem_od: 50 } }
   filtry: [objem, hmotnost, strih, znacka]
   sloupce: [objem, vaha, strih]
   razeni: [datum, vaha, objem, hodnoceni]
@@ -31,6 +36,10 @@
     - { rozsah: "nízké", nazev: "Výlet v hezkém počasí, lehký batoh" }
     - { rozsah: "středně vysoké", nazev: "Většina túr, opora kotníku" }
     - { rozsah: "vysoké", nazev: "Treky, skály a expedice" }
+  doporuceni:
+    - { nazev: "Nízké boty", podminky: { tvar: "nízké" }, vynechat: ["/boty/scarpa-drago-xt/"] }
+    - { nazev: "Středně vysoké boty", podminky: { tvar: "střední" } }
+    - { nazev: "Vysoké boty", podminky: { tvar: "vysoké" } }
   # Pohlaví a určení jsou ve front matter volný text, filtr podle nich zatím nejde.
   filtry: [tvar, znacka]
   sloupce: [tvar, urceni]
@@ -43,6 +52,10 @@
     - { rozsah: "R-faktor do 3", nazev: "Letní spaní" }
     - { rozsah: "R-faktor 3–5", nazev: "Jaro až podzim" }
     - { rozsah: "R-faktor nad 5", nazev: "Zima a hory" }
+  doporuceni:
+    - { nazev: "Na zimu", podminky: { r_nad: 5 } }
+    - { nazev: "Do 500 g", podminky: { vaha_do: 500, r_nad: 3 } }
+    - { nazev: "Samonafukovací", podminky: { typ: "samonafukovací" } }
   filtry: [typ, izolace, hmotnost, znacka]
   sloupce: [typ, r, vaha]
   razeni: [datum, vaha, r, hodnoceni]

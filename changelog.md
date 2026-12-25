@@ -1,5 +1,9 @@
 # Mediumish Jekyll Theme - Change Log
 
+## 2026-12-25 (SEO)
+- Automat dává přednost modelům, které lidé v Česku hledají (`scripts/hledanost.py`, `_automat/hledanost.json`).
+- Rubriky batohy, boty a karimatky mají výstižný název, úvod, doporučení podle použití a přepsaného průvodce.
+
 ## 2026-12-25 (Vybavení do přírody)
 - Rubrika Stany zapojená do automatu: třídění, recenze, novinky, filtry (osoby, hmotnost, konstrukce, značka) a `/stany/prehled/`. Noví výrobci MSR, Durston Gear a Six Moon Designs; u stanů se berou i starší modely z nabídky (`stany_max_age_days`).
 - Osm srovnávacích stránek z parametrů recenzí (`/batohy/do-1-kg/`, `/karimatky/zimni/` a další), zadání v `_data/vybery.yml`.

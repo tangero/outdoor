@@ -42,7 +42,7 @@ Hodí se především pro **třísezónní použití** díky R-faktoru 4.5, kter
 | **NeoAir Topo Luxe** | 4.5      | 765      | 7.6           | 4 990     |  
 | Nemo Tensor Insulated| 4.2      | 480      | 7.6           | 5 200     |  
 | Sea to Summit Ether XT | 3.2    | 660      | 10            | 4 500     |  
-| Therm-a-Rest XTherm  | 7.3      | 430      | 6.3           | 6 300     |  
+| Therm-a-Rest XTherm  | 7.3      | 440      | 7.6           | 6 300     |  
 
 ## Pro koho je karimatka ideální?  
 - **Glampři a roadtrippeři**: Snadno se nafoukne, vydrží i náhodné šlápnutí botou.  

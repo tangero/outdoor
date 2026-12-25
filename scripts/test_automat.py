@@ -7,6 +7,7 @@ from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import automat_lib as lib  # noqa: E402
+import hledanost  # noqa: E402
 import monitor  # noqa: E402
 import novinky  # noqa: E402
 import recenze  # noqa: E402
@@ -137,6 +138,26 @@ class Stany(unittest.TestCase):
             self.assertTrue(monitor.TENT_RE.search(t) and not monitor.TENT_ACCESSORY_RE.search(t), t)
         for t in ("Elixir™ Tent Parts", "Tent Stakes", "Alto Bigfoot Footprint Tent Accessories"):
             self.assertTrue(monitor.TENT_ACCESSORY_RE.search(t), t)
+
+
+class Hledanost(unittest.TestCase):
+    def test_poradi(self):
+        def k(model, brand, p):
+            return {"id": model, "status": "vhodny", "rubrika": "boty", "model": model, "brand": brand, "priorita": p}
+        fronta = {"items": [k("Keen Aaa", "Keen", 5), k("Hoka Bbb", "Hoka", 1), k("Hoka Ccc", "Hoka", 2),
+                            k("Lowa Ddd", "Lowa", 3)]}
+        data = {"modely": {"keen aaa": 0, "hoka bbb": 90, "hoka ccc": 260}}
+        with mock.patch.object(lib, "load_json", return_value=data), \
+                mock.patch.object(recenze, "recent_brands", return_value=set()), \
+                mock.patch.object(recenze, "newest_by_rubric", return_value={}):
+            poradi = [c["model"] for c in recenze.pick_candidates(fronta, 1, None)]
+        self.assertEqual(poradi, ["Hoka Ccc", "Hoka Bbb", "Lowa Ddd", "Keen Aaa"])
+
+    def test_varianty_a_interpunkce(self):
+        r = hledanost.precti([{"text": "airzone trek 45 55", "closeVariants": ["air zone trek"],
+                               "keywordMetrics": {"avgMonthlySearches": "70"}}, {"text": "neznámý"}])
+        self.assertEqual(r[lib.dotaz_modelu("AirZone™ Trek 45:55")], 70)
+        self.assertEqual((r["air zone trek"], r["neznámý"]), (70, 0))
 
 
 if __name__ == "__main__":

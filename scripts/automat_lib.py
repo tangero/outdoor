@@ -24,6 +24,8 @@ AUTOMAT_DIR = "_automat"
 SOURCES_PATH = os.path.join(AUTOMAT_DIR, "zdroje.yml")
 STATE_PATH = os.path.join(AUTOMAT_DIR, "stav.json")
 QUEUE_PATH = os.path.join(AUTOMAT_DIR, "kandidati.json")
+DEMAND_PATH = os.path.join(AUTOMAT_DIR, "hledanost.json")  # plní scripts/hledanost.py
+DEMAND_HIGH, DEMAND_LOW = 50, 10  # hledání měsíčně v Česku
 
 USER_AGENT = "Mozilla/5.0 (compatible; VybaveniDoPrirodyBot/1.0; +https://www.vybavenidoprirody.com)"
 REQUEST_TIMEOUT = 20
@@ -392,6 +394,19 @@ def model_key(model: str) -> str:
 
 BRANDS_PATH = os.path.join("_data", "znacky.yml")
 CLOUDINARY_FETCH = "https://res.cloudinary.com/dvwv5cne3/image/fetch/"
+
+
+def dotaz_modelu(model: str) -> str:
+    """Model jako vyhledávací dotaz: malá písmena, bez ™ a interpunkce („AirZone Trek 45:55“ → „airzone trek 45 55“)."""
+    return re.sub(r"\s+", " ", re.sub(r"[^\w.\-]+|_", " ", model.lower())).strip()
+
+
+def demand_tier(model: str, demand: dict[str, int]) -> int:
+    """3 = hledaný model, 2 = občas, 1 = skoro nikdo. Nezměřený model patří doprostřed."""
+    found = demand.get(dotaz_modelu(model))
+    if found is None:
+        return 2
+    return 3 if found >= DEMAND_HIGH else 2 if found >= DEMAND_LOW else 1
 
 
 def brand_of(model: str, fallback: str = "") -> str:

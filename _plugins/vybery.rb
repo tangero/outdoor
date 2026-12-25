@@ -24,9 +24,24 @@ module Jekyll
         stranka(site, v, nastaveni.fetch(v["rubrika"]), clanky)
       end
       site.data["vybery_hotove"] = hotove
+      nastaveni.each_value { |rub| rub["doporucene"] = doporucene(site, rub) if rub["doporuceni"] }
     end
 
     private
+
+    # Doporučení nahoře v rubrice: pro každé použití nejlépe hodnocený model, žádný dvakrát.
+    def doporucene(site, rub)
+      clanky = site.posts.docs.select { |p| p.data["model"] && rubrika(p) == rub["name"] }.flat_map { |p| varianty(p) }
+      pouzite = []
+      rub["doporuceni"].filter_map do |v|
+        p = clanky.select { |q| vyhovuje?(q, v["podminky"]) && !Array(v["vynechat"]).include?(q.url) && !pouzite.include?(q.url) }
+                  .min_by { |q| poradi(q, "hodnoceni") }
+        next unless p
+
+        pouzite << p.url
+        { "nazev" => v["nazev"], "model" => p.data["model"], "url" => p.url, "popis" => popis_tipu(p, rub["name"]), "pro" => p.data["pro"] }
+      end
+    end
 
     # Recenze dvou velikostí („vaha: 900 (Aeon 27), 1100 (Aeon 35)“) se posuzuje po velikostech:
     # objem je poslední číslo v závorce, název odpovídající část pole `model`.
@@ -55,7 +70,7 @@ module Jekyll
         when "objem_od" then (v = cislo(d["objem"])) && v >= mez
         when "objem_do" then (v = cislo(d["objem"])) && v <= mez
         when "r_nad" then (v = cislo(d["R-faktor"])) && v > mez
-        when "sex", "tvar" then d[klic].to_s.downcase == mez
+        when "sex", "tvar", "typ" then d[klic].to_s.downcase == mez
         else raise "Neznámá podmínka výběru: #{klic}"
         end
       end
