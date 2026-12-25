@@ -11,6 +11,10 @@
     var nacitani = null;
     var posledni = '';
 
+    // Ven z mobilního menu: po jeho zavření by výsledky nebyly vidět.
+    vysledky.innerHTML = '';
+    document.body.appendChild(vysledky);
+
     function prednacti() {
         if (prednacteno) return;
         prednacteno = true;
@@ -45,7 +49,7 @@
         stav('Hledám…');
         nacitani = nacti(skripty[0]).then(function () { return nacti(skripty[1]); }).then(function () {
             window.lunr_search(posledni);
-        }).catch(function () {
+        }, function () {
             nacitani = null; // další odeslání to zkusí znovu
             stav('Hledání se nepodařilo načíst. Zkuste to prosím znovu.');
         });
