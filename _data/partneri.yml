@@ -1,4 +1,4 @@
-# Reklamní blok pod recenzemi a v rubrikách (_includes/partner.html).
+# Reklamní blok na článcích a v rubrikách (_includes/partner.html).
 # Ceny, fotky a dostupnost stahuje denně scripts/partneri.py do _data/partneri_produkty.json.
 #   id: označení produktu ve feedu (g:id);  popis: vlastní krátký text jen z údajů výrobce
 #   aktivni: false  blok na celém webu vypne
