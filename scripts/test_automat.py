@@ -7,8 +7,10 @@ from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import automat_lib as lib  # noqa: E402
+import monitor  # noqa: E402
 import novinky  # noqa: E402
 import recenze  # noqa: E402
+import trideni  # noqa: E402
 
 DRAFT = {"title": "Hoka X: bota", "model": "Hoka X", "parametry": {}, "pro": "lehká", "proti": "drahá",
          "hodnoceni": 8, "zduvodneni_hodnoceni": "Lehká.", "pouzite_zdroje": [],
@@ -107,6 +109,34 @@ class Novinky(unittest.TestCase):
         for bad in ("Cena v podkladech chybí.", "Podle dostupných podkladů váží 300 g.", "Text psala AI.",
                     "Podklady neuvádějí cenu."):
             self.assertIsNotNone(novinky.META_RE.search(bad), bad)
+
+
+class Stany(unittest.TestCase):
+    def test_rubrika_je_vsude(self):
+        for r in lib.RUBRIKY:
+            self.assertLessEqual(set(recenze.PARAMS_BY_RUBRIKA[r]),
+                                 set(recenze.writer_schema(r)["properties"]["parametry"]["properties"]))
+            self.assertIn(r, recenze.REQUIRED_BY_RUBRIKA)
+            self.assertIn(r, trideni.SCHEMA["properties"]["kandidati"]["items"]["properties"]["rubrika"]["enum"])
+
+    def test_znovu_jen_jednou(self):
+        c = {"status": "zamitnuty", "category_hint": "stany", "strategy": "shopify", "trideno_at": "2026-11-04T09:00"}
+        self.assertTrue(trideni.znovu_stany(c))
+        self.assertTrue(trideni.znovu_stany({**c, "category_hint": "batohy", "title": "Telos Backpacking Tent"}))
+        self.assertTrue(trideni.znovu_stany({**c, "category_hint": "batohy", "data": {"product_type": "Tarps & Shelters"}}))
+        self.assertFalse(trideni.znovu_stany({**c, "stany_trideno": True}))
+        self.assertFalse(trideni.znovu_stany({**c, "category_hint": "boty"}))
+
+    def test_napoveda_rubriky(self):
+        self.assertEqual(monitor.detect_category("Hubba Hubba LT 2-Person Backpacking Tent"), "stany")
+        self.assertEqual(monitor.detect_category("Exos 58 Backpack"), "batohy")
+
+    def test_stan_a_prislusenstvi(self):
+        for t in ("Hubba Hubba™ LT 2-Person Tent", "X-Dome 1+ Tents", "Lunar Solo Tent", "Fly Creek HV UL2 TENTS",
+                  "Single Wall Trekking Pole Tent"):
+            self.assertTrue(monitor.TENT_RE.search(t) and not monitor.TENT_ACCESSORY_RE.search(t), t)
+        for t in ("Elixir™ Tent Parts", "Tent Stakes", "Alto Bigfoot Footprint Tent Accessories"):
+            self.assertTrue(monitor.TENT_ACCESSORY_RE.search(t), t)
 
 
 if __name__ == "__main__":

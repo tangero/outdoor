@@ -56,6 +56,12 @@ except ImportError:
 RATE_LIMIT_SECONDS = 1.5
 SHOPIFY_MAX_PAGES = 8          # 8 × 250 produktů
 SHOPIFY_DEFAULT_MAX_AGE = 45   # dní
+# Stany: rubrika začíná od nuly, u zdrojů se `stany_max_age_days` se berou i starší modely z nabídky.
+TENT_RE = re.compile(r"\b(?:tents?|shelters?)\b", re.I)
+TENT_ACCESSORY_RE = re.compile(r"footprint|\bparts?\b|\bpoles\b|\bpole (?:bag|clip|set)|stakes?|\bbags?\b|\bsacks?\b|accessor|vestibule|"
+                               r"bundle|repair|bargain|past season|sample|ground ?(?:cloth|sheet)|\bbody\b|"
+                               r"\bclip|guyline|\bkit\b|bikepack|"
+                               r"\bdisc\b|redirect|like new|guy ?lines?|controller|net shelter", re.I)
 EXA_DEFAULT_LOOKBACK = 30      # dní, když zdroj ještě nemá last_check
 STATE_ITEMS_PER_SOURCE = 2000
 QUEUE_MAX_ITEMS = 3000
@@ -91,10 +97,11 @@ def fetch_url(url: str) -> Optional[str]:
 
 # Klíčová slova pro odhad rubriky (jen nápověda pro třídění; rozhoduje scripts/trideni.py)
 CATEGORY_KEYWORDS = {
+    # Stany první: „Backpacking Tent“ by jinak spadl do batohů.
+    "stany": ["tent", "shelter", "bivy", "tarp"],
     "batohy": ["backpack", "batoh", "rucksack", "daypack", "hiking pack", "trekking pack"],
     "boty": ["shoe", "boot", "footwear", "sandal", "trail running", "approach"],
     "karimatky": ["sleeping pad", "sleeping mat", "karimatka", "mattress", "self-inflating", "air pad"],
-    "stany": ["tent", "shelter", "bivy", "tarp"],
     "powerbanky": ["power bank", "powerbank", "solar charger"],
 }
 
@@ -204,6 +211,7 @@ def parse_shopify(source: dict[str, Any], since: datetime) -> list[dict[str, Any
     max_age = int(source.get("max_age_days", SHOPIFY_DEFAULT_MAX_AGE))
     exclude = re.compile(source["exclude_title"], re.I) if source.get("exclude_title") else None
     cutoff = datetime.now(timezone.utc) - timedelta(days=max_age)
+    tents_cutoff = datetime.now(timezone.utc) - timedelta(days=int(source.get("stany_max_age_days", max_age)))
     log(f"🛍️  Shopify: {base} (od {cutoff.date()})", verbose_only=True)
 
     items: dict[str, dict[str, Any]] = {}
@@ -229,7 +237,9 @@ def parse_shopify(source: dict[str, Any], since: datetime) -> list[dict[str, Any
                 published_dt = datetime.fromisoformat(published)
             except ValueError:
                 continue
-            if published_dt < cutoff:
+            label = f"{p.get('title') or ''} {p.get('product_type') or ''}"
+            tent = TENT_RE.search(label) and not TENT_ACCESSORY_RE.search(label)
+            if published_dt < (tents_cutoff if tent else cutoff):
                 continue
             variants = p.get("variants") or []
             grams = sorted({v.get("grams") for v in variants if v.get("grams")})

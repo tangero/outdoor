@@ -1,5 +1,11 @@
 # Mediumish Jekyll Theme - Change Log
 
+## 2026-12-25 (Vybavení do přírody)
+- Rubrika Stany zapojená do automatu: třídění, recenze, novinky, filtry (osoby, hmotnost, konstrukce, značka) a `/stany/prehled/`. Noví výrobci MSR, Durston Gear a Six Moon Designs; u stanů se berou i starší modely z nabídky (`stany_max_age_days`).
+- Osm srovnávacích stránek z parametrů recenzí (`/batohy/do-1-kg/`, `/karimatky/zimni/` a další), zadání v `_data/vybery.yml`.
+- Hledání se načítá až při použití (`assets/js/hledani.js`), stránky už nestahují index celého webu (306 kB po kompresi).
+- GitHub Pages vypnuté, stará kopie webu na `tangero.github.io/outdoor` zrušená.
+
 ## 2026-12-25 (automat recenzí)
 - Obrázky: adresy se berou z TinyFish (`image_links`, og:image), náhledy Hoka a Mammut ve větší verzi, za zrušenou stránku výrobce se hledá nová. Kandidát bez obrázku se nepočítá do pokusů a pozná se před rešerší.
 - Opravy recenzí mění jen vadné věty a podklady čtou z cache; nejvýš tři kola místo dvou. Limit odpovědi kontroly 32 000 tokenů.

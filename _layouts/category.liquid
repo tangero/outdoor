@@ -40,8 +40,9 @@ Bez JavaScriptu se ukáže celá tabulka; filtry, řazení a „Načíst další
     {% if vybery contains "<li>" %}<nav class="vyb-odkazy" aria-label="Srovnání podle použití">{{ vybery }}</nav>{% endif %}
 
     {% if k.pocet > 0 %}
-    <div class="kat-telo">
-        <aside class="kat-panel" id="kat-filtry" aria-labelledby="kat-filtry-nadpis">
+    {% if k.filtry.size == 0 %}{% assign bez_filtru = ' style="display:none"' %}{% endif %}
+    <div class="kat-telo"{% if bez_filtru %} style="grid-template-columns: minmax(0, 1fr)"{% endif %}>
+        <aside{{ bez_filtru }} class="kat-panel" id="kat-filtry" aria-labelledby="kat-filtry-nadpis">
             <form class="kat-filtry" data-kat-filtry>
                 <div class="kat-filtry__hlava">
                     <h2 id="kat-filtry-nadpis">Filtry</h2>
@@ -68,7 +69,7 @@ Bez JavaScriptu se ukáže celá tabulka; filtry, řazení a „Načíst další
 
         <section class="kat-vysledky" aria-label="Recenzované modely">
             <div class="kat-lista">
-                <button type="button" class="kat-tlacitko kat-tlacitko--obrys kat-lista__filtry" data-kat-otevrit aria-controls="kat-filtry" aria-expanded="false">
+                <button{{ bez_filtru }} type="button" class="kat-tlacitko kat-tlacitko--obrys kat-lista__filtry" data-kat-otevrit aria-controls="kat-filtry" aria-expanded="false">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"></path></svg>
                     Filtry <span class="kat-lista__pocet" data-kat-pocet-filtru></span>
                 </button>

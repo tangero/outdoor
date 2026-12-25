@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 Web **„Vybavení do přírody“** (www.vybavenidoprirody.com): český recenzní web
-o outdoorovém vybavení (batohy, boty, karimatky; připravené rubriky stany a
+o outdoorovém vybavení (batohy, boty, karimatky, stany; připravená rubrika
 powerbanky). Statický Jekyll na šabloně Mediumish. Recenze píše **automat**
 (sleduje nabídku výrobců, píše přes Claude API, otevírá PR). `README.md` je
 původní README šablony, o projektu nic neříká.
@@ -82,7 +82,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   fetch domains, spravuje majitel); bez nahrání automat obrázek ověří (`lib.image_ok`).
 - **Automat (`scripts/`, stav v `_automat/`, workflow `.github/workflows/monitor.yml`):**
   1. `monitor.py` (denně 9:00 UTC) projde `_automat/zdroje.yml` — strategie `shopify`
-     (veřejné `/products.json`, nové = `published_at` za 45 dní), `exa` (jen od
+     (veřejné `/products.json`, nové = `published_at` za 45 dní, stany podle `stany_max_age_days`), `exa` (jen od
      posledního běhu), `tinyfish`, `rss`, `sitemap`, `scrape` — a nové položky přidá do
      fronty `_automat/kandidati.json` (barevné varianty se slučují podle názvu).
   2. `trideni.py` (Haiku) určí rubriku, jednotný `model` a prioritu; stavy
@@ -114,6 +114,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   - batohy: `vaha` (g), `objem` (l, číslo — přehled podle něj třídí), `material`, `sex`
   - boty: `vaha`, `tvar` (`nízké`/`střední`/`vysoké`, přehled podle něj seskupuje), `pohlavi`, `material`, `urceni`
   - karimatky: `vaha`, `R-faktor`, `tloustka` (cm), `typ` (`nafukovací`/`samonafukovací`/`pěnová`)
+  - stany: `vaha` (jen celková, podle ní se řadí), `vaha_min`, `osoby` (číslo), `konstrukce` (`samonosný`/`polosamonosný`/`nesamonosný`), `vodni_sloupec` (mm), `material`
   Automatické recenze mají navíc `automat: true` a `zdroje` (seznam URL, na webu se nezobrazuje).
 - **Recenze jsou rešeršní a názorové:** fakta jen z podkladů, o alternativách jen z tabulky
   už recenzovaných a nezávislých zdrojů, žádné vymyšlené osobní zážitky. Redakční hodnocení
@@ -154,8 +155,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   `CLAUDE.md` nebo `changelog.md` build nespustí (Build watch paths v nastavení projektu).
 - **`site.categories` v Liquidu nefunguje** — překrývá ho kolekce `_categories`.
   Články rubriky ber jako `site.posts | where_exp: "p", "p.categories contains rubrika.name"`.
-- **GitHub Pages** (`tangero.github.io/outdoor`, legacy build) není produkce a jeho
-  build padá na `boty/prehled.md` (Jekyll 3.10). Produkce je Cloudflare Pages.
+- **GitHub Pages** jsou od 25. 12. 2026 vypnuté, produkce je jen Cloudflare Pages.
 - **Shopify katalogy obsahují i oblečení, lezecké a lyžařské vybavení** — filtruje
   až `trideni.py`. U Sea to Summit funguje jen `https://seatosummit.com` bez `www.`
 - **Zbytky šablony, ne funkční součást projektu:** `.github/hooks/`, `.github/workflows/labeler.yml`,
