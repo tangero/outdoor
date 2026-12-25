@@ -244,7 +244,7 @@
   item_selector: "#products div.product"
   title_selector: "a.name"
   link_selector: "a.name"
-  thumbnail_selector: "img"
+  thumbnail_selector: "meta[itemprop=image]"
 
 # ===================== POWERBANKY =====================
 # Katalogy prodávají hlavně jiné zboží, `exclude_title` proto pouští jen samotné powerbanky (bez sad a použitých kusů).
