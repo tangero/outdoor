@@ -251,6 +251,16 @@ class Powerbanky(unittest.TestCase):
             self.assertTrue(recenze.names_exact_model(t, "Sunslice Gravity 10000", "Sunslice"), t)
         self.assertFalse(recenze.names_exact_model("Sunslice Gravity 20'000 mAh", "Sunslice Gravity 10000", "Sunslice"))
 
+    def test_zkraceny_nazev_jen_mimo_powerbanky(self):
+        import tempfile
+        with tempfile.NamedTemporaryFile("w+", suffix=".yml", encoding="utf-8") as f:
+            with mock.patch.object(recenze.lib, "PRODUCTS_PATH", f.name):
+                recenze.append_product("Goal Zero Flip 12", "/powerbanky/goal-zero-flip-12/")
+                recenze.append_product("Osprey Exos 48", "/batohy/osprey-exos-48/")
+            text = open(f.name, encoding="utf-8").read()
+        self.assertNotIn("- Goal Zero Flip\n", text)
+        self.assertIn("- Osprey Exos\n", text)
+
     def test_obrazek_z_meta(self):
         html = '<div class="p"><a class="n" href="/x/">TYR <span>10000 mAh</span></a><meta itemprop="image" content="https://cdn.cz/a.jpg"></div>'
         zdroj = {"name": "Viking", "list_url": "https://a.cz/v/", "item_selector": "div.p", "title_selector": "a.n",

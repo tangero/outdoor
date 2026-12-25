@@ -292,4 +292,4 @@
   item_selector: "#products div.product"
   title_selector: "a.name"
   link_selector: "a.name"
-  thumbnail_selector: "meta[itemprop=image]"
+  thumbnail_selector: "img"

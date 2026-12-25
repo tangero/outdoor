@@ -768,7 +768,8 @@ def append_product(model: str, url: str) -> None:
         return
     entry = {"name": model, "url": url}
     m = re.search(r"\d", model)
-    if m:
+    # U powerbank rozlišuje modely právě číslo („Flip 12“, „NB10000“), zkrácený název by odkazoval i z jiných modelů.
+    if m and not url.startswith("/powerbanky/"):
         variant = model[:m.start()].strip()
         if len(variant) > 3 and variant != model:
             entry["variants"] = [variant]
