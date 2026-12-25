@@ -31,6 +31,9 @@
 - name: "Hoka"
   slug: "hoka"
   prefixy: ["Hoka"]
+- name: "Husky"
+  slug: "husky"
+  prefixy: ["Husky"]
 - name: "Hyperlite Mountain Gear"
   slug: "hyperlite-mountain-gear"
   prefixy: ["Hyperlite Mountain Gear", "Hyperlite"]
@@ -70,6 +73,9 @@
 - name: "Pajak"
   slug: "pajak"
   prefixy: ["Pajak"]
+- name: "Pinguin"
+  slug: "pinguin"
+  prefixy: ["Pinguin"]
 - name: "Salomon"
   slug: "salomon"
   prefixy: ["Salomon"]
@@ -79,6 +85,9 @@
 - name: "Sea to Summit"
   slug: "sea-to-summit"
   prefixy: ["Sea to Summit"]
+- name: "Sir Joseph"
+  slug: "sir-joseph"
+  prefixy: ["Sir Joseph"]
 - name: "Six Moon Designs"
   slug: "six-moon-designs"
   prefixy: ["Six Moon"]
@@ -88,6 +97,12 @@
 - name: "Therm-a-Rest"
   slug: "therm-a-rest"
   prefixy: ["Therm-a-Rest", "Thermarest"]
+- name: "Warmpeace"
+  slug: "warmpeace"
+  prefixy: ["Warmpeace"]
+- name: "Yate"
+  slug: "yate"
+  prefixy: ["Yate"]
 - name: "Zpacks"
   slug: "zpacks"
   prefixy: ["Zpacks", "ZPacks"]

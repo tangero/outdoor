@@ -75,6 +75,12 @@ kategorie a alternativy; data karty počítá _plugins/srovnani.rb do page.srovn
                 {%- if page.osoby -%}<div class="cl-chip"><b>{{ page.osoby }}</b><span>počet osob</span></div>{%- endif -%}
                 {%- if page.konstrukce -%}<div class="cl-chip"><b>{{ page.konstrukce }}</b><span>konstrukce</span></div>{%- endif -%}
                 {%- if page.vodni_sloupec -%}<div class="cl-chip"><b>{{ page.vodni_sloupec }} mm</b><span>vodní sloupec</span></div>{%- endif -%}
+            {%- elsif rubrika == "spacaky" -%}
+                {%- if page.komfort -%}<div class="cl-chip"><b>{{ page.komfort | replace: "-", "−" | replace: ".", "," }} °C</b><span>komfortní teplota</span></div>{%- endif -%}
+                {%- if page.limit -%}<div class="cl-chip"><b>{{ page.limit | replace: "-", "−" | replace: ".", "," }} °C</b><span>limitní teplota</span></div>{%- endif -%}
+                {%- if page.napln -%}<div class="cl-chip"><b>{{ page.napln }}{% if page.cuin %}, {{ page.cuin }} cuin{% endif %}</b><span>náplň</span></div>{%- endif -%}
+                {%- if page.vaha_naplne -%}<div class="cl-chip"><b>{{ page.vaha_naplne }} g</b><span>hmotnost náplně</span></div>{%- endif -%}
+                {%- if page.delka -%}<div class="cl-chip"><b>do {{ page.delka }} cm</b><span>výška postavy</span></div>{%- endif -%}
             {%- elsif rubrika == "boty" -%}
                 {%- if page.tvar -%}<div class="cl-chip"><b>{{ page.tvar }}</b><span>výška</span></div>{%- endif -%}
                 {%- if page.pohlavi -%}<div class="cl-chip"><b>{{ page.pohlavi }}</b><span>střih</span></div>{%- endif -%}

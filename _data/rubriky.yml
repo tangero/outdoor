@@ -60,6 +60,24 @@
   sloupce: [typ, r, vaha]
   razeni: [datum, vaha, r, hodnoceni]
 
+- name: "spacaky"
+  title: "Spacáky"
+  icon: "/assets/icon/sleepingbag.svg"
+  # Všude jen komfortní teplota, limitní se s ní nesmí míchat.
+  rada:
+    - { rozsah: "komfort 5 °C a víc", nazev: "Léto v nížině" }
+    - { rozsah: "komfort −5 až 5 °C", nazev: "Jaro až podzim, léto na horách" }
+    - { rozsah: "komfort pod −5 °C", nazev: "Zima" }
+  doporuceni:
+    - { nazev: "Na léto", podminky: { komfort_od: 5 } }
+    - { nazev: "Na jaro až podzim", podminky: { komfort_od: -5, komfort_do: 4.9 } }
+    - { nazev: "Na zimu", podminky: { komfort_do: -5.1 } }
+  filtry: [komfort, napln, hmotnost, znacka]
+  sloupce: [komfort, napln, vaha]
+  razeni: [datum, komfort, vaha, hodnoceni]
+  prazdna: "Recenze spacáků právě připravujeme. Než přibudou, přečtěte si, podle čeho spacák vybírat."
+  vyzva: "Který spacák máme recenzovat?"
+
 - name: "powerbanky"
   title: "Power banky"
   icon: "/assets/icon/powerbank.svg"

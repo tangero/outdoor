@@ -320,7 +320,7 @@ def claude_json(model: str, system: str, user: str | list[dict[str, Any]], schem
 # Stávající recenze
 # --------------------------------------------------------------------------- #
 
-RUBRIKY = ["batohy", "boty", "karimatky", "stany"]
+RUBRIKY = ["batohy", "boty", "karimatky", "stany", "spacaky"]
 POSTS_DIR = "_posts"
 PRODUCTS_PATH = os.path.join("_data", "products.yml")
 
@@ -377,7 +377,7 @@ MODEL_SYNONYMS = [
     (r"\bmid cut\b", "mid"), (r"\bultralight\b", "ul"),
 ]
 MODEL_NOISE = {"men", "mens", "women", "womens", "s", "w", "m", "the", "unisex", "shoe", "shoes",
-               "boot", "boots", "backpack", "pack", "pad", "sleeping", "tent", "backpacking"}
+               "boot", "boots", "backpack", "pack", "pad", "sleeping", "bag", "tent", "backpacking"}
 
 
 def model_key(model: str) -> str:
@@ -485,6 +485,10 @@ def image_variants(url: str) -> list[str]:
         bigger = re.sub(r"/w_\d+/", "/w_1200/", url)
     elif "/cdn-cgi/image/" in url:  # Mammut
         bigger = re.sub(r"\bwidth=\d+", "width=1200", url)
+    elif "warmpeace.cz/attach/generic/list/" in url:
+        bigger = url.replace("/generic/list/", "/generic/full/")
+    elif "pinguin.cz/" in url:
+        bigger = re.sub(r"_m\.(jpe?g|png)$", r"_l.\1", url)
     return list(dict.fromkeys([bigger, url]))
 
 

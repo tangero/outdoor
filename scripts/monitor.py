@@ -102,6 +102,7 @@ CATEGORY_KEYWORDS = {
     "batohy": ["backpack", "batoh", "rucksack", "daypack", "hiking pack", "trekking pack"],
     "boty": ["shoe", "boot", "footwear", "sandal", "trail running", "approach"],
     "karimatky": ["sleeping pad", "sleeping mat", "karimatka", "mattress", "self-inflating", "air pad"],
+    "spacaky": ["sleeping bag", "quilt", "spacák", "spacak", "spací pytel", "spaci-pytel"],
     "powerbanky": ["power bank", "powerbank", "solar charger"],
 }
 
