@@ -328,7 +328,7 @@ tr:hover {
     box-shadow: 0 0 0 1px var(--hp-linka), var(--hp-stin);
 }
 .cl-karta__obr { background: var(--hp-plocha); display: flex; align-items: center; justify-content: center; padding: 1.5rem; min-height: 300px; }
-.cl-karta__obr img { width: 100%; max-width: 380px; height: auto; mix-blend-mode: multiply; }
+.cl-karta__obr img { width: 100%; max-width: 380px; height: auto; aspect-ratio: 1 / 1; object-fit: contain; mix-blend-mode: multiply; }
 .cl-karta__telo { padding: 1.75rem 2rem; display: flex; flex-direction: column; gap: 1.25rem; min-width: 0; }
 .cl-verdikt { display: flex; gap: 1.1rem; align-items: flex-start; }
 .cl-znamka {
@@ -480,6 +480,10 @@ tr:hover {
 .hl-hledani { position: relative; display: flex; align-items: center; flex: 0 1 210px; min-width: 120px; margin: 0; }
 /* kontejner výsledků je prázdný, modální okno má position: fixed */
 .hl__vpravo > #lunrsearchresults { width: 0; height: 0; }
+.hl-hledani__stav {
+    position: fixed; top: 76px; right: 1rem; z-index: 1040; margin: 0; padding: .6rem 1rem;
+    border-radius: 10px; background: var(--hp-text); color: #fff; font-size: .9rem;
+}
 .hl-hledani__ikona { position: absolute; left: .8rem; color: var(--hp-tlumeny); pointer-events: none; }
 .mediumnavigation .hl-hledani .form-control {
     width: 100%; min-width: 0; height: 40px; padding-left: 2.3rem;

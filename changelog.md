@@ -1,5 +1,9 @@
 # Mediumish Jekyll Theme - Change Log
 
+## 2026-12-25 (Vybavení do přírody)
+- Hledání se načítá až při použití (`assets/js/hledani.js`): stránky už nestahují index celého webu (306 kB po kompresi) a nesestavují ho při každém zobrazení.
+- Fotka na kartě recenze má předem daný poměr stran, text pod ní při načtení neposkakuje.
+
 ## 2026-10-26 (Vybavení do přírody)
 - Statistiky reklamy: beacon zobrazení posílá `view_id` (bez něj ho vibecoding.cz odmítal a zobrazení se od 20. 10. nepočítala). Blok „Naše akce“ je i pod textem novinek.
 - Build zrychlen ze 7 min na Cloudflare na desítky sekund: `product_linker.rb` sestavuje vzory produktů jednou za build. Výstup webu beze změny (1251 odkazů na produkty).
