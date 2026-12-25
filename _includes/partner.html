@@ -7,7 +7,7 @@ Zadání _data/partneri.yml, ceny a dostupnost _data/partneri_produkty.json (scr
 {%- if partner.aktivni and produkty.size >= 3 -%}
 {%- assign utm = "?utm_source=vybavenidoprirody&utm_medium=reklama&utm_campaign=" | append: include.misto -%}
 <section class="prt" aria-labelledby="prt-{{ partner.klic }}">
-    <p class="prt__stitek">Reklama · {% if partner.vztah %}{{ partner.vztah | escape }} {% endif %}{{ partner.nazev | escape }}</p>
+    <p class="prt__stitek">Reklama</p>
     <h2 class="prt__nadpis" id="prt-{{ partner.klic }}">{{ partner.nadpis | escape }}</h2>
     <ul class="prt__mrizka">
         {%- for i in (0..2) -%}
@@ -25,7 +25,7 @@ Zadání _data/partneri.yml, ceny a dostupnost _data/partneri_produkty.json (scr
         </li>
         {%- endfor %}
     </ul>
-    <p class="prt__pozn">Ceny přebíráme z e-shopu jednou denně, platí ta na jeho stránkách.</p>
+    <p class="prt__pozn">Ceny přebíráme z e-shopu {{ partner.nazev | escape }} jednou denně, platí ta na jeho stránkách.</p>
 </section>
 {%- endif -%}
 {%- endfor -%}
