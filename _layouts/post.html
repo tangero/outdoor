@@ -32,6 +32,11 @@ kategorie a alternativy; data karty počítá _plugins/srovnani.rb do page.srovn
         {% if page.zdroje.size > 0 %} · vychází z {{ page.zdroje.size }} {% if page.zdroje.size == 1 %}zdroje{% else %}zdrojů{% endif %}{% endif %}
     </p>
 
+    {%- comment -%} Číslo dne v roce posouvá výběr produktů, ať na každé recenzi nejsou stejné {%- endcomment %}
+    {% assign den = page.date | date: "%-j" %}
+    {% if page.model %}{% assign misto = "recenze" %}{% else %}{% assign misto = "clanek" %}{% endif %}
+    {% include partner.html posun=den misto=misto %}
+
     {% if recenze %}
     <section class="cl-karta" aria-label="Shrnutí recenze">
         <div class="cl-karta__obr">
@@ -178,11 +183,6 @@ kategorie a alternativy; data karty počítá _plugins/srovnani.rb do page.srovn
         </div>
     </section>
     {% endif %}
-
-    {%- comment -%} Číslo dne v roce posouvá výběr produktů, ať na každé recenzi nejsou stejné {%- endcomment %}
-    {% assign den = page.date | date: "%-j" %}
-    {% if page.model %}{% assign misto = "recenze" %}{% else %}{% assign misto = "clanek" %}{% endif %}
-    {% include partner.html posun=den misto=misto %}
 </div>
 
 {%- if page.recenze_ld %}

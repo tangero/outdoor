@@ -1,5 +1,6 @@
 {%- comment -%}
 Reklamní blok partnera: tři produkty, na každé stránce jiná trojice (parametr posun, číslo).
+Na počítači je pod nadpisem stránky, na mobilu až pod obsahem (styly prt*).
 Zadání _data/partneri.yml, ceny a dostupnost _data/partneri_produkty.json (scripts/partneri.py).
 {%- endcomment -%}
 {%- for partner in site.data.partneri -%}
@@ -7,8 +8,10 @@ Zadání _data/partneri.yml, ceny a dostupnost _data/partneri_produkty.json (scr
 {%- if partner.aktivni and produkty.size >= 3 -%}
 {%- assign utm = "?utm_source=vybavenidoprirody&utm_medium=reklama&utm_campaign=" | append: include.misto -%}
 <section class="prt" aria-labelledby="prt-{{ partner.klic }}">
-    <p class="prt__stitek">Reklama</p>
-    <h2 class="prt__nadpis" id="prt-{{ partner.klic }}">{{ partner.nadpis | escape }}</h2>
+    <div class="prt__hlava">
+        <p class="prt__stitek">Reklama</p>
+        <p class="prt__nadpis" id="prt-{{ partner.klic }}">{{ partner.nadpis | escape }}</p>
+    </div>
     <ul class="prt__mrizka">
         {%- for i in (0..2) -%}
         {%- assign poradi = include.posun | plus: 0 | times: 3 | plus: i | modulo: produkty.size -%}

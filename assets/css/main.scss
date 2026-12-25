@@ -818,7 +818,7 @@ tr:hover {
 /* Reklamní blok partnera (_includes/partner.html) */
 .prt { margin: 2.5rem 0; padding: 1.25rem; border: 1px solid var(--hp-linka); border-radius: 16px; font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", sans-serif; }
 .prt__stitek { margin: 0 0 .25rem; font-size: .75rem; font-weight: 600; color: var(--hp-tlumeny); }
-.prt .prt__nadpis { margin: 0 0 1rem; font-size: 1.25rem; font-weight: 700; }
+.prt .prt__nadpis { margin: 0 0 1rem; line-height: 1.25; font-size: 1.25rem; font-weight: 700; }
 .prt__mrizka { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
 .prt__produkt { display: flex; gap: .9rem; align-items: center; color: var(--hp-text); }
 .prt__produkt:hover { color: var(--hp-text); text-decoration: none; }
@@ -829,3 +829,20 @@ tr:hover {
 .prt__popis { font-size: .875rem; color: var(--hp-tlumeny); }
 .prt__cena { font-weight: 600; }
 .prt__pozn { margin: 1rem 0 0; font-size: .75rem; color: var(--hp-tlumeny); }
+/* Počítač: nízký pruh pod nadpisem, aby byl vidět hned po načtení a neodsunul obsah */
+@media (min-width: 992px) {
+    .prt { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: .35rem 1.5rem; align-items: center; margin: 0 0 1.5rem; padding: .75rem 1.1rem; }
+    .prt .prt__nadpis { margin: 0; font-size: 1.05rem; }
+    .prt__mrizka { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .prt__produkt { gap: .7rem; font-size: .9rem; }
+    .prt__produkt img { width: 72px; height: 60px; }
+    .prt__popis { font-size: .8rem; }
+    .prt__pozn { grid-column: 1 / -1; margin: 0; font-size: .7rem; }
+}
+/* Mobil a tablet: reklama zůstává až pod článkem, v rubrice pod katalogem */
+@media (max-width: 991.98px) {
+    .cl, .kat { display: flex; flex-direction: column; }
+    .cl > *, .kat > * { min-width: 0; }
+    .cl > .prt, .kat > .prt { order: 1; }
+    .kat > .kat-clanky, .kat > .kat-pruvodce { order: 2; }
+}
