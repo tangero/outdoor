@@ -36,7 +36,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   se sám sestaví a nasadí (Jekyll 4 včetně `_plugins/`). Ověření: `npx wrangler pages
   deployment list --project-name outdoor`.
 - **Jekyll 4 + kramdown (GFM)**, šablona Mediumish (Bootstrap, jQuery, lunr.js).
-  Pluginy: paginate, sitemap, feed, seo-tag. AdSense zapnutý v `_config.yml`.
+  Pluginy: paginate, sitemap, feed, seo-tag.
 - **Obsah:** recenze v `_posts/<rubrika>/RRRR-MM-DD-slug.md`, obecné články přímo
   v `_posts/`. Permalink `/:categories/:title/` → např. `/batohy/osprey-exos-48-osprey-exos-58/`.
   Krátké **novinky** výrobců jsou samostatná kolekce `_novinky/` (`/novinky/<slug>/`,
@@ -59,6 +59,9 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   ruční přepis `rating_slug`) a rozbalovací seznam `zdroje`. „Naše akce“ plní `assets/js/promo.js`
   z `vibecoding.cz/api/active-promotion` (správa v admin/promo); bez odpovědi zůstane skrytý.
   Obě API vyžadují doménu webu v CORS allowlistu vibecoding.cz. Google AdSense je vypnutý.
+- **Reklamní blok Kronium.cz (`_includes/partner.html`, styly `prt*`):** pod recenzí a v rubrice, tři produkty z `_data/partneri.yml`
+  (vypnutí `aktivni: false`). Ceny a dostupnost bere denně `scripts/partneri.py` z feedu e-shopu do `_data/partneri_produkty.json`,
+  vyprodané vynechá. Odkazy musí mít `rel="sponsored"` a štítek „Reklama“. Na známky recenzí nemá vliv.
 - **Značky:** `_data/znacky.yml` (název, slug, prefixy modelu); pole `znacka` ve front matter
   recenzí i novinek; stránka `/znacky/`. Automat značku doplňuje sám (`lib.brand_of`).
 - **Stránka rubriky (`_layouts/category.liquid`, styly `kat-*`, skript `assets/js/katalog.js`):** katalog recenzí
@@ -165,6 +168,9 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   `_posts/soubory z designu.zip`, soubor `Terminal`. Mazat jen na pokyn.
 
 ## Pracovní dohoda
+
+**Navázání.** Na začátku session si přečti `docs/todo.md` → `## Kde jsme skončili` a navaž na první krok.
+Složka `docs/` je jen lokální (`.git/info/exclude`): repozitář je veřejný a Jekyll by ji publikoval. Necommituj ji.
 
 **Než začneš.** U netriviálního úkolu (3+ kroků nebo zásah do buildu/deploye)
 napiš stručný plán a počkej na souhlas. Předpoklady vyslov nahlas.

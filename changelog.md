@@ -1,5 +1,8 @@
 # Mediumish Jekyll Theme - Change Log
 
+## 2026-12-25 (reklama)
+- Reklamní blok Kronium.cz pod recenzemi a v rubrikách, ceny a dostupnost denně z produktového feedu (`scripts/partneri.py`).
+
 ## 2026-12-25 (SEO)
 - Automat dává přednost modelům, které lidé v Česku hledají (`scripts/hledanost.py`, `_automat/hledanost.json`).
 - Rubriky batohy, boty a karimatky mají výstižný název, úvod, doporučení podle použití a přepsaného průvodce.

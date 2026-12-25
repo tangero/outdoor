@@ -1,0 +1,31 @@
+{%- comment -%}
+Reklamní blok partnera: tři produkty, na každé stránce jiná trojice (parametr posun, číslo).
+Zadání _data/partneri.yml, ceny a dostupnost _data/partneri_produkty.json (scripts/partneri.py).
+{%- endcomment -%}
+{%- for partner in site.data.partneri -%}
+{%- assign produkty = site.data.partneri_produkty[partner.klic] -%}
+{%- if partner.aktivni and produkty.size >= 3 -%}
+{%- assign utm = "?utm_source=vybavenidoprirody&utm_medium=reklama&utm_campaign=" | append: include.misto -%}
+<section class="prt" aria-labelledby="prt-{{ partner.klic }}">
+    <p class="prt__stitek">Reklama</p>
+    <h2 class="prt__nadpis" id="prt-{{ partner.klic }}">{{ partner.nadpis | escape }}</h2>
+    <ul class="prt__mrizka">
+        {%- for i in (0..2) -%}
+        {%- assign poradi = include.posun | plus: 0 | times: 3 | plus: i | modulo: produkty.size -%}
+        {%- assign p = produkty[poradi] %}
+        <li>
+            <a class="prt__produkt" href="{{ p.url | append: utm | escape }}" rel="sponsored noopener" target="_blank">
+                <img src="{{ p.obrazek | escape }}" alt="" width="120" height="90" loading="lazy" decoding="async">
+                <span class="prt__text">
+                    <span class="prt__nazev">{{ p.nazev | escape }}</span>
+                    <span class="prt__popis">{{ p.popis | escape }}</span>
+                    <span class="prt__cena">{{ p.cena }}</span>
+                </span>
+            </a>
+        </li>
+        {%- endfor %}
+    </ul>
+    <p class="prt__pozn">Ceny přebíráme z e-shopu {{ partner.nazev | escape }} jednou denně, platí ta na jeho stránkách.</p>
+</section>
+{%- endif -%}
+{%- endfor -%}

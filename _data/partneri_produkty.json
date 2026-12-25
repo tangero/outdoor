@@ -1,0 +1,84 @@
+{
+  "kronium": [
+    {
+      "id": "HM23V20",
+      "nazev": "Čelovka Fenix HM23 V2.0",
+      "popis": "300 lm na jednu tužkovou baterii",
+      "url": "https://www.kronium.cz/celovka-fenix-hm23-v2-0/prod_2820.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/HM23V20-main.jpg",
+      "cena": "999 Kč"
+    },
+    {
+      "id": "HM51RV30C1150",
+      "nazev": "Čelovka Fenix HM51R Ruby V3.0",
+      "popis": "nabíjecí, 860 lm, i červené světlo",
+      "url": "https://www.kronium.cz/nabijeci-celovka-fenix-hm51r-ruby-v3-0/prod_3033.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/fenix-hm51rv3-01.jpg",
+      "cena": "1 749 Kč"
+    },
+    {
+      "id": "CL20RV20",
+      "nazev": "Lucerna Fenix CL20R V2.0",
+      "popis": "nabíjecí světlo do stanu a kempu",
+      "url": "https://www.kronium.cz/nabijeci-lucerna-fenix-cl20r-v2-0/prod_2997.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/CL20RV20-cerna.jpg",
+      "cena": "1 199 Kč"
+    },
+    {
+      "id": "HL17R",
+      "nazev": "Čelovka Fenix HL17R",
+      "popis": "nabíjecí, 500 lm, váží 65 g",
+      "url": "https://www.kronium.cz/nabijeci-celovka-fenix-hl17r/prod_2960.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/HL17RBLC-main.jpg",
+      "cena": "1 099 Kč"
+    },
+    {
+      "id": "HM61RV30",
+      "nazev": "Čelovka Fenix HM61R Amber V3.0",
+      "popis": "nabíjecí, 1 800 lm, dosvit 195 m",
+      "url": "https://www.kronium.cz/nabijeci-celovka-fenix-hm61r-amber-v3-0/prod_3145.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/Fenix-HM61RV30_01-allblack.jpg",
+      "cena": "2 599 Kč"
+    },
+    {
+      "id": "E03RV20",
+      "nazev": "Svítilna Fenix E03R V2.0",
+      "popis": "nabíjecí na klíče, 500 lm, váží 30 g",
+      "url": "https://www.kronium.cz/nabijeci-baterka-fenix-e03r-v2-0/prod_2604.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/E03RV20.jpg",
+      "cena": "799 Kč"
+    },
+    {
+      "id": "HL16V2",
+      "nazev": "Čelovka Fenix HL16",
+      "popis": "450 lm na tři baterie AAA",
+      "url": "https://www.kronium.cz/celovka-fenix-hl16-450-lumenu/prod_2610.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/HL16-black.jpg",
+      "cena": "799 Kč"
+    },
+    {
+      "id": "HM65RTV20",
+      "nazev": "Čelovka Fenix HM65R-T V2.0",
+      "popis": "nabíjecí, dva reflektory, 1 600 lm",
+      "url": "https://www.kronium.cz/nabijeci-celovka-fenix-hm65r-t-v2-0/prod_2738.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/HM65RTV20-BLC.jpg",
+      "cena": "2 699 Kč"
+    },
+    {
+      "id": "CL26RPRO",
+      "nazev": "Lucerna Fenix CL26R PRO",
+      "popis": "nabíjecí, poslouží i jako powerbanka",
+      "url": "https://www.kronium.cz/nabijeci-lucerna-fenix-cl26r-pro/prod_2646.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/CL26R_Pro-oliva.jpg",
+      "cena": "2 199 Kč"
+    },
+    {
+      "id": "HL12RV20",
+      "nazev": "Čelovka Fenix HL12R V2.0",
+      "popis": "nabíjecí, 500 lm, váží 73 g",
+      "url": "https://www.kronium.cz/nabijeci-celovka-fenix-hl12r-v2-0/prod_2907.html",
+      "obrazek": "https://www.kronium.cz/images/thumbs/3/fenix/HL12RV20-main.jpg",
+      "cena": "1 249 Kč"
+    }
+  ]
+}

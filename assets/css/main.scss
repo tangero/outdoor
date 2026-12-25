@@ -815,3 +815,17 @@ tr:hover {
     .kat-doporucene .vyb-tip { padding: .9rem 1rem; }
     .kat-doporucene .vyb-tip p:not(.hp-stitek):not(.hp-meta) { display: none; }
 }
+/* Reklamní blok partnera (_includes/partner.html) */
+.prt { margin: 2.5rem 0; padding: 1.25rem; border: 1px solid var(--hp-linka); border-radius: 16px; font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.prt__stitek { margin: 0 0 .25rem; font-size: .75rem; font-weight: 600; color: var(--hp-tlumeny); }
+.prt .prt__nadpis { margin: 0 0 1rem; font-size: 1.25rem; font-weight: 700; }
+.prt__mrizka { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.prt__produkt { display: flex; gap: .9rem; align-items: center; color: var(--hp-text); }
+.prt__produkt:hover { color: var(--hp-text); text-decoration: none; }
+.prt__produkt:hover .prt__nazev { text-decoration: underline; }
+.prt__produkt img { flex: 0 0 auto; width: 120px; height: 90px; object-fit: contain; background: #fff; border-radius: 8px; }
+.prt__text { display: flex; flex-direction: column; gap: .15rem; min-width: 0; line-height: 1.35; }
+.prt__nazev { font-weight: 700; }
+.prt__popis { font-size: .875rem; color: var(--hp-tlumeny); }
+.prt__cena { font-weight: 600; }
+.prt__pozn { margin: 1rem 0 0; font-size: .75rem; color: var(--hp-tlumeny); }
