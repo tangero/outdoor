@@ -38,7 +38,7 @@ META_RE = re.compile(r"\bAI\b|(?i:umělá inteligence|automaticky vygener|jazyko
                      r"|\b(?:v|ve|z|ze|podle|dle)\s+(?:dodaných\s+|dostupných\s+)?podklad(?:ů|ech)\b"
                      r"|\bpodklady\s+(?:neuvád|uvád|neobsah|nezmiň))")
 
-SYSTEM = """Píšeš krátké novinky pro český web o outdoorovém vybavení (batohy, boty, karimatky).
+SYSTEM = """Píšeš krátké novinky pro český web o outdoorovém vybavení (batohy, boty, karimatky, stany).
 Novinka představuje nový produkt čtenářům a pomáhá jim prvním redakčním pohledem pochopit,
 zda se jím mají zabývat.
 

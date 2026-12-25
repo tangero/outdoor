@@ -11,11 +11,13 @@ module Jekyll
     NAZVY_FILTRU = {
       "objem" => "Objem", "hmotnost" => "Hmotnost", "strih" => "Střih", "znacka" => "Značka",
       "tvar" => "Výška boty", "typ" => "Typ", "izolace" => "Izolace (R-faktor)",
+      "osoby" => "Počet osob", "konstrukce" => "Konstrukce",
     }.freeze
 
     NAZVY_SLOUPCU = {
       "objem" => "Objem", "vaha" => "Hmotnost", "strih" => "Střih", "tvar" => "Výška",
       "urceni" => "Určení", "typ" => "Typ", "r" => "R-faktor",
+      "osoby" => "Osob", "konstrukce" => "Konstrukce",
     }.freeze
 
     NAZVY_RAZENI = {
@@ -31,6 +33,9 @@ module Jekyll
                             ["1.5-2", "1,5–2 kg", ->(v) { v < 2000 }], ["nad-2", "nad 2 kg", ->(_) { true }]],
       "hmotnost-karimatky" => [["do-500", "do 500 g", ->(v) { v < 500 }], ["500-800", "500–800 g", ->(v) { v <= 800 }],
                                ["nad-800", "nad 800 g", ->(_) { true }]],
+      "hmotnost-stany" => [["do-1.5", "do 1,5 kg", ->(v) { v < 1500 }], ["1.5-2.5", "1,5–2,5 kg", ->(v) { v <= 2500 }],
+                           ["nad-2.5", "nad 2,5 kg", ->(_) { true }]],
+      "osoby" => [["1", "1 osoba", ->(v) { v < 2 }], ["2", "2 osoby", ->(v) { v < 3 }], ["3", "3 a více", ->(_) { true }]],
       "izolace" => [["leto", "léto, do 3", ->(v) { v <= 3 }], ["3-5", "tři sezóny, 3–5", ->(v) { v <= 5 }],
                     ["zima", "zima, nad 5", ->(_) { true }]],
     }.freeze
@@ -39,6 +44,7 @@ module Jekyll
       "strih" => [%w[unisex Unisex], %w[damsky Dámský], %w[pansky Pánský]],
       "tvar" => [%w[nizke Nízké], ["stredni", "Středně vysoké"], %w[vysoke Vysoké]],
       "typ" => [%w[nafukovaci Nafukovací], %w[samonafukovaci Samonafukovací], %w[penova Pěnová]],
+      "konstrukce" => [%w[samonosny Samonosný], %w[polosamonosny Polosamonosný], %w[nesamonosny Nesamonosný]],
     }.freeze
 
     def generate(site)
@@ -101,6 +107,7 @@ module Jekyll
       objem = cislo(d["objem"])
       vaha = cislo(d["vaha"]) # „1550 (55L), 1650 (65L)“: bere se první číslo, jako na kartě recenze
       r = cislo(d["R-faktor"])
+      osoby = cislo(d["osoby"])
       hodn = cislo(d["hodnoceni"])
       strih = { "unisex" => "unisex", "ženy" => "damsky", "muži" => "pansky" }[d["sex"].to_s.downcase]
       hodnoty = {
@@ -110,6 +117,8 @@ module Jekyll
         "tvar" => { "nízké" => "nízké", "střední" => "středně vysoké", "vysoké" => "vysoké" }[d["tvar"].to_s.downcase],
         "urceni" => urceni(d["urceni"]),
         "typ" => d["typ"].to_s.downcase.then { |t| t.empty? ? nil : t },
+        "osoby" => osoby && desetinne(d["osoby"]),
+        "konstrukce" => d["konstrukce"].to_s.downcase.then { |t| t.empty? ? nil : t },
         "r" => r && "R #{desetinne(d['R-faktor'])}",
       }
       hmotnost_pasma = PASMA["hmotnost-#{jmeno}"]
@@ -118,6 +127,8 @@ module Jekyll
         "hmotnost" => vaha && hmotnost_pasma && pasmo(hmotnost_pasma, vaha),
         "izolace" => r && pasmo(PASMA["izolace"], r),
         "strih" => strih,
+        "osoby" => osoby && pasmo(PASMA["osoby"], osoby),
+        "konstrukce" => bez_diakritiky(d["konstrukce"]).then { |t| t.empty? ? nil : t },
         "tvar" => bez_diakritiky(d["tvar"]).then { |t| t.empty? ? nil : t },
         "typ" => bez_diakritiky(d["typ"]).then { |t| t.empty? ? nil : t },
         "znacka" => d["znacka"].to_s.empty? ? nil : Utils.slugify(d["znacka"].to_s),

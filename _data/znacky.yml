@@ -13,6 +13,9 @@
 - name: "Deuter"
   slug: "deuter"
   prefixy: ["Deuter"]
+- name: "Durston Gear"
+  slug: "durston-gear"
+  prefixy: ["Durston"]
 - name: "Dynafit"
   slug: "dynafit"
   prefixy: ["Dynafit"]
@@ -55,6 +58,9 @@
 - name: "Merrell"
   slug: "merrell"
   prefixy: ["Merrell"]
+- name: "MSR"
+  slug: "msr"
+  prefixy: ["MSR"]
 - name: "Nemo"
   slug: "nemo"
   prefixy: ["Nemo", "NEMO"]
@@ -73,6 +79,9 @@
 - name: "Sea to Summit"
   slug: "sea-to-summit"
   prefixy: ["Sea to Summit"]
+- name: "Six Moon Designs"
+  slug: "six-moon-designs"
+  prefixy: ["Six Moon"]
 - name: "Tecnica"
   slug: "tecnica"
   prefixy: ["Tecnica"]

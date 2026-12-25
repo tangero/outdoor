@@ -318,7 +318,7 @@ def claude_json(model: str, system: str, user: str | list[dict[str, Any]], schem
 # Stávající recenze
 # --------------------------------------------------------------------------- #
 
-RUBRIKY = ["batohy", "boty", "karimatky"]
+RUBRIKY = ["batohy", "boty", "karimatky", "stany"]
 POSTS_DIR = "_posts"
 PRODUCTS_PATH = os.path.join("_data", "products.yml")
 
@@ -375,7 +375,7 @@ MODEL_SYNONYMS = [
     (r"\bmid cut\b", "mid"), (r"\bultralight\b", "ul"),
 ]
 MODEL_NOISE = {"men", "mens", "women", "womens", "s", "w", "m", "the", "unisex", "shoe", "shoes",
-               "boot", "boots", "backpack", "pack", "pad", "sleeping"}
+               "boot", "boots", "backpack", "pack", "pad", "sleeping", "tent", "backpacking"}
 
 
 def model_key(model: str) -> str:

@@ -28,19 +28,21 @@ Web má rubriky:
 - batohy: turistické, trekové, běžecké a horolezecké batohy (ne tašky přes rameno, ledvinky, cestovní kufry, obaly).
 - boty: turistické, trekové, trailové běžecké a horské boty a sandály do terénu (ne městské tenisky, lyžařské a skialpové boty, lezečky).
 - karimatky: nafukovací, samonafukovací a pěnové karimatky (ne spacáky, polštáře, deky).
+- stany: turistické, trekové, ultralehké a expediční stany a přístřešky pro jednu a více osob (ne podlážky,
+  předsíně, tyče, kolíky, náhradní díly, plachty k autu, párty a rodinné kempové stany, výprodeje „past season“).
 
 Pro každého kandidáta urči:
 - relevantni: true jen pokud jde o jeden konkrétní produkt, který patří do některé rubriky.
   False pro homepage, kategorie, tiskové zprávy, články, výsledky firmy, oblečení, doplňky,
   lezecké vybavení, lyžařské boty a vše mimo rubriky.
-- rubrika: batohy | boty | karimatky | zadna.
+- rubrika: batohy | boty | karimatky | stany | zadna.
 - model: jednotný název produktu ve tvaru „Značka Model“ bez barvy, velikosti a pohlaví
   (např. „Scarpa Ribelle Run 2 GTX“, „Osprey Exos 58“). Dámské a pánské verze téhož modelu
   mají stejný model. Když produkt nemá jasný název, nech prázdné a relevantni=false.
 - priorita 1–5: 5 = nový nebo významný model, o který budou mít čtenáři zájem,
   1 = okrajový produkt. Městské a lifestyle produkty max. 2.
 - uz_recenzovano: true, pokud jde o stejný produkt jako některý z už recenzovaných modelů
-  (i pod mírně jiným názvem, např. „WP“ × „Waterproof“, jiná velikost téže řady batohu).
+  (i pod mírně jiným názvem, např. „WP“ × „Waterproof“, jiná velikost téže řady batohu nebo stanu).
 - duvod: krátce česky, proč.
 """
 
@@ -54,7 +56,7 @@ SCHEMA = {
                 "properties": {
                     "id": {"type": "string"},
                     "relevantni": {"type": "boolean"},
-                    "rubrika": {"type": "string", "enum": ["batohy", "boty", "karimatky", "zadna"]},
+                    "rubrika": {"type": "string", "enum": ["batohy", "boty", "karimatky", "stany", "zadna"]},
                     "model": {"type": "string"},
                     "priorita": {"type": "integer"},
                     "uz_recenzovano": {"type": "boolean"},
@@ -68,6 +70,13 @@ SCHEMA = {
     "required": ["kandidati"],
     "additionalProperties": False,
 }
+
+
+def znovu_stany(c: dict) -> bool:
+    """Stan zamítnutý dřív, než web měl rubriku stany: roztřídit znovu (jednou)."""
+    return (c.get("status") == "zamitnuty" and not c.get("stany_trideno")
+            and c.get("strategy") != "drafts-import"
+            and bool(c.get("category_hint") == "stany" or re.search(r"\btents?\b", c.get("title", ""), re.I)))
 
 
 def norm(model: str) -> str:
@@ -95,7 +104,7 @@ def main():
     lib.VERBOSE = args.verbose
 
     queue = lib.load_json(lib.QUEUE_PATH, {"version": 1, "items": []})
-    pending = [c for c in queue["items"] if c.get("status") == "novy"]
+    pending = [c for c in queue["items"] if c.get("status") == "novy" or znovu_stany(c)]
     # Čerstvé nálezy monitoru před převzatými starými drafty.
     pending.sort(key=lambda c: c.get("strategy") == "drafts-import")
     pending = pending[: args.limit]
@@ -124,7 +133,7 @@ def main():
                 continue
             model = r["model"].strip()
             c.update({"model": model, "rubrika": r["rubrika"], "priorita": r["priorita"],
-                      "duvod": r["duvod"], "trideno_at": lib.now_iso()})
+                      "duvod": r["duvod"], "trideno_at": lib.now_iso(), "stany_trideno": True})
             key = norm(model)
             if not r["relevantni"] or r["rubrika"] == "zadna" or not model:
                 c["status"] = "zamitnuty"

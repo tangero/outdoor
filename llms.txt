@@ -19,6 +19,7 @@ Jazyk: čeština. Web: {{ site.url }}/
 - [Přehled batohů]({{ "/batohy/prehled/" | absolute_url }}): tabulka batohů podle objemu
 - [Přehled bot]({{ "/boty/prehled/" | absolute_url }}): tabulka trekových bot a pohorek
 - [Přehled karimatek]({{ "/karimatky/prehled/" | absolute_url }}): tabulka karimatek podle typu
+- [Přehled stanů]({{ "/stany/prehled/" | absolute_url }}): tabulka stanů od nejlehčího
 - [Srovnání]({{ "/srovnani/" | absolute_url }}): srovnání modelů
 
 ## Nejnovější recenze

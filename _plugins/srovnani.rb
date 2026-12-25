@@ -9,10 +9,11 @@ module Jekyll
       "batohy" => "/batohy/prehled/",
       "boty" => "/boty/prehled/",
       "karimatky" => "/karimatky/prehled/",
+      "stany" => "/stany/prehled/",
     }.freeze
 
     # U bot hmotnost neporovnáváme: starší recenze uvádějí někdy pár, někdy jednu botu.
-    PODLE_HMOTNOSTI = %w[batohy karimatky].freeze
+    PODLE_HMOTNOSTI = %w[batohy karimatky stany].freeze
 
     def generate(site)
       recenze = site.posts.docs.select { |p| p.data["model"] && rubrika(p) }
@@ -47,6 +48,13 @@ module Jekyll
       when "karimatky"
         { "nafukovací" => "Nafukovací karimatky", "samonafukovací" => "Samonafukovací karimatky",
           "pěnová" => "Pěnové karimatky" }.fetch(d["typ"].to_s.downcase, "Karimatky")
+      when "stany"
+        o = cislo(d["osoby"])
+        return "Stany" unless o
+        if o < 2 then "Stany pro jednoho"
+        elsif o < 3 then "Stany pro dva"
+        else "Stany pro tři a více"
+        end
       when "boty"
         { "nízké" => "Nízké boty", "střední" => "Středně vysoké boty",
           "vysoké" => "Vysoké boty" }.fetch(d["tvar"].to_s.downcase, "Boty")
@@ -64,6 +72,8 @@ module Jekyll
       "Batohy 36–64 l" => "batohů 36–64 l", "Batohy od 65 l" => "batohů od 65 l", "Batohy" => "batohů",
       "Nafukovací karimatky" => "nafukovacích karimatek", "Samonafukovací karimatky" => "samonafukovacích karimatek",
       "Pěnové karimatky" => "pěnových karimatek", "Karimatky" => "karimatek",
+      "Stany pro jednoho" => "stanů pro jednoho", "Stany pro dva" => "stanů pro dva",
+      "Stany pro tři a více" => "stanů pro tři a více", "Stany" => "stanů",
     }.freeze
 
     def gramy(v)
@@ -81,6 +91,7 @@ module Jekyll
       casti = case rub
               when "batohy" then [gramy(d["vaha"]), (d["objem"] && "#{desetinne(d['objem'])} l")]
               when "karimatky" then [gramy(d["vaha"]), (d["R-faktor"] && "R #{desetinne(d['R-faktor'])}")]
+              when "stany" then [gramy(d["vaha"]), d["konstrukce"]]
               else [d["tvar"], d["urceni"]]
               end
       casti << "#{desetinne(d['hodnoceni'])}/10" if d["hodnoceni"]

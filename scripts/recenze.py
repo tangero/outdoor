@@ -55,11 +55,13 @@ PARAMS_BY_RUBRIKA = {
     "batohy": ["vaha", "objem", "material", "sex"],
     "boty": ["vaha", "tvar", "pohlavi", "material", "urceni"],
     "karimatky": ["vaha", "R-faktor", "tloustka", "typ"],
+    "stany": ["vaha", "osoby", "konstrukce", "vodni_sloupec", "material"],
 }
 REQUIRED_BY_RUBRIKA = {
     "batohy": ["objem"],
     "boty": ["tvar"],
     "karimatky": ["R-faktor", "typ"],
+    "stany": ["vaha", "osoby", "konstrukce"],
 }
 
 SYSTEM_WRITER = """Jsi redaktor českého webu Vybavení do přírody (vybavenidoprirody.com) a píšeš recenze
@@ -205,6 +207,13 @@ def writer_schema(rubrika: str) -> dict:
         params["R-faktor"] = {**num_or_null, "description": "R-hodnota podle ASTM F3340"}
         params["tloustka"] = {**num_or_null, "description": "tloušťka v cm"}
         params["typ"] = {"type": "string", "enum": ["nafukovací", "samonafukovací", "pěnová"]}
+    elif rubrika == "stany":
+        params["vaha"] = {**num_or_null, "description": "celková hmotnost v gramech (tropiko, ložnice, tyče, kolíky); "
+                          "když ji výrobce neuvádí, minimální. V textu řekni, která to je"}
+        params["osoby"] = {**num_or_null, "description": "pro kolik osob; u více velikostí ta recenzovaná"}
+        params["konstrukce"] = {"type": "string", "enum": ["samonosný", "polosamonosný", "nesamonosný"]}
+        params["vodni_sloupec"] = {**num_or_null, "description": "vodní sloupec tropika v mm, bez jednotky"}
+        params["material"] = {"type": "string", "description": "materiál tropika a podlážky"}
     return {
         "type": "object",
         "properties": {
@@ -476,7 +485,8 @@ def peers_table(reviews: list[dict], rubrika: str) -> str:
 
 
 def style_sample(reviews: list[dict], rubrika: str) -> str:
-    same = [r for r in reviews if r["rubrika"] == rubrika]
+    # Nová rubrika bez recenzí si půjčí ukázku stylu odjinud.
+    same = [r for r in reviews if r["rubrika"] == rubrika] or reviews
     same.sort(key=lambda r: (float(str(r["fm"].get("hodnoceni", 0)).replace(",", ".") or 0), len(r["body"])),
               reverse=True)
     if not same:

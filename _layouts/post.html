@@ -70,6 +70,10 @@ kategorie a alternativy; data karty počítá _plugins/srovnani.rb do page.srovn
                 {%- if page["R-faktor"] -%}<div class="cl-chip"><b>{{ page["R-faktor"] | replace: ".", "," }}</b><span>R-faktor</span></div>{%- endif -%}
                 {%- if page.tloustka -%}<div class="cl-chip"><b>{{ page.tloustka | replace: ".", "," }} cm</b><span>tloušťka</span></div>{%- endif -%}
                 {%- if page.typ -%}<div class="cl-chip"><b>{{ page.typ }}</b><span>typ</span></div>{%- endif -%}
+            {%- elsif rubrika == "stany" -%}
+                {%- if page.osoby -%}<div class="cl-chip"><b>{{ page.osoby }}</b><span>počet osob</span></div>{%- endif -%}
+                {%- if page.konstrukce -%}<div class="cl-chip"><b>{{ page.konstrukce }}</b><span>konstrukce</span></div>{%- endif -%}
+                {%- if page.vodni_sloupec -%}<div class="cl-chip"><b>{{ page.vodni_sloupec }} mm</b><span>vodní sloupec</span></div>{%- endif -%}
             {%- elsif rubrika == "boty" -%}
                 {%- if page.tvar -%}<div class="cl-chip"><b>{{ page.tvar }}</b><span>výška</span></div>{%- endif -%}
                 {%- if page.pohlavi -%}<div class="cl-chip"><b>{{ page.pohlavi }}</b><span>střih</span></div>{%- endif -%}

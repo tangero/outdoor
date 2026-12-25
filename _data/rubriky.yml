@@ -14,6 +14,13 @@
 - name: "stany"
   title: "Stany"
   icon: "/assets/icon/tent.svg"
+  rada:
+    - { rozsah: "do 1,5 kg", nazev: "Trek nalehko" }
+    - { rozsah: "1,5–2,5 kg", nazev: "Většina túr" }
+    - { rozsah: "nad 2,5 kg", nazev: "Pohodlí a horší počasí" }
+  filtry: [osoby, hmotnost, konstrukce, znacka]
+  sloupce: [osoby, vaha, konstrukce]
+  razeni: [datum, vaha, hodnoceni]
   prazdna: "Recenze stanů zatím nemáme. Než přibudou, přečtěte si, podle čeho stan vybírat."
   vyzva: "Který stan máme recenzovat?"
 
