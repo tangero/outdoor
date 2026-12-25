@@ -10,10 +10,11 @@ module Jekyll
       "boty" => "/boty/prehled/",
       "karimatky" => "/karimatky/prehled/",
       "stany" => "/stany/prehled/",
+      "spacaky" => "/spacaky/prehled/",
     }.freeze
 
     # U bot hmotnost neporovnáváme: starší recenze uvádějí někdy pár, někdy jednu botu.
-    PODLE_HMOTNOSTI = %w[batohy karimatky stany].freeze
+    PODLE_HMOTNOSTI = %w[batohy karimatky stany spacaky].freeze
 
     def generate(site)
       recenze = site.posts.docs.select { |p| p.data["model"] && rubrika(p) }
@@ -32,6 +33,33 @@ module Jekyll
       return v.to_f if v.is_a?(Numeric)
       m = v.to_s.match(/\d+(?:[.,]\d+)?/)
       m && m[0].tr(",", ".").to_f
+    end
+
+    # Teplota se znaménkem; `cislo` minus zahazuje. Bere i typografické minus.
+    def teplota(v)
+      return v.to_f if v.is_a?(Numeric)
+      m = v.to_s.tr("−–", "--").match(/-?\s?\d+(?:[.,]\d+)?/)
+      m && m[0].delete(" ").tr(",", ".").to_f
+    end
+
+    def stupne(v)
+      t = teplota(v)
+      t && "#{desetinne(t).sub('-', '−')} °C"
+    end
+
+    # Hranice jsou stejné jako filtr „komfort“ v katalog.rb. Rozhoduje jen komfortní teplota.
+    def sezona(p)
+      t = teplota(p.data["komfort"])
+      return nil unless t
+      if t >= 5 then "leto"
+      elsif t >= -5 then "trisezonni"
+      else "zima"
+      end
+    end
+
+    # Bez komfortní teploty nevíme, s čím spacák srovnat: hmotnost by zvýhodnila studené modely.
+    def podle_hmotnosti?(p, rub)
+      PODLE_HMOTNOSTI.include?(rub) && (rub != "spacaky" || !sezona(p).nil?)
     end
 
     def segment(p)
@@ -55,6 +83,9 @@ module Jekyll
         elsif o < 3 then "Stany pro dva"
         else "Stany pro tři a více"
         end
+      when "spacaky"
+        { "leto" => "Letní spacáky", "trisezonni" => "Třísezónní spacáky",
+          "zima" => "Zimní spacáky" }.fetch(sezona(p), "Spacáky")
       when "boty"
         { "nízké" => "Nízké boty", "střední" => "Středně vysoké boty",
           "vysoké" => "Vysoké boty" }.fetch(d["tvar"].to_s.downcase, "Boty")
@@ -74,6 +105,8 @@ module Jekyll
       "Pěnové karimatky" => "pěnových karimatek", "Karimatky" => "karimatek",
       "Stany pro jednoho" => "stanů pro jednoho", "Stany pro dva" => "stanů pro dva",
       "Stany pro tři a více" => "stanů pro tři a více", "Stany" => "stanů",
+      "Letní spacáky" => "letních spacáků", "Třísezónní spacáky" => "třísezónních spacáků",
+      "Zimní spacáky" => "zimních spacáků",
     }.freeze
 
     def gramy(v)
@@ -92,6 +125,7 @@ module Jekyll
               when "batohy" then [gramy(d["vaha"]), (d["objem"] && "#{desetinne(d['objem'])} l")]
               when "karimatky" then [gramy(d["vaha"]), (d["R-faktor"] && "R #{desetinne(d['R-faktor'])}")]
               when "stany" then [gramy(d["vaha"]), d["konstrukce"]]
+              when "spacaky" then [gramy(d["vaha"]), (stupne(d["komfort"]) && "komfort #{stupne(d['komfort'])}")]
               else [d["tvar"], d["urceni"]]
               end
       casti << "#{desetinne(d['hodnoceni'])}/10" if d["hodnoceni"]
@@ -126,7 +160,7 @@ module Jekyll
       zduvodneni = zduvodneni_znamky(p.content)
       vysledek["zduvodneni"] = zduvodneni if zduvodneni
 
-      if PODLE_HMOTNOSTI.include?(rub) && vaha.(p)
+      if podle_hmotnosti?(p, rub) && vaha.(p)
         poradi = ([p] + ostatni).select { |q| vaha.(q) }.sort_by { |q| [vaha.(q), q.data["model"]] }
         i = poradi.index(p)
         vysledek["metrika"] = "hmotnosti"
@@ -173,7 +207,7 @@ module Jekyll
       lepsi = ostatni.select { |q| hodn.(q) > hodn.(p) }.max_by { |q| [hodn.(q), -(vaha.(q) || 9999)] }
       pridej.(lepsi, "Lépe hodnocený")
 
-      if PODLE_HMOTNOSTI.include?(rub) && vaha.(p)
+      if podle_hmotnosti?(p, rub) && vaha.(p)
         lehci = ostatni.select { |q| vaha.(q) && vaha.(q) < vaha.(p) }.min_by { |q| vaha.(q) }
         if lehci
           pridej.(lehci, "Lehčí")

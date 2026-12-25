@@ -7,6 +7,7 @@ from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import automat_lib as lib  # noqa: E402
+import hledane_modely  # noqa: E402
 import hledanost  # noqa: E402
 import monitor  # noqa: E402
 import novinky  # noqa: E402
@@ -159,6 +160,63 @@ class Hledanost(unittest.TestCase):
                                "keywordMetrics": {"avgMonthlySearches": "70"}}, {"text": "neznámý"}])
         self.assertEqual(r[lib.dotaz_modelu("AirZone™ Trek 45:55")], 70)
         self.assertEqual((r["air zone trek"], r["neznámý"]), (70, 0))
+
+
+class Spacaky(unittest.TestCase):
+    def test_znovu_roztridit(self):
+        def c(title, **kw):
+            return {"status": "zamitnuty", "title": title, **kw}
+        for t in ("Corus 32F/0C Down Quilt", "Hyperion 20F/-6C Sleeping Bag", "Péřový spacák Drafy", "SPACÁK VIKING 900"):
+            self.assertTrue(trideni.znovu_spacaky(c(t)), t)
+        for x in (c("Reactor Sleeping Bag Liner"), c("Lightweight Dry Bag"), c("Down Quilt", spacaky_trideno=True),
+                  c("Down Quilt", strategy="drafts-import"), {**c("Down Quilt"), "status": "duplicitni"}):
+            self.assertFalse(trideni.znovu_spacaky(x), x)
+
+    def test_parametry_a_schema_sedi(self):
+        for r in lib.RUBRIKY:
+            self.assertEqual(set(recenze.PARAMS_BY_RUBRIKA[r]),
+                             set(recenze.writer_schema(r)["properties"]["parametry"]["properties"]), r)
+            self.assertIn(r, trideni.SCHEMA["properties"]["kandidati"]["items"]["properties"]["rubrika"]["enum"])
+
+    def test_nula_a_mraz_projdou_do_clanku(self):
+        draft = {**DRAFT, "model": "Warmpeace Viking 300", "title": "Warmpeace Viking 300: letní",
+                 "parametry": {"vaha": 800.0, "komfort": 0, "limit": -5.0, "napln": "péří", "cuin": None}}
+        c = {**C, "rubrika": "spacaky", "brand": "Warmpeace"}
+        _, obsah, url = recenze.build_post(c, draft, "https://x.cz/a.jpg")
+        self.assertIn("\nkomfort: 0\nlimit: -5\nnapln: péří\n", obsah)
+        self.assertNotIn("cuin", obsah)
+        self.assertEqual(url, "/spacaky/warmpeace-viking-300/")
+
+    def test_ceske_znacky_hledaji_cesky(self):
+        dotazy = []
+        with mock.patch.object(lib, "tinyfish_search", side_effect=lambda q: dotazy.append(q) or []), \
+                mock.patch.object(lib, "exa_search", return_value=[]):
+            recenze.independent_sources({"model": "Warmpeace Viking 900", "brand": "Warmpeace",
+                                         "url": "https://www.warmpeace.cz/x"})
+        self.assertEqual(dotazy[0], "Warmpeace Viking 900 recenze")
+
+    def test_vetsi_obrazky(self):
+        self.assertEqual(lib.image_variants("https://www.warmpeace.cz/attach/generic/list/1-a.jpg")[0],
+                         "https://www.warmpeace.cz/attach/generic/full/1-a.jpg")
+        self.assertEqual(lib.image_variants("https://www.pinguin.cz/x/filename_1_m.jpg")[0],
+                         "https://www.pinguin.cz/x/filename_1_l.jpg")
+
+
+class HledaneModely(unittest.TestCase):
+    def test_model_a_vlastnost(self):
+        for t in ("warmpeace viking 300", "salomon x ultra 4 gtx", "husky boston 5", "sir joseph rimo iii 600"):
+            self.assertTrue(hledane_modely.je_model(t), t)
+        for t in ("spacák do -10", "spacák do mínus 20", "batoh 40 l", "karimatka 140x200", "stan pro 2 osoby",
+                  "4camping spacak", "karimatka 200cm", "péřový spacák"):
+            self.assertFalse(hledane_modely.je_model(t), t)
+
+    def test_varianty_jen_jednou(self):
+        def d(text, kolik):
+            return {"text": text, "keywordIdeaMetrics": {"avgMonthlySearches": str(kolik)}}
+        r = hledane_modely.vyber([d("viking warmpeace 900", 260), d("warmpeace viking 900", 260),
+                                  d("spacák warmpeace viking 900", 40), d("warmpeace viking 300", 390),
+                                  d("yate mons 500", 0)], 10)
+        self.assertEqual(r, {"warmpeace viking 300": 390, "viking warmpeace 900": 260})
 
 
 class Partneri(unittest.TestCase):

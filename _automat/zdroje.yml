@@ -194,3 +194,54 @@
 
 # Zulu: bez domény vracel cizí produkty (helma Lightspeed Zulu, kolo Prevelo).
 # Před zapnutím doplnit doménu výrobce.
+
+# ===================== SCRAPE (české značky) =====================
+# Spací pytle: stránka kategorie výrobce, zdarma. Loap čtení automatem blokuje; u Zulu neodpovídá zulu.cz ani zuluoutdoor.com.
+
+- name: "Warmpeace"
+  category: "spacaky"
+  strategy: "scrape"
+  list_url: "https://www.warmpeace.cz/warmpeace/spaci-pytle"
+  item_selector: "div.item-box"
+  title_selector: "h2"
+  link_selector: "a"
+  description_selector: "h4"
+  thumbnail_selector: "img"
+
+- name: "Sir Joseph"
+  category: "spacaky"
+  strategy: "scrape"
+  list_url: "https://www.sirjoseph.cz/kategorie/spaci-pytle/"
+  item_selector: "div.product-inner"
+  title_selector: "a.product-link"
+  link_selector: "a.product-link"
+  description_selector: "div.product-excerpt"
+  thumbnail_selector: "img.main-image"
+
+- name: "Husky"
+  category: "spacaky"
+  strategy: "scrape"
+  list_url: "https://www.huskycz.cz/spacaky"
+  item_selector: "div.card-product"
+  title_selector: "h3 a"
+  link_selector: "h3 a"
+  thumbnail_selector: "a.card-product__img img"
+
+- name: "Pinguin"
+  category: "spacaky"
+  strategy: "scrape"
+  list_url: "https://www.pinguin.cz/spaci-pytle"
+  item_selector: "div.productList__item"
+  title_selector: "h3 a"
+  link_selector: "h3 a"
+  description_selector: "div.productList__desc"
+  thumbnail_selector: "a.productList__img img"
+
+- name: "Yate"
+  category: "spacaky"
+  strategy: "scrape"
+  list_url: "https://www.yate.cz/spacaky/"       # jen první strana výpisu
+  item_selector: "#products div.product"
+  title_selector: "a.name"
+  link_selector: "a.name"
+  thumbnail_selector: "meta[itemprop=image]"

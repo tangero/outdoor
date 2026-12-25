@@ -56,12 +56,14 @@ PARAMS_BY_RUBRIKA = {
     "boty": ["vaha", "tvar", "pohlavi", "material", "urceni"],
     "karimatky": ["vaha", "R-faktor", "tloustka", "typ"],
     "stany": ["vaha", "vaha_min", "osoby", "konstrukce", "vodni_sloupec", "material"],
+    "spacaky": ["vaha", "komfort", "limit", "napln", "cuin", "vaha_naplne", "delka"],
 }
 REQUIRED_BY_RUBRIKA = {
     "batohy": ["objem"],
     "boty": ["tvar"],
     "karimatky": ["R-faktor", "typ"],
     "stany": ["osoby", "konstrukce"],
+    "spacaky": ["napln"],
 }
 
 SYSTEM_WRITER = """Jsi redaktor českého webu Vybavení do přírody (vybavenidoprirody.com) a píšeš recenze
@@ -120,6 +122,9 @@ Pravidla:
 - První věta „Závěrečného zhodnocení“ musí obsahovat jasný redakční verdikt („Za nás…“):
   produkt koupit, koupit jen pro konkrétní použití, nebo raději zvolit pojmenovanou alternativu.
   Pak vysvětli proč a připomeň hlavní kompromis. Neutrální shrnutí vlastností není verdikt.
+- Teplotu spacáků porovnávej jen podle komfortní teploty (EN 13537 / ISO 23537). Limitní ani
+  extrémní teplotu nevydávej za komfortní a neporovnávej limitní teplotu jednoho spacáku
+  s komfortní teplotou druhého. Když výrobce komfortní teplotu neuvádí, řekni to a teploty nesrovnávej.
 - Titulek ve tvaru „<Model>: <krátký výstižný podtitulek>“.
 - pro / proti: jedna věta s výčtem 3–5 bodů oddělených čárkou.
 
@@ -153,6 +158,7 @@ Za závažný problém („vysoka“) považuj:
   hodnoticí rubrika, váhy kritérií),
 - nepodložené cenové srovnání, označení alternativy za stejně drahou bez obou cen,
   smíšení slevy a běžné ceny nebo vlastní převod měn,
+- u spacáků záměnu komfortní, limitní a extrémní teploty nebo srovnání různých druhů teplot,
 - chybějící povinný oddíl, konkrétní doporučení pro čtenáře nebo jednoznačný verdikt v závěru,
 - srovnání, které jen vypíše parametry a neřekne, kdy zvolit recenzovaný produkt a kdy alternativu,
 - obecné hodnocení typu „dobrá volba“ bez toho, pro koho a z jakého důvodu.
@@ -215,6 +221,17 @@ def writer_schema(rubrika: str) -> dict:
         params["konstrukce"] = {"type": "string", "enum": ["samonosný", "polosamonosný", "nesamonosný"]}
         params["vodni_sloupec"] = {**num_or_null, "description": "vodní sloupec tropika v mm, bez jednotky"}
         params["material"] = {"type": "string", "description": "materiál tropika a podlážky"}
+    elif rubrika == "spacaky":
+        params["vaha"] = {**num_or_null, "description": "celková hmotnost spacáku v gramech bez obalu; "
+                          "u více délek ta pro postavu do 185 cm nebo nejbližší"}
+        params["komfort"] = {**num_or_null, "description": "komfortní teplota (T comfort) ve °C podle EN 13537 / "
+                             "ISO 23537, pod nulou záporné číslo. Když ji podklady výslovně neuvádějí, null; "
+                             "limitní, extrémní ani jen „teplotu“ z názvu sem nepiš"}
+        params["limit"] = {**num_or_null, "description": "limitní teplota (T limit) ve °C podle stejné normy, jinak null"}
+        params["napln"] = {"type": "string", "enum": ["péří", "syntetika", "jiná"]}
+        params["cuin"] = {**num_or_null, "description": "plnivost peří v cuin; u syntetiky null"}
+        params["vaha_naplne"] = {**num_or_null, "description": "hmotnost náplně v gramech u stejné velikosti jako vaha"}
+        params["delka"] = {**num_or_null, "description": "největší výška postavy v cm u stejné velikosti jako vaha"}
     return {
         "type": "object",
         "properties": {
@@ -460,8 +477,11 @@ def independent_sources(c: dict) -> list[dict]:
     maker = maker_domain(c["url"])
     result_sets = []
     seen = set()
-    for q in (f"{model} review", f"{model} test", f"{model} vs", f"{model} alternatives",
-              f"{model} owner reviews problems"):
+    dotazy = [f"{model} review", f"{model} test", f"{model} vs", f"{model} alternatives",
+              f"{model} owner reviews problems"]
+    if maker.endswith(".cz"):  # o českých značkách se píše hlavně česky
+        dotazy = [f"{model} recenze", f"{model} test zkušenosti", f"{model} srovnání", f"{model} diskuse"] + dotazy[:2]
+    for q in dotazy:
         found = []
         for r in lib.tinyfish_search(q):
             u = r["url"]

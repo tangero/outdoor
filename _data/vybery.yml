@@ -1,8 +1,8 @@
 # Srovnávací stránky složené z parametrů recenzí (_plugins/vybery.rb, _layouts/vyber.html).
 # Stránka vznikne, jen když podmínkám vyhoví aspoň 5 recenzí; nová recenze se zařadí sama.
-#   podminky: vaha_do (g, méně než), objem_od/objem_do (l), r_nad, sex, tvar
+#   podminky: vaha_do (g, méně než), objem_od/objem_do (l), r_nad, sex, tvar, typ, napln, komfort_od/komfort_do (°C, včetně)
 #   vynechat: adresy recenzí, které podmínce vyhoví, ale na stránku nepatří
-#   razeni: vaha | objem | r | hodnoceni;  tipy: hodnoceni | vaha | r
+#   razeni: vaha | objem | r | komfort | hodnoceni;  tipy: hodnoceni | vaha | r | komfort
 - rubrika: batohy
   slug: do-1-kg
   title: "Lehké batohy do 1 kg"
@@ -91,3 +91,36 @@
   tipy: [hodnoceni]
   uvod: "Vysoké boty z našich recenzí na treky s těžkým batohem, skalnatý terén a zimní hory. Seřazené jsou podle známky."
   rada: "Trekové a expediční boty se liší hlavně tuhostí podešve: tužší drží na skále a s mačkami, na dlouhé cestě po rovině ale unaví. Podívejte se proto nejdřív na sloupec Určení a teprve potom na známku."
+
+- rubrika: spacaky
+  slug: perove
+  title: "Péřové spacáky"
+  kratce: "Péřové spacáky"
+  description: "Péřové spacáky z našich recenzí: komfortní teplota, hmotnost a známka v jedné tabulce, od nejteplejšího."
+  podminky: { napln: "péří" }
+  razeni: komfort
+  tipy: [hodnoceni, vaha, komfort]
+  uvod: "Všechny péřové spacáky, které jsme recenzovali, seřazené od nejteplejšího. Porovnáváme je podle komfortní teploty, ne podle limitní, kterou výrobci často uvádějí jako první."
+  rada: "Péřový spacák je při stejném teple lehčí a menší než syntetický, ale musí zůstat suchý. Lehčí model bývá i chladnější, proto srovnávejte hmotnost jen u spacáků s podobnou komfortní teplotou."
+
+- rubrika: spacaky
+  slug: do-10
+  title: "Zimní spacáky do −10 °C"
+  kratce: "Spacáky do −10 °C"
+  description: "Zimní spacáky s komfortní teplotou −10 °C a nižší z našich recenzí: teplota, náplň, hmotnost a známka."
+  podminky: { komfort_do: -10 }
+  razeni: komfort
+  tipy: [hodnoceni, vaha, komfort]
+  uvod: "Spacáky z našich recenzí, které mají komfortní teplotu −10 °C nebo nižší. Modely, u kterých −10 °C platí jen jako limitní teplota, tu nenajdete."
+  rada: "Na sněhu rozhoduje i karimatka: pod zimní spacák patří R-faktor nad 5, jinak vám teplo uteče do země. Počítejte s rezervou několika stupňů, únava a hlad citelně snižují, kolik tepla vydáte."
+
+- rubrika: spacaky
+  slug: letni
+  title: "Letní spacáky"
+  kratce: "Letní spacáky"
+  description: "Letní spacáky s komfortní teplotou 5 °C a vyšší z našich recenzí: hmotnost, náplň a známka, od nejlehčího."
+  podminky: { komfort_od: 5 }
+  razeni: vaha
+  tipy: [hodnoceni, vaha]
+  uvod: "Lehké spacáky s komfortní teplotou 5 °C a vyšší, tedy na letní noci v nížině, do chaty nebo pod širák. Seřazené jsou od nejlehčího."
+  rada: "Na horách bývá v noci i v červenci jen pár stupňů nad nulou. Pokud míříte výš, vezměte raději třísezónní spacák, který se v teple dá rozepnout."

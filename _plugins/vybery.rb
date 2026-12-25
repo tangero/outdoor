@@ -9,7 +9,7 @@ module Jekyll
 
     MINIMUM = 5
     Varianta = Struct.new(:data, :url, :date)
-    TIPY = { "hodnoceni" => "Nejlépe hodnocen%s", "vaha" => "Nejlehčí", "r" => "Nejteplejší" }.freeze
+    TIPY = { "hodnoceni" => "Nejlépe hodnocen%s", "vaha" => "Nejlehčí", "r" => "Nejteplejší", "komfort" => "Nejteplejší" }.freeze
     # Koncovka podle rodu: nejlépe hodnocený batoh, hodnocená karimatka, hodnocené boty
     KONCOVKY = { "karimatky" => "á", "boty" => "é" }.freeze
 
@@ -70,7 +70,9 @@ module Jekyll
         when "objem_od" then (v = cislo(d["objem"])) && v >= mez
         when "objem_do" then (v = cislo(d["objem"])) && v <= mez
         when "r_nad" then (v = cislo(d["R-faktor"])) && v > mez
-        when "sex", "tvar", "typ" then d[klic].to_s.downcase == mez
+        when "komfort_do" then (v = teplota(d["komfort"])) && v <= mez
+        when "komfort_od" then (v = teplota(d["komfort"])) && v >= mez
+        when "sex", "tvar", "typ", "napln" then d[klic].to_s.downcase == mez
         else raise "Neznámá podmínka výběru: #{klic}"
         end
       end
@@ -82,6 +84,7 @@ module Jekyll
       hlavni = case podle
                when "vaha", "objem" then cislo(d[podle]) || Float::INFINITY
                when "r" then -(cislo(d["R-faktor"]) || 0)
+               when "komfort" then teplota(d["komfort"]) || Float::INFINITY
                when "hodnoceni" then -(cislo(d["hodnoceni"]) || 0)
                else raise "Neznámé řazení výběru: #{podle}"
                end

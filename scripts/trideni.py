@@ -27,22 +27,26 @@ SYSTEM = """Třídíš kandidáty na recenze pro český web o outdoorovém vyba
 Web má rubriky:
 - batohy: turistické, trekové, běžecké a horolezecké batohy (ne tašky přes rameno, ledvinky, cestovní kufry, obaly).
 - boty: turistické, trekové, trailové běžecké a horské boty a sandály do terénu (ne městské tenisky, lyžařské a skialpové boty, lezečky).
-- karimatky: nafukovací, samonafukovací a pěnové karimatky (ne spacáky, polštáře, deky).
+- karimatky: nafukovací, samonafukovací a pěnové karimatky (ne polštáře, deky).
 - stany: turistické, trekové, ultralehké a expediční stany a přístřešky pro jednu a více osob (ne podlážky,
   předsíně, tyče, kolíky, náhradní díly, plachty k autu, párty a rodinné kempové stany, výprodeje „past season“).
+- spacaky: spací pytle a quilty na turistiku, trek a expedice pro dospělé, péřové i syntetické (ne vložky do
+  spacáků, bivakovací pytle, polštáře, hamaky a jejich podložky, dětské spacáky, obaly, výprodeje „past season“).
 
 Pro každého kandidáta urči:
 - relevantni: true jen pokud jde o jeden konkrétní produkt, který patří do některé rubriky.
   False pro homepage, kategorie, tiskové zprávy, články, výsledky firmy, oblečení, doplňky,
   lezecké vybavení, lyžařské boty a vše mimo rubriky.
-- rubrika: batohy | boty | karimatky | stany | zadna.
+- rubrika: batohy | boty | karimatky | stany | spacaky | zadna.
 - model: jednotný název produktu ve tvaru „Značka Model“ bez barvy, velikosti a pohlaví
   (např. „Scarpa Ribelle Run 2 GTX“, „Osprey Exos 58“). Dámské a pánské verze téhož modelu
-  mají stejný model. Když produkt nemá jasný název, nech prázdné a relevantni=false.
+  mají stejný model. Druh zboží a náplň do názvu nepatří („SPACÁK VIKING 900“ → „Warmpeace Viking 900“),
+  číslo řady ano. Když produkt nemá jasný název, nech prázdné a relevantni=false.
 - priorita 1–5: 5 = nový nebo významný model, o který budou mít čtenáři zájem,
   1 = okrajový produkt. Městské a lifestyle produkty max. 2.
 - uz_recenzovano: true, pokud jde o stejný produkt jako některý z už recenzovaných modelů
   (i pod mírně jiným názvem, např. „WP“ × „Waterproof“, jiná velikost téže řady batohu nebo stanu).
+  Spacáky s jiným číslem (Viking 300 × Viking 900) jsou různé modely s jinou teplotou, ne duplicity.
 - duvod: krátce česky, proč.
 """
 
@@ -56,7 +60,7 @@ SCHEMA = {
                 "properties": {
                     "id": {"type": "string"},
                     "relevantni": {"type": "boolean"},
-                    "rubrika": {"type": "string", "enum": ["batohy", "boty", "karimatky", "stany", "zadna"]},
+                    "rubrika": {"type": "string", "enum": ["batohy", "boty", "karimatky", "stany", "spacaky", "zadna"]},
                     "model": {"type": "string"},
                     "priorita": {"type": "integer"},
                     "uz_recenzovano": {"type": "boolean"},
@@ -79,6 +83,14 @@ def znovu_stany(c: dict) -> bool:
             and bool(c.get("category_hint") == "stany" or re.search(
                 r"\b(?:tent|shelter|tarp|bivy)s?\b",
                 f"{c.get('title', '')} {(c.get('data') or {}).get('product_type', '')}", re.I)))
+
+
+def znovu_spacaky(c: dict) -> bool:
+    """Spacák zamítnutý dřív, než web měl rubriku spacáky: roztřídit znovu (jednou)."""
+    return (c.get("status") == "zamitnuty" and not c.get("spacaky_trideno")
+            and c.get("strategy") != "drafts-import"
+            and bool(re.search(r"\b(?:sleeping bag|quilt)s?\b(?!\s+liner)|\bspacák|\bspací pyt",
+                               f"{c.get('title', '')} {(c.get('data') or {}).get('product_type', '')}", re.I)))
 
 
 def norm(model: str) -> str:
@@ -106,7 +118,7 @@ def main():
     lib.VERBOSE = args.verbose
 
     queue = lib.load_json(lib.QUEUE_PATH, {"version": 1, "items": []})
-    pending = [c for c in queue["items"] if c.get("status") == "novy" or znovu_stany(c)]
+    pending = [c for c in queue["items"] if c.get("status") == "novy" or znovu_stany(c) or znovu_spacaky(c)]
     # Čerstvé nálezy monitoru před převzatými starými drafty.
     pending.sort(key=lambda c: c.get("strategy") == "drafts-import")
     pending = pending[: args.limit]
@@ -135,7 +147,7 @@ def main():
                 continue
             model = r["model"].strip()
             c.update({"model": model, "rubrika": r["rubrika"], "priorita": r["priorita"],
-                      "duvod": r["duvod"], "trideno_at": lib.now_iso(), "stany_trideno": True})
+                      "duvod": r["duvod"], "trideno_at": lib.now_iso(), "stany_trideno": True, "spacaky_trideno": True})
             key = norm(model)
             if not r["relevantni"] or r["rubrika"] == "zadna" or not model:
                 c["status"] = "zamitnuty"

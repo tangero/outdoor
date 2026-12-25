@@ -12,17 +12,20 @@ module Jekyll
       "objem" => "Objem", "hmotnost" => "Hmotnost", "strih" => "Střih", "znacka" => "Značka",
       "tvar" => "Výška boty", "typ" => "Typ", "izolace" => "Izolace (R-faktor)",
       "osoby" => "Počet osob", "konstrukce" => "Konstrukce",
+      "komfort" => "Komfortní teplota", "napln" => "Náplň",
     }.freeze
 
     NAZVY_SLOUPCU = {
       "objem" => "Objem", "vaha" => "Hmotnost", "strih" => "Střih", "tvar" => "Výška",
       "urceni" => "Určení", "typ" => "Typ", "r" => "R-faktor",
       "osoby" => "Osob", "konstrukce" => "Konstrukce",
+      "komfort" => "Komfort", "napln" => "Náplň",
     }.freeze
 
     NAZVY_RAZENI = {
       "datum" => "od nejnovějších", "vaha" => "od nejlehčích", "objem" => "podle objemu",
       "r" => "od nejteplejších", "hodnoceni" => "podle známky",
+      "komfort" => "od nejteplejších",
     }.freeze
 
     # Pásma filtrů: [id, popisek, podmínka]
@@ -35,6 +38,8 @@ module Jekyll
                                ["nad-800", "nad 800 g", ->(_) { true }]],
       "hmotnost-stany" => [["do-1.5", "do 1,5 kg", ->(v) { v < 1500 }], ["1.5-2.5", "1,5–2,5 kg", ->(v) { v <= 2500 }],
                            ["nad-2.5", "nad 2,5 kg", ->(_) { true }]],
+      "hmotnost-spacaky" => [["do-800", "do 800 g", ->(v) { v < 800 }], ["800-1200", "800–1200 g", ->(v) { v <= 1200 }],
+                             ["nad-1200", "nad 1200 g", ->(_) { true }]],
       "osoby" => [["1", "1 osoba", ->(v) { v < 2 }], ["2", "2 osoby", ->(v) { v < 3 }], ["3", "3 a více", ->(_) { true }]],
       "izolace" => [["leto", "léto, do 3", ->(v) { v <= 3 }], ["3-5", "tři sezóny, 3–5", ->(v) { v <= 5 }],
                     ["zima", "zima, nad 5", ->(_) { true }]],
@@ -44,6 +49,8 @@ module Jekyll
       "strih" => [%w[unisex Unisex], %w[damsky Dámský], %w[pansky Pánský]],
       "tvar" => [%w[nizke Nízké], ["stredni", "Středně vysoké"], %w[vysoke Vysoké]],
       "typ" => [%w[nafukovaci Nafukovací], %w[samonafukovaci Samonafukovací], %w[penova Pěnová]],
+      "komfort" => [["leto", "léto, 5 °C a víc"], ["trisezonni", "jaro až podzim, −5 až 5 °C"], ["zima", "zima, pod −5 °C"]],
+      "napln" => [%w[peri Péřová], %w[syntetika Syntetická], %w[jina Jiná]],
       "konstrukce" => [%w[samonosny Samonosný], %w[polosamonosny Polosamonosný], %w[nesamonosny Nesamonosný]],
     }.freeze
 
@@ -120,6 +127,8 @@ module Jekyll
         "osoby" => osoby && desetinne(d["osoby"]),
         "konstrukce" => d["konstrukce"].to_s.downcase.then { |t| t.empty? ? nil : t },
         "r" => r && "R #{desetinne(d['R-faktor'])}",
+        "komfort" => stupne(d["komfort"]),
+        "napln" => d["napln"].to_s.downcase.then { |t| t.empty? ? nil : t },
       }
       hmotnost_pasma = PASMA["hmotnost-#{jmeno}"]
       pasma = {
@@ -129,6 +138,8 @@ module Jekyll
         "strih" => strih,
         "osoby" => osoby && pasmo(PASMA["osoby"], osoby),
         "konstrukce" => bez_diakritiky(d["konstrukce"]).then { |t| t.empty? ? nil : t },
+        "komfort" => sezona(p),
+        "napln" => bez_diakritiky(d["napln"]).then { |t| t.empty? ? nil : t },
         "tvar" => bez_diakritiky(d["tvar"]).then { |t| t.empty? ? nil : t },
         "typ" => bez_diakritiky(d["typ"]).then { |t| t.empty? ? nil : t },
         "znacka" => d["znacka"].to_s.empty? ? nil : Utils.slugify(d["znacka"].to_s),
@@ -137,7 +148,8 @@ module Jekyll
         "nazev" => nazev, "podtitulek" => podtitulek, "url" => p.url, "thumbnail" => d["thumbnail"].to_s,
         "znacka" => d["znacka"].to_s, "hodnoceni" => hodn && desetinne(d["hodnoceni"]),
         "hodnoty" => hodnoty, "pasma" => pasma.compact,
-        "trideni" => { "datum" => poradi, "vaha" => vaha, "objem" => objem, "r" => r, "hodnoceni" => hodn }.compact,
+        "trideni" => { "datum" => poradi, "vaha" => vaha, "objem" => objem, "r" => r, "komfort" => teplota(d["komfort"]),
+                       "hodnoceni" => hodn }.compact,
       }
     end
 
