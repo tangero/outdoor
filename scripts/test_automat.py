@@ -202,6 +202,27 @@ class Spacaky(unittest.TestCase):
                          "https://www.pinguin.cz/x/filename_1_l.jpg")
 
 
+class PresneZdroje(unittest.TestCase):
+    def test_jen_stejny_model(self):
+        def t(text, model, brand):
+            return recenze.names_exact_model(text, model, brand)
+        self.assertFalse(t("The Anthracite 20 is a mummy bag. King's Canyon UL quilt, rated 45.", "Big Agnes Anthracite Quilt 45", "Big Agnes"))
+        self.assertTrue(t("Big Agnes Anthracite Quilt 45° review", "Big Agnes Anthracite Quilt 45", "Big Agnes"))
+        self.assertFalse(t("Recenze spacáku Warmpeace Viking 900", "Warmpeace Viking 300", "Warmpeace"))
+        self.assertTrue(t("Péřový spacák VIKING 300 od Warmpeace", "Warmpeace Viking 300", "Warmpeace"))
+        self.assertTrue(t("Tecnica Forge 2 hiking boot", "Tecnica Forge 2.0 GTX", "Tecnica"))
+        self.assertFalse(t("Vesmír 3000 má zip", "Warmpeace Viking 300", "Warmpeace"))
+
+    def test_zminky_o_podkladech(self):
+        def n(telo):
+            return [p["tvrzeni"] for p in recenze.meta_mentions({**DRAFT, "telo": telo})]
+        self.assertEqual(n("Dobrý spacák. Cenu tohoto modelu v podkladech nemáme. Konec."),
+                         ["Cenu tohoto modelu v podkladech nemáme."])
+        self.assertEqual(len(n("V přehledu už recenzovaných produktů nemáme žádné spacáky.")), 1)
+        self.assertEqual(n("Na mokrém podkladu drží, na kamenitých podkladech klouže."), [])
+        self.assertEqual(n("Nejlehčí batoh v našem přehledu."), [])
+
+
 class HledaneModely(unittest.TestCase):
     def test_model_a_vlastnost(self):
         for t in ("warmpeace viking 300", "salomon x ultra 4 gtx", "husky boston 5", "sir joseph rimo iii 600"):

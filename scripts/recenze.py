@@ -20,6 +20,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from urllib.parse import urlparse
 
@@ -115,7 +116,10 @@ Pravidla:
   ve stejné nebo podobné cenové hladině. Ceny uváděj s měnou a srovnatelně: nesrovnávej
   slevu s běžnou cenou a nepřepočítávej měny bez kurzu v podkladech. Tvrzení o stejné cenové
   kategorii bez obou ověřených cen je zakázané. Pokud ceny konkurence ověřené nemáš,
-  jednou větou to přiznej a srovnej pouze použití a parametry, ne cenovou výhodnost.
+  jednou větou řekni, že ceny neporovnáváme, a srovnej pouze použití a parametry, ne cenovou výhodnost.
+  Když ale cenu konkurenta v textu uvádíš, netvrď jinde, že ceny neznáš.
+- Když je tabulka recenzovaných produktů prázdná nebo v ní alternativa chybí, čtenáři to nepiš;
+  vyber alternativy z nezávislých podkladů.
 - Oddíly „Pro koho je ideální?“ a „Kdo by měl zvážit jinou variantu?“ piš jako konkrétní
   rozhodovací rady podle délky a náročnosti túr, nosnosti, terénu, hmotnosti či rozpočtu.
   Nepoužívej obecné „pro ty, kdo hledají kvalitu“.
@@ -159,6 +163,7 @@ Za závažný problém („vysoka“) považuj:
 - nepodložené cenové srovnání, označení alternativy za stejně drahou bez obou cen,
   smíšení slevy a běžné ceny nebo vlastní převod měn,
 - u spacáků záměnu komfortní, limitní a extrémní teploty nebo srovnání různých druhů teplot,
+- vnitřní rozpor, zejména když text tvrdí, že cenu, parametr nebo test nemá, a jinde je uvádí,
 - chybějící povinný oddíl, konkrétní doporučení pro čtenáře nebo jednoznačný verdikt v závěru,
 - srovnání, které jen vypíše parametry a neřekne, kdy zvolit recenzovaný produkt a kdy alternativu,
 - obecné hodnocení typu „dobrá volba“ bez toho, pro koho a z jakého důvodu.
@@ -310,6 +315,34 @@ def mentions_model(text: str, model: str, brand: str) -> bool:
     low = text.lower()
     tokens = model_tokens(model, brand)
     return sum(1 for t in tokens if t in low) >= max(1, len(tokens) - 1)
+
+
+# Slova, která testy v názvu často vynechávají; číslo ani jméno modelu mezi ně nepatří.
+OPTIONAL_WORDS = {"gtx", "gore", "tex", "goretex", "wp", "waterproof", "quilt", "blanket", "tent", "pack", "backpack",
+                  "shoe", "shoes", "boot", "boots", "sleeping", "bag", "pad", "mat", "men", "women", "mens", "womens"}
+MODEL_WINDOW = 12  # slov, ve kterých se musí celý název modelu sejít
+
+
+def _words(text: str) -> list[str]:
+    text = unicodedata.normalize("NFD", text.lower())
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return [re.sub(r"\.0$", "", w) for w in re.findall(r"\d+(?:\.\d+)?|[a-z]+", text)]
+
+
+def names_exact_model(text: str, model: str, brand: str) -> bool:
+    """Píše stránka přesně o tomhle modelu? Všechna podstatná slova i čísla z názvu musí stát blízko sebe
+    („Anthracite 20“ není „Anthracite Quilt 45“, „Viking 900“ není „Viking 300“)."""
+    names = set(_words(model)) - set(_words(brand))
+    wanted = {w for w in names if w not in OPTIONAL_WORDS} or names
+    if not wanted:
+        return False
+    last: dict[str, int] = {}
+    for i, w in enumerate(_words(text)):
+        if w in wanted:
+            last[w] = i
+            if len(last) == len(wanted) and i - min(last.values()) < MODEL_WINDOW:
+                return True
+    return False
 
 
 def variant_titles(queue: dict, c: dict) -> list[str]:
@@ -501,7 +534,7 @@ def independent_sources(c: dict) -> list[dict]:
         pages = lib.fetch_pages(urls[:MAX_SOURCES * 2], max_chars=SOURCE_CHARS)
         for u in urls:
             p = pages.get(u)
-            if p and len(p["text"]) > 1500 and mentions_model(p["text"], model, brand):
+            if p and len(p["text"]) > 1500 and names_exact_model(p["title"] + " " + p["text"], model, brand):
                 independent.append({"url": p["url"], "title": p["title"], "text": p["text"], "druh": "nezavisly"})
             if len(independent) >= MAX_SOURCES:
                 break
@@ -511,7 +544,7 @@ def independent_sources(c: dict) -> list[dict]:
         for r in lib.exa_search(f"{model} review", num_results=8, exclude_domains=[maker]):
             if r["url"] in known or any(s in domain(r["url"]) for s in SKIP_DOMAINS):
                 continue
-            if len(r["text"]) > 1500 and mentions_model(r["text"], model, brand):
+            if len(r["text"]) > 1500 and names_exact_model(r["title"] + " " + r["text"], model, brand):
                 independent.append({"url": r["url"], "title": r["title"], "text": r["text"], "druh": "nezavisly"})
             if len(independent) >= MAX_SOURCES:
                 break
@@ -732,6 +765,27 @@ def append_product(model: str, url: str) -> None:
         f.write(block)
 
 
+# Zmínky o tom, z čeho text vznikl. Samotný „podklad“ nevadí, u bot je to povrch terénu.
+META_RE = re.compile(
+    r"\b(?:v|ve|z|ze|podle|dle)\s+(?:(?:dodaných|dostupných|našich|těchto)\s+)?podklad(?:ů|ech)\b(?!\s+(?:terén|cest))"
+    r"|\bpodklady\s+(?:neuvád|uvád|neobsah|nezmiň)"
+    r"|\b(?:přehledu|tabulce|seznamu|rubrice)\s+(?:(?:už|již|dosud|námi)\s+)*recenzovaných"
+    r"|\bhodnoticí\s+rubri", re.I)
+
+
+def meta_mentions(draft: dict) -> list[dict]:
+    """Zakázané věty o podkladech a interním přehledu ve tvaru problémů z kontroly, aby je opravilo další kolo."""
+    out = []
+    for field in FIXABLE_FIELDS:
+        text = str(draft.get(field) or "")
+        for m in META_RE.finditer(text):
+            sentence = re.split(r"(?<=[.!?])\s|\n", text[:m.start()])[-1] + re.split(r"(?<=[.!?])\s|\n", text[m.start():])[0]
+            out.append({"tvrzeni": sentence.strip(), "zavaznost": "vysoka",
+                        "problem": "Zmiňuje podklady nebo interní přehled webu. Větu vypusť, nebo napiš jen to, "
+                                   "co je důležité pro čtenáře (např. že výrobce údaj neuvádí)."})
+    return out
+
+
 def validate(c: dict, draft: dict) -> list[str]:
     errors = []
     for k in REQUIRED_BY_RUBRIKA[c["rubrika"]]:
@@ -757,6 +811,7 @@ def validate(c: dict, draft: dict) -> list[str]:
     # „podklad“ nekontrolujeme – u bot běžně znamená povrch terénu.
     if re.search(r"\bAI\b|umělá inteligence|automaticky vygener|jazykový model", body):
         errors.append("text zmiňuje AI")
+    errors += [f"zmiňuje podklady nebo interní přehled: {p['tvrzeni'][:120]}" for p in meta_mentions(draft)]
     return errors
 
 
@@ -784,6 +839,7 @@ def process(c: dict, reviews: list[dict], dry_run: bool, variants: list[str] | N
     draft = write_review(c, prompt)
     for round_no in range(FIX_ROUNDS + 1):
         problems = [p for p in check_review(draft, sources, reviews, c["rubrika"]) if p["zavaznost"] == "vysoka"]
+        problems += meta_mentions(draft)
         if not problems:
             break
         log(f"   Kontrola: {len(problems)} závažných problémů.")
