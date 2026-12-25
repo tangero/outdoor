@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-25T09:08:06.459396+00:00",
+  "last_run": "2026-12-25T12:24:13.994554+00:00",
   "sources": {
     "zpacks-news": {
       "last_check": "2026-04-23T18:48:07.145642+00:00",
@@ -273,8 +273,23 @@
       ]
     },
     "osprey": {
-      "last_check": "2026-12-25T09:08:04.778753+00:00",
+      "last_check": "2026-12-25T12:23:35.084302+00:00",
       "items": [
+        {
+          "url": "https://www.osprey.com/hikelite-2",
+          "hash": "a91bcfa026496a12",
+          "detected_at": "2026-12-25T12:23:35.084031+00:00"
+        },
+        {
+          "url": "https://www.osprey.com/talontm-26-14",
+          "hash": "99816497d8c3065c",
+          "detected_at": "2026-12-25T12:23:35.084126+00:00"
+        },
+        {
+          "url": "https://www.osprey.com/sirrus-24",
+          "hash": "3519efad234ec073",
+          "detected_at": "2026-12-25T12:23:35.084259+00:00"
+        },
         {
           "url": "https://www.osprey.com/gb/osprey-atmos-ag-lt-50-s23",
           "hash": "e9fb69b719aa817c",
@@ -953,7 +968,7 @@
       ]
     },
     "gregory": {
-      "last_check": "2026-12-25T09:08:04.878207+00:00",
+      "last_check": "2026-12-25T12:23:35.276891+00:00",
       "items": [
         {
           "url": "https://eu.gregorypacks.com/uk-en/gregory-x-garmin.html",
@@ -1253,8 +1268,18 @@
       ]
     },
     "deuter": {
-      "last_check": "2026-12-25T09:08:05.020307+00:00",
+      "last_check": "2026-12-25T12:23:35.481435+00:00",
       "items": [
+        {
+          "url": "https://www.deuter.com/at-en/aircontact-ultra-50-5/4046051172057",
+          "hash": "d29251499330a5d7",
+          "detected_at": "2026-12-25T12:23:35.481402+00:00"
+        },
+        {
+          "url": "https://www.deuter.com/be-en/voyager-60-10-sl/4046051167169",
+          "hash": "12fec1ad511cde67",
+          "detected_at": "2026-12-25T12:23:35.481429+00:00"
+        },
         {
           "url": "https://www.deuter.com/int-en/futura-32/4046051185309",
           "hash": "5ebcf6856572a8e2",
@@ -1798,7 +1823,7 @@
       ]
     },
     "lowe-alpine": {
-      "last_check": "2026-12-25T09:08:05.093329+00:00",
+      "last_check": "2026-12-25T12:23:35.629150+00:00",
       "items": [
         {
           "url": "https://lowealpine.com/us/",
@@ -2033,7 +2058,7 @@
       ]
     },
     "black-diamond": {
-      "last_check": "2026-12-25T09:07:23.296718+00:00",
+      "last_check": "2026-12-25T12:22:37.628826+00:00",
       "items": [
         {
           "url": "https://www.blackdiamondequipment.com/products/mens-sierra-lt-shorts",
@@ -2708,7 +2733,7 @@
       ]
     },
     "bach": {
-      "last_check": "2026-12-25T09:08:05.198225+00:00",
+      "last_check": "2026-12-25T12:23:35.770453+00:00",
       "items": [
         {
           "url": "https://www.bachpacks.com/",
@@ -2728,7 +2753,7 @@
       ]
     },
     "salomon": {
-      "last_check": "2026-12-25T09:08:05.354140+00:00",
+      "last_check": "2026-12-25T12:23:35.991758+00:00",
       "items": [
         {
           "url": "https://www.salomon.com/en-us/product/genesis-mid-gore-tex-li9250/L45409800",
@@ -3258,8 +3283,23 @@
       ]
     },
     "la-sportiva": {
-      "last_check": "2026-12-25T09:08:05.500122+00:00",
+      "last_check": "2026-12-25T12:23:36.175593+00:00",
       "items": [
+        {
+          "url": "https://www.lasportiva.com/en/shoes-hiking-ultra-raptor-ii-mid-leather-widewomangtx-woman-zfhs134",
+          "hash": "5c7356311ac188e0",
+          "detected_at": "2026-12-25T12:23:36.175288+00:00"
+        },
+        {
+          "url": "https://www.lasportiva.com/it/scarpe-escursionismo-aequilibrium-trek-gtx-uomo-zfhs139",
+          "hash": "8378c42ebbd8643a",
+          "detected_at": "2026-12-25T12:23:36.175416+00:00"
+        },
+        {
+          "url": "https://www.lasportiva.com/it/scarponi-alpinismo-aequilibrium-st-gtx-uomo-zfms098",
+          "hash": "3fbac3b98951ba7f",
+          "detected_at": "2026-12-25T12:23:36.175583+00:00"
+        },
         {
           "url": "https://www.lasportiva.com/en/shoes-approach-tx4-evo-mid-gtx-man-zfas047",
           "hash": "1560873e5e7fc058",
@@ -3648,7 +3688,7 @@
       ]
     },
     "scarpa": {
-      "last_check": "2026-12-25T09:07:40.323882+00:00",
+      "last_check": "2026-12-25T12:22:55.544330+00:00",
       "items": [
         {
           "url": "https://www.scarpa.com/products/veloce-v-lv-built-for-training-low-volume-70117-000-1",
@@ -4283,8 +4323,18 @@
       ]
     },
     "mammut": {
-      "last_check": "2026-12-25T09:08:05.657187+00:00",
+      "last_check": "2026-12-25T12:23:36.407635+00:00",
       "items": [
+        {
+          "url": "https://www.mammut.com/de/en/products/2530-01300-0001/ducan-32",
+          "hash": "f5c39998678f9407",
+          "detected_at": "2026-12-25T12:23:36.407604+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/ie/en/products/2530-03172-1334/lithium-20",
+          "hash": "b506f33f3eb107e3",
+          "detected_at": "2026-12-25T12:23:36.407628+00:00"
+        },
         {
           "url": "https://www.mammut.com/us/en/products/3030-05231-00807/aenergy-hike-low-gtx-men",
           "hash": "9bd64a1d180873f6",
@@ -4893,7 +4943,7 @@
       ]
     },
     "lowa": {
-      "last_check": "2026-12-25T09:08:05.740447+00:00",
+      "last_check": "2026-12-25T12:23:36.551090+00:00",
       "items": [
         {
           "url": "https://us.lowa.com/blogs/adventures/two-left-feet-on-mexicos-highest-peak",
@@ -5113,7 +5163,7 @@
       ]
     },
     "tecnica": {
-      "last_check": "2026-12-25T09:08:05.817679+00:00",
+      "last_check": "2026-12-25T12:23:36.698408+00:00",
       "items": [
         {
           "url": "https://www.blizzard-tecnica.com/global/en/collection/women/shoes/agate",
@@ -5273,7 +5323,7 @@
       ]
     },
     "garmont": {
-      "last_check": "2026-12-25T09:07:25.050897+00:00",
+      "last_check": "2026-12-25T12:22:39.646730+00:00",
       "items": [
         {
           "url": "https://www.garmont.com/products/t8-extreme-evo-gtx-wide-coyote-002784",
@@ -5673,8 +5723,18 @@
       ]
     },
     "dynafit": {
-      "last_check": "2026-12-25T09:08:05.969281+00:00",
+      "last_check": "2026-12-25T12:23:36.910439+00:00",
       "items": [
+        {
+          "url": "https://www.dynafit.com/it-it/scarpe-da-alpinismo-transalper-2-da-donna-08-0000064102",
+          "hash": "45091d5945e1c91e",
+          "detected_at": "2026-12-25T12:23:36.910024+00:00"
+        },
+        {
+          "url": "https://www.dynafit.com/fr-ch/chaussure-de-randonn_e-transalper-2-gore-tex_-femmes-08-0000064104",
+          "hash": "f8c515313f72759e",
+          "detected_at": "2026-12-25T12:23:36.910251+00:00"
+        },
         {
           "url": "https://www.dynafit.com/dna-16-backpack-08-0000049051",
           "hash": "13d5e3ba8ae10660",
@@ -6043,7 +6103,7 @@
       ]
     },
     "keen": {
-      "last_check": "2026-12-25T09:07:36.543819+00:00",
+      "last_check": "2026-12-25T12:22:51.524994+00:00",
       "items": [
         {
           "url": "https://www.keenfootwear.com/products/mens-targhee-apex-mid-waterproof-wide-black-brindle",
@@ -7708,8 +7768,13 @@
       ]
     },
     "hoka": {
-      "last_check": "2026-12-25T09:08:06.113061+00:00",
+      "last_check": "2026-12-25T12:23:37.112505+00:00",
       "items": [
+        {
+          "url": "https://www.hoka.com/en/id/end-of-season-sale-cash-rebate-300k/kaha-3-gtx/1162531.html",
+          "hash": "df8c71e422ec4415",
+          "detected_at": "2026-12-25T12:23:37.112478+00:00"
+        },
         {
           "url": "https://www.hoka.com/en/ph/mens-trail/kaha-3-gtx/198605495090.html",
           "hash": "0a8f39a28f2ebdf9",
@@ -8043,7 +8108,7 @@
       ]
     },
     "merrell": {
-      "last_check": "2026-12-25T09:08:06.205602+00:00",
+      "last_check": "2026-12-25T12:23:37.250760+00:00",
       "items": [
         {
           "url": "https://www.merrell.com/US/en/early-holiday-sale/?clickref=1011lDNe3pEx",
@@ -8208,7 +8273,7 @@
       ]
     },
     "inov-8": {
-      "last_check": "2026-12-25T09:08:06.289713+00:00",
+      "last_check": "2026-12-25T12:23:37.423454+00:00",
       "items": [
         {
           "url": "https://www.inov-8.com/us/roclite-g-275-womens-trail-running-shoes?colours=867",
@@ -8328,7 +8393,7 @@
       ]
     },
     "therm-a-rest": {
-      "last_check": "2026-12-25T09:07:48.567121+00:00",
+      "last_check": "2026-12-25T12:23:03.874030+00:00",
       "items": [
         {
           "url": "https://www.thermarest.com/products/lightning-tails",
@@ -8548,8 +8613,23 @@
       ]
     },
     "sea-to-summit": {
-      "last_check": "2026-12-25T09:07:44.950377+00:00",
+      "last_check": "2026-12-25T12:23:00.001821+00:00",
       "items": [
+        {
+          "url": "https://seatosummit.com/products/escapist-evo-tarp",
+          "hash": "31f4e33d3c72dc55",
+          "detected_at": "2026-12-25T12:23:00.001528+00:00"
+        },
+        {
+          "url": "https://seatosummit.com/products/minimalist-tarp",
+          "hash": "0349e3faa960e436",
+          "detected_at": "2026-12-25T12:23:00.001721+00:00"
+        },
+        {
+          "url": "https://seatosummit.com/products/escapist-mesh-bug-shelter",
+          "hash": "c5abace9be52b14b",
+          "detected_at": "2026-12-25T12:23:00.001774+00:00"
+        },
         {
           "url": "https://seatosummit.com/products/xlite-collapsible-1-2l-kettle-set",
           "hash": "6755155165e88341",
@@ -9118,7 +9198,7 @@
       ]
     },
     "klymit": {
-      "last_check": "2026-12-25T09:08:06.374743+00:00",
+      "last_check": "2026-12-25T12:23:37.620719+00:00",
       "items": [
         {
           "url": "https://klymit.com/blogs/gift-guides/holiday",
@@ -9308,7 +9388,7 @@
       ]
     },
     "pajak": {
-      "last_check": "2026-12-25T09:08:06.459319+00:00",
+      "last_check": "2026-12-25T12:23:37.761401+00:00",
       "items": [
         {
           "url": "https://pajaksport.com/11-outerwear/",
@@ -9653,8 +9733,273 @@
       ]
     },
     "big-agnes": {
-      "last_check": "2026-12-25T09:07:51.974118+00:00",
+      "last_check": "2026-12-25T12:23:07.454930+00:00",
       "items": [
+        {
+          "url": "https://bigagnes.com/products/c-bar-226",
+          "hash": "9b91010ca9e6cb55",
+          "detected_at": "2026-12-25T12:23:07.453655+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/c-bar-three",
+          "hash": "b49b0e1e2345e569",
+          "detected_at": "2026-12-25T12:23:07.453745+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/salt-creek-three",
+          "hash": "07638a9c952aef32",
+          "detected_at": "2026-12-25T12:23:07.453772+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/salt-creek-two",
+          "hash": "529613d046b08488",
+          "detected_at": "2026-12-25T12:23:07.453831+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/blacktail-426",
+          "hash": "66c8a437ce77242f",
+          "detected_at": "2026-12-25T12:23:07.453871+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/c-bar-326",
+          "hash": "24e4eed7ee128103",
+          "detected_at": "2026-12-25T12:23:07.453907+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/sage-canyon",
+          "hash": "3b838b5b6131201a",
+          "detected_at": "2026-12-25T12:23:07.453913+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/blacktail-four-vetiver",
+          "hash": "5dba37108d050da0",
+          "detected_at": "2026-12-25T12:23:07.453956+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/blacktail-three-vetiver",
+          "hash": "bacf66fd2b0c83d0",
+          "detected_at": "2026-12-25T12:23:07.453985+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/blacktail-two-vetiver",
+          "hash": "3d1b2b32a3daa917",
+          "detected_at": "2026-12-25T12:23:07.454058+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/big-house-626",
+          "hash": "0d6b7ee35b33cc89",
+          "detected_at": "2026-12-25T12:23:07.454100+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/big-house-426",
+          "hash": "1b7a96149140d229",
+          "detected_at": "2026-12-25T12:23:07.454136+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/bunk-house-626",
+          "hash": "5a5ce76b6b56eb32",
+          "detected_at": "2026-12-25T12:23:07.454163+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/bunk-house-426",
+          "hash": "9ff42fc8fc4ce83e",
+          "detected_at": "2026-12-25T12:23:07.454202+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/guard-station-8",
+          "hash": "63ce75bf55ecd8a9",
+          "detected_at": "2026-12-25T12:23:07.454228+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/shield-two",
+          "hash": "314bfb90b55f7dbb",
+          "detected_at": "2026-12-25T12:23:07.454269+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/tiger-wall-platinum-three-tent",
+          "hash": "b703dfe40a00f461",
+          "detected_at": "2026-12-25T12:23:07.454293+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/tiger-wall-platinum-two-tent",
+          "hash": "62f4b563c03bf018",
+          "detected_at": "2026-12-25T12:23:07.454312+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/three-wire-hooped-bivy-shelter",
+          "hash": "95ad235412001ffe",
+          "detected_at": "2026-12-25T12:23:07.454330+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/sarvis-vst-3",
+          "hash": "2dec22bf6c69f634",
+          "detected_at": "2026-12-25T12:23:07.454349+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/string-ridge-vst-2-5",
+          "hash": "153766d49abeff31",
+          "detected_at": "2026-12-25T12:23:07.454366+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/string-ridge-vst-1-5",
+          "hash": "3e2eef521734ef7c",
+          "detected_at": "2026-12-25T12:23:07.454386+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/pitchpine-vst-1-5",
+          "hash": "9637472b4317f149",
+          "detected_at": "2026-12-25T12:23:07.454406+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/sarvis-vst-2",
+          "hash": "93dd35b0ed9cb458",
+          "detected_at": "2026-12-25T12:23:07.454427+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul3-mtnglo",
+          "hash": "6d3d157dda6630ba",
+          "detected_at": "2026-12-25T12:23:07.454445+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul2-mtnglo",
+          "hash": "fbd561f1d738ba0e",
+          "detected_at": "2026-12-25T12:23:07.454472+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/rapide-tent-floor-pad",
+          "hash": "ef24444abcb3f2e2",
+          "detected_at": "2026-12-25T12:23:07.454496+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul-three-xl",
+          "hash": "9a8918fc6d3a5fc9",
+          "detected_at": "2026-12-25T12:23:07.454515+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul-two-xl",
+          "hash": "7575d3440fc508a7",
+          "detected_at": "2026-12-25T12:23:07.454534+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul-five",
+          "hash": "1e26e7aa19b871fe",
+          "detected_at": "2026-12-25T12:23:07.454552+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul-four",
+          "hash": "270b7dcbdfeb4f34",
+          "detected_at": "2026-12-25T12:23:07.454569+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul-three",
+          "hash": "9aaa4b87ed6491a0",
+          "detected_at": "2026-12-25T12:23:07.454586+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul-two",
+          "hash": "3f3d126e93c3b960",
+          "detected_at": "2026-12-25T12:23:07.454603+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-spur-ul-one",
+          "hash": "fdbada238630a30a",
+          "detected_at": "2026-12-25T12:23:07.454621+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/blacktail-hotel-three",
+          "hash": "10033e5a599ea3e0",
+          "detected_at": "2026-12-25T12:23:07.454638+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/blacktail-hotel-two",
+          "hash": "caf9e24583a1983e",
+          "detected_at": "2026-12-25T12:23:07.454655+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/blacktail-two",
+          "hash": "592e9bf6a343a3b5",
+          "detected_at": "2026-12-25T12:23:07.454672+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/fly-creek-ul-two",
+          "hash": "001e39f6e9242f72",
+          "detected_at": "2026-12-25T12:23:07.454691+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/fly-creek-ul-one",
+          "hash": "7d0fc1d33f30ede6",
+          "detected_at": "2026-12-25T12:23:07.454709+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/tiger-wall-ul-three",
+          "hash": "6aae67552e02f21c",
+          "detected_at": "2026-12-25T12:23:07.454728+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/tiger-wall-ul-two",
+          "hash": "132f056fa73ab9a1",
+          "detected_at": "2026-12-25T12:23:07.454752+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/tiger-wall-ul-one",
+          "hash": "0bc6d583fc519c61",
+          "detected_at": "2026-12-25T12:23:07.454766+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/gold-camp-3-mesh-inner",
+          "hash": "2c7c9d0c3e809c3a",
+          "detected_at": "2026-12-25T12:23:07.454780+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/gold-camp-3-tarp",
+          "hash": "b61dbbdadfd97fd6",
+          "detected_at": "2026-12-25T12:23:07.454794+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/crag-lake-sl3",
+          "hash": "ad2df8ca9d71d135",
+          "detected_at": "2026-12-25T12:23:07.454808+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/crag-lake-sl2",
+          "hash": "a810aec4f63141b0",
+          "detected_at": "2026-12-25T12:23:07.454822+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/wyoming-trail-4",
+          "hash": "1a723afe80c6a3cd",
+          "detected_at": "2026-12-25T12:23:07.454836+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/sheep-mountain-3",
+          "hash": "7005775e8f84b1d3",
+          "detected_at": "2026-12-25T12:23:07.454849+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/sheep-mountain-1",
+          "hash": "f4bb7108ef21c6a1",
+          "detected_at": "2026-12-25T12:23:07.454862+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/sheep-mountain-2",
+          "hash": "44f2409ac895302a",
+          "detected_at": "2026-12-25T12:23:07.454876+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-hotel-hv-ul-3-rainfly",
+          "hash": "17347d0b6e80ecf7",
+          "detected_at": "2026-12-25T12:23:07.454889+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/copper-hotel-hv-ul-2-rainfly",
+          "hash": "9567e7f44736d733",
+          "detected_at": "2026-12-25T12:23:07.454903+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/battle-mountain-2",
+          "hash": "f72458ae0c40103e",
+          "detected_at": "2026-12-25T12:23:07.454916+00:00"
+        },
         {
           "url": "https://bigagnes.com/products/king-solomon-doublewide-20",
           "hash": "4b5a8e1e2fa55942",
@@ -9823,8 +10168,33 @@
       ]
     },
     "nemo": {
-      "last_check": "2026-12-25T09:07:53.768675+00:00",
+      "last_check": "2026-12-25T12:23:09.412858+00:00",
       "items": [
+        {
+          "url": "https://nemoequipment.com/products/dragonfly-osmo",
+          "hash": "bd024f822cfcc643",
+          "detected_at": "2026-12-25T12:23:09.412639+00:00"
+        },
+        {
+          "url": "https://nemoequipment.com/products/chogori-mountaineering-tent",
+          "hash": "98e7a2784bbf6d7e",
+          "detected_at": "2026-12-25T12:23:09.412720+00:00"
+        },
+        {
+          "url": "https://nemoequipment.com/products/hornet-elite-osmo",
+          "hash": "44edcfaea559660d",
+          "detected_at": "2026-12-25T12:23:09.412747+00:00"
+        },
+        {
+          "url": "https://nemoequipment.com/products/dagger-osmo",
+          "hash": "337396a27afe7d6e",
+          "detected_at": "2026-12-25T12:23:09.412776+00:00"
+        },
+        {
+          "url": "https://nemoequipment.com/products/hornet-osmo",
+          "hash": "6317f10c028c808a",
+          "detected_at": "2026-12-25T12:23:09.412802+00:00"
+        },
         {
           "url": "https://nemoequipment.com/products/vantage-26-liter-endless-promise-backpack-2025",
           "hash": "b4501eaaa51fe5d4",
@@ -9853,7 +10223,7 @@
       ]
     },
     "hyperlite-mountain-gear": {
-      "last_check": "2026-12-25T09:07:55.587957+00:00",
+      "last_check": "2026-12-25T12:23:11.203594+00:00",
       "items": [
         {
           "url": "https://www.hyperlitemountaingear.com/products/unbound-removable-hip-belt",
@@ -9873,8 +10243,148 @@
       ]
     },
     "zpacks": {
-      "last_check": "2026-12-25T09:08:02.761746+00:00",
+      "last_check": "2026-12-25T12:23:18.613075+00:00",
       "items": [
+        {
+          "url": "https://zpacks.com/products/plex-solo-pro-tent",
+          "hash": "9e120f8d846ef2ce",
+          "detected_at": "2026-12-25T12:23:18.612344+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/altaplex-pro-tent",
+          "hash": "cd8438b93655471c",
+          "detected_at": "2026-12-25T12:23:18.612420+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/duplex-tent",
+          "hash": "9ca19751ae2863bc",
+          "detected_at": "2026-12-25T12:23:18.612453+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/pivot-trio-tent",
+          "hash": "2b3cf8059148588a",
+          "detected_at": "2026-12-25T12:23:18.612476+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/triplex-pro-tent",
+          "hash": "5e52ecc81fb0e5e8",
+          "detected_at": "2026-12-25T12:23:18.612496+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/duplex-pro-tent",
+          "hash": "ee4649c0ec942857",
+          "detected_at": "2026-12-25T12:23:18.612515+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/pivot-duo-tent",
+          "hash": "bdb7300a8080036d",
+          "detected_at": "2026-12-25T12:23:18.612535+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/pivot-solo-tent",
+          "hash": "1e2e6f12802565fe",
+          "detected_at": "2026-12-25T12:23:18.612568+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/free-zip-3p-freestanding-tent",
+          "hash": "8989bf84e6045bfe",
+          "detected_at": "2026-12-25T12:23:18.612594+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/big-ass-camp-tarp-10-x-13",
+          "hash": "71a443c7285dcf11",
+          "detected_at": "2026-12-25T12:23:18.612623+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/hexamid-pocket-tarp-w-doors",
+          "hash": "91e5416737f02130",
+          "detected_at": "2026-12-25T12:23:18.612751+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/free-zip-2p-tent",
+          "hash": "1873c177169df6f0",
+          "detected_at": "2026-12-25T12:23:18.612790+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/plex-solo-tent",
+          "hash": "258280cbcbc04a24",
+          "detected_at": "2026-12-25T12:23:18.612825+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/single-replacement-flex-tent-pole",
+          "hash": "9ac0b9f26993e601",
+          "detected_at": "2026-12-25T12:23:18.612841+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/duplex-lite",
+          "hash": "0916f523660dae97",
+          "detected_at": "2026-12-25T12:23:18.612859+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/offset-solo-tent",
+          "hash": "7c8f56b563a8f4e4",
+          "detected_at": "2026-12-25T12:23:18.612872+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/flex-pole-hardware-4x-tent-rings-2x-toggles-w-cord",
+          "hash": "1b0bb75955a85bc4",
+          "detected_at": "2026-12-25T12:23:18.612885+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/offset-trio-tent-obs",
+          "hash": "787a850d01e3bb9d",
+          "detected_at": "2026-12-25T12:23:18.612900+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/offset-duo-obs",
+          "hash": "f737906319cde7ac",
+          "detected_at": "2026-12-25T12:23:18.612913+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/duplex-zip-tent-obs",
+          "hash": "2dd32452b7b1b019",
+          "detected_at": "2026-12-25T12:23:18.612926+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/plexsolo-tent",
+          "hash": "4c938f298066e8b9",
+          "detected_at": "2026-12-25T12:23:18.612939+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/flat-tarp-7-x-9-w-8-loops",
+          "hash": "858e38853ab58d81",
+          "detected_at": "2026-12-25T12:23:18.612953+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/shelters",
+          "hash": "6086f1a2bbd7f8e7",
+          "detected_at": "2026-12-25T12:23:18.612970+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/altaplex-tent",
+          "hash": "0cd0c84caadac8e6",
+          "detected_at": "2026-12-25T12:23:18.612984+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/triplex-zip-tent-obs",
+          "hash": "d1dc80ea249f0d01",
+          "detected_at": "2026-12-25T12:23:18.612997+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/60-carbon-fiber-tent-pole",
+          "hash": "14a6e6729bcb4409",
+          "detected_at": "2026-12-25T12:23:18.613009+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/48-carbon-fiber-tent-pole",
+          "hash": "30a45b4b8f2f0d75",
+          "detected_at": "2026-12-25T12:23:18.613048+00:00"
+        },
+        {
+          "url": "https://zpacks.com/products/32-carbon-fiber-tent-pole",
+          "hash": "e07e6fbd1fa12e94",
+          "detected_at": "2026-12-25T12:23:18.613062+00:00"
+        },
         {
           "url": "https://zpacks.com/products/zpacks-foldable-trail-hat-5-panel",
           "hash": "608ca9827bd6f7f6",
@@ -10158,7 +10668,7 @@
       ]
     },
     "gossamer-gear": {
-      "last_check": "2026-12-25T09:08:04.640353+00:00",
+      "last_check": "2026-12-25T12:23:20.458648+00:00",
       "items": [
         {
           "url": "https://www.gossamergear.com/products/the-crotch-pot",
@@ -10244,6 +10754,1061 @@
           "url": "https://www.gossamergear.com/products/2025-vagabond-jet",
           "hash": "bd3572df301562e0",
           "detected_at": "2026-10-29T09:10:15.745904+00:00"
+        }
+      ]
+    },
+    "msr": {
+      "last_check": "2026-12-25T12:23:24.116032+00:00",
+      "items": [
+        {
+          "url": "https://www.msrgear.com/products/hubba-hubba-hd-1-person-backpacking-tent",
+          "hash": "53af36a08a906c23",
+          "detected_at": "2026-12-25T12:23:24.115347+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/hubba-hubba-hd-2-person-backpacking-tent",
+          "hash": "66aafab2ad52f88c",
+          "detected_at": "2026-12-25T12:23:24.115425+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/hubba-hubba-hd-3-person-backpacking-tent",
+          "hash": "d65701baa3dbadf5",
+          "detected_at": "2026-12-25T12:23:24.115464+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/elixir-1-backpacking-tent",
+          "hash": "abfdc3b2f090d0d5",
+          "detected_at": "2026-12-25T12:23:24.115488+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/elixir-4-backpacking-tent",
+          "hash": "c19d1bf6ec307261",
+          "detected_at": "2026-12-25T12:23:24.115511+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/elixir-3-backpacking-tent",
+          "hash": "01b7b37ca4b0b261",
+          "detected_at": "2026-12-25T12:23:24.115541+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/elixir-2-backpacking-tent",
+          "hash": "170367c721b1cdb7",
+          "detected_at": "2026-12-25T12:23:24.115571+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/access-3-three-person-four-season-ski-touring-tent-na",
+          "hash": "f6f8727d6b0f87a2",
+          "detected_at": "2026-12-25T12:23:24.115601+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/access-2-two-person-four-season-ski-touring-tent",
+          "hash": "a0b4129a2c88e963",
+          "detected_at": "2026-12-25T12:23:24.115636+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/front-range-4-person-ultralight-tarp-shelter",
+          "hash": "1bd9022c9ace07c9",
+          "detected_at": "2026-12-25T12:23:24.115670+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/freelite-1-person-ultralight-backpacking-tent",
+          "hash": "11cf5e8d858d9ee9",
+          "detected_at": "2026-12-25T12:23:24.115708+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/access-1-ultralight-four-season-solo-tent",
+          "hash": "43ecb9c8b9440e99",
+          "detected_at": "2026-12-25T12:23:24.115740+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/hubba-hubba-lt-3-person-tent",
+          "hash": "2adbb8272da68adc",
+          "detected_at": "2026-12-25T12:23:24.115771+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/hubba-hubba-lt-1-person-backpacking-tent",
+          "hash": "68a2f238b1ee923f",
+          "detected_at": "2026-12-25T12:23:24.115803+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/hubba-hubba-lt-2-person-tent",
+          "hash": "f3f271a4abff5b4c",
+          "detected_at": "2026-12-25T12:23:24.115834+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/remote-2-two-person-mountaineering-tent",
+          "hash": "f0f9a9ac89e063af",
+          "detected_at": "2026-12-25T12:23:24.115864+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/remote-3-three-person-mountaineering-tent",
+          "hash": "cdea88245fe73734",
+          "detected_at": "2026-12-25T12:23:24.115895+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/advance-pro-2-ultralight-2-person-4-season-tent",
+          "hash": "af9e6107dc824d1f",
+          "detected_at": "2026-12-25T12:23:24.115925+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/freelite-3-person-ultralight-backpacking-tent",
+          "hash": "434acc78f81bdcab",
+          "detected_at": "2026-12-25T12:23:24.115959+00:00"
+        },
+        {
+          "url": "https://www.msrgear.com/products/freelite-2-person-ultralight-backpacking-tent",
+          "hash": "2638e7b1416f37a8",
+          "detected_at": "2026-12-25T12:23:24.115991+00:00"
+        }
+      ]
+    },
+    "durston-gear": {
+      "last_check": "2026-12-25T12:23:25.948346+00:00",
+      "items": [
+        {
+          "url": "https://durstongear.com/products/kakwa-40-ultralight-backpack",
+          "hash": "5e9e3ad5811202d7",
+          "detected_at": "2026-12-25T12:23:25.946696+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/tent-stakes",
+          "hash": "aeafa1425828ac27",
+          "detected_at": "2026-12-25T12:23:25.946945+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/spare-tent-parts",
+          "hash": "e486c4b693351ce6",
+          "detected_at": "2026-12-25T12:23:25.946980+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/spare-x-mid-pro-parts",
+          "hash": "0625c9aa590d5b11",
+          "detected_at": "2026-12-25T12:23:25.947003+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/spare-x-mid-2-solid-parts",
+          "hash": "db06218afe1cdff1",
+          "detected_at": "2026-12-25T12:23:25.947635+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/spare-x-mid-1-solid-parts",
+          "hash": "d6a8a4db1c49af57",
+          "detected_at": "2026-12-25T12:23:25.947800+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/spare-x-mid-2-parts",
+          "hash": "6420df8108597089",
+          "detected_at": "2026-12-25T12:23:25.947925+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/spare-x-mid-1-parts",
+          "hash": "24163603538660c7",
+          "detected_at": "2026-12-25T12:23:25.948074+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/x-dome-pro-2-superlight-tent-dyneema",
+          "hash": "ca15908b01906f04",
+          "detected_at": "2026-12-25T12:23:25.948180+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/x-dome-pro-1-plus-superlight-tent-dyneema",
+          "hash": "b54e88aaeb8b0c53",
+          "detected_at": "2026-12-25T12:23:25.948211+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/x-dome-1-plus-ultralight-backpacking-tent",
+          "hash": "34043411f91a1083",
+          "detected_at": "2026-12-25T12:23:25.948254+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/x-dome-2-ultralight-tent",
+          "hash": "9c5deb0743795a12",
+          "detected_at": "2026-12-25T12:23:25.948280+00:00"
+        },
+        {
+          "url": "https://durstongear.com/products/x-mid-pro-plus-tent-ultralight-thruhiking",
+          "hash": "6b51d30c9e6ba4a5",
+          "detected_at": "2026-12-25T12:23:25.948306+00:00"
+        }
+      ]
+    },
+    "six-moon-designs": {
+      "last_check": "2026-12-25T12:23:34.775264+00:00",
+      "items": [
+        {
+          "url": "https://www.sixmoondesigns.com/products/lunar-orbiter-tent",
+          "hash": "c1bcdcf0b7cb15a1",
+          "detected_at": "2026-12-25T12:23:34.775156+00:00"
+        },
+        {
+          "url": "https://www.sixmoondesigns.com/products/lunar-solo-tent",
+          "hash": "9d3ae2bd2b38a8bc",
+          "detected_at": "2026-12-25T12:23:34.775236+00:00"
+        }
+      ]
+    },
+    "warmpeace": {
+      "last_check": "2026-12-25T12:23:40.117066+00:00",
+      "items": [
+        {
+          "url": "https://www.warmpeace.cz/spacak-scale-quil-215-615276",
+          "hash": "024c54658707e59b",
+          "detected_at": "2026-12-25T12:23:40.115780+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-spacer-600-614843",
+          "hash": "ebfb86de08816cde",
+          "detected_at": "2026-12-25T12:23:40.115932+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-spacer-300-614840",
+          "hash": "731a43a642df49dd",
+          "detected_at": "2026-12-25T12:23:40.116056+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-viking-1200-613113",
+          "hash": "fa7796b5d7fd9d61",
+          "detected_at": "2026-12-25T12:23:40.116149+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spaci-pytel-viking-900-509501",
+          "hash": "1469fa7d64fb390c",
+          "detected_at": "2026-12-25T12:23:40.116230+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-viking-600-613127",
+          "hash": "6f3d5daaaa0e9bf8",
+          "detected_at": "2026-12-25T12:23:40.116320+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-viking-300-613137",
+          "hash": "8f68cb5b59d2f17e",
+          "detected_at": "2026-12-25T12:23:40.116410+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-solitaire-1000-508759",
+          "hash": "0ec4a5ea7bb8f35e",
+          "detected_at": "2026-12-25T12:23:40.116500+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-solitaire-500-royal-blue-black-508760",
+          "hash": "96c9be0ceddb6a21",
+          "detected_at": "2026-12-25T12:23:40.116593+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-solitaire-250-508761",
+          "hash": "f546da2af596326f",
+          "detected_at": "2026-12-25T12:23:40.116693+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-horizont-1400-613639",
+          "hash": "d2128cfc2e6e8baa",
+          "detected_at": "2026-12-25T12:23:40.116782+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-scale-200-613614",
+          "hash": "5230ceaeddbd6ece",
+          "detected_at": "2026-12-25T12:23:40.116874+00:00"
+        },
+        {
+          "url": "https://www.warmpeace.cz/spacak-quilt-300-613899",
+          "hash": "e16c30cccc057f88",
+          "detected_at": "2026-12-25T12:23:40.116966+00:00"
+        }
+      ]
+    },
+    "sir-joseph": {
+      "last_check": "2026-12-25T12:23:47.701917+00:00",
+      "items": [
+        {
+          "url": "https://www.sirjoseph.cz/shop/kiki-wool/",
+          "hash": "6a393bef373a3f0d",
+          "detected_at": "2026-12-25T12:23:47.698693+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/rimo-iii-400/",
+          "hash": "e730a6c633c8306c",
+          "detected_at": "2026-12-25T12:23:47.698856+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/vombat-650/",
+          "hash": "3ad1178ed6b61318",
+          "detected_at": "2026-12-25T12:23:47.698977+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/looping-iii-1200/",
+          "hash": "538a304b1348251d",
+          "detected_at": "2026-12-25T12:23:47.699109+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/looping-iii-900/",
+          "hash": "907bb61a39470e35",
+          "detected_at": "2026-12-25T12:23:47.699235+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/looping-iii-500/",
+          "hash": "9c5699fd0206e7dd",
+          "detected_at": "2026-12-25T12:23:47.699359+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/erratic-plus-iii-1000/",
+          "hash": "13eaca5d73fd1b85",
+          "detected_at": "2026-12-25T12:23:47.699482+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/erratic-plus-iii-850/",
+          "hash": "929d0b44ebcb5238",
+          "detected_at": "2026-12-25T12:23:47.699613+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/pumori-800-quilt/",
+          "hash": "abbe74d32deb9fbe",
+          "detected_at": "2026-12-25T12:23:47.699734+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/koteka-iii-850/",
+          "hash": "644b75fe6b430725",
+          "detected_at": "2026-12-25T12:23:47.699842+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/koteka-iii-500/",
+          "hash": "28d66c0a7bbe8160",
+          "detected_at": "2026-12-25T12:23:47.699960+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/koteka-iii-290/",
+          "hash": "e9c02a2a99673cda",
+          "detected_at": "2026-12-25T12:23:47.700088+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/paine-ii-900/",
+          "hash": "5bd273ccf77e805b",
+          "detected_at": "2026-12-25T12:23:47.700205+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/paine-ii-600/",
+          "hash": "51e004332fcdf790",
+          "detected_at": "2026-12-25T12:23:47.700326+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/paine-ii-400/",
+          "hash": "e349f0d1237a4584",
+          "detected_at": "2026-12-25T12:23:47.700449+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/minimis-ii-320/",
+          "hash": "8e23e543f9b30219",
+          "detected_at": "2026-12-25T12:23:47.700570+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/minimis-290-quilt/",
+          "hash": "c3dd9b3533f57e24",
+          "detected_at": "2026-12-25T12:23:47.700694+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/rimo-iii-1000/",
+          "hash": "dccd8383d12a49b9",
+          "detected_at": "2026-12-25T12:23:47.700813+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/rimo-iii-850/",
+          "hash": "9ed7b6777731f06d",
+          "detected_at": "2026-12-25T12:23:47.700940+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/rimo-iii-600/",
+          "hash": "1d2f78741e85718e",
+          "detected_at": "2026-12-25T12:23:47.701075+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/rimo-scout-iii-1100/",
+          "hash": "9ace5b1a40da1dff",
+          "detected_at": "2026-12-25T12:23:47.701199+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/rimo-scout-iii-950/",
+          "hash": "13684685531fc35d",
+          "detected_at": "2026-12-25T12:23:47.701331+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/rimo-scout-iii-700/",
+          "hash": "b444caceafbce475",
+          "detected_at": "2026-12-25T12:23:47.701460+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/tonka/",
+          "hash": "c469f29019ed9793",
+          "detected_at": "2026-12-25T12:23:47.701585+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/kiki-down/",
+          "hash": "d73bb6214f2dfa78",
+          "detected_at": "2026-12-25T12:23:47.701701+00:00"
+        },
+        {
+          "url": "https://www.sirjoseph.cz/shop/teton-560-quilt/",
+          "hash": "16a0daa172e7752f",
+          "detected_at": "2026-12-25T12:23:47.701817+00:00"
+        }
+      ]
+    },
+    "husky": {
+      "last_check": "2026-12-25T12:23:51.862235+00:00",
+      "items": [
+        {
+          "url": "https://www.huskycz.cz/motar-10-c-blue",
+          "hash": "7862b48d8cbb7dc6",
+          "detected_at": "2026-12-25T12:23:51.859359+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/ladies-majesty-s24-light-blue",
+          "hash": "a265f182883f07c6",
+          "detected_at": "2026-12-25T12:23:51.859526+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/ladies-majesty-s24-pink",
+          "hash": "8e192e40b88b3e0c",
+          "detected_at": "2026-12-25T12:23:51.859648+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/mantilla-s24-dark-blue",
+          "hash": "89f6b6570d4720c4",
+          "detected_at": "2026-12-25T12:23:51.859660+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/spacaky-ultralight-musset-short-s24-dark-blue",
+          "hash": "7e1a18ead67056b9",
+          "detected_at": "2026-12-25T12:23:51.859784+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/mini-s24-bordo",
+          "hash": "fa3250139f73d7f8",
+          "detected_at": "2026-12-25T12:23:51.859928+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/spacaky-perove-dexter-short-s24-blue-orange",
+          "hash": "a23ce150796a8abf",
+          "detected_at": "2026-12-25T12:23:51.860051+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/drumy-s24-blue-grey",
+          "hash": "9fef5780bbf25358",
+          "detected_at": "2026-12-25T12:23:51.860181+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/spacaky-thermopro-fraser-w25-blue-grey",
+          "hash": "e6bb23d00936ea8f",
+          "detected_at": "2026-12-25T12:23:51.860286+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/spacaky-thermopro-fleury-w25-blue-turquoise",
+          "hash": "31518fdb54f52a07",
+          "detected_at": "2026-12-25T12:23:51.860393+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/fuego-w25-blue-mustard",
+          "hash": "d0b4316bcd2f1a2c",
+          "detected_at": "2026-12-25T12:23:51.860485+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/enjoy-long-s24-blue-orange",
+          "hash": "75aea55a30649ed9",
+          "detected_at": "2026-12-25T12:23:51.860569+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/enjoy-short-s24-blue-orange",
+          "hash": "fdec1db4a389ab3e",
+          "detected_at": "2026-12-25T12:23:51.860667+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/enemy-s24-blue",
+          "hash": "f8274f9b4262023f",
+          "detected_at": "2026-12-25T12:23:51.860757+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/spacaky-dekove-gala-0-c-seda-zelena",
+          "hash": "1e865be3801a802d",
+          "detected_at": "2026-12-25T12:23:51.860848+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/gala-s24-grey",
+          "hash": "ffaaa2499d59ae2a",
+          "detected_at": "2026-12-25T12:23:51.860932+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/weekend-kids-galy-10-c-red",
+          "hash": "784b32060f337ea8",
+          "detected_at": "2026-12-25T12:23:51.860939+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/ladies-majesty-s24-light-blue",
+          "hash": "a265f182883f07c6",
+          "detected_at": "2026-12-25T12:23:51.861066+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/ember-ladies-s24-blue-pink",
+          "hash": "402db277e0fd1947",
+          "detected_at": "2026-12-25T12:23:51.861073+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/ladies-majesty-s24-pink",
+          "hash": "8e192e40b88b3e0c",
+          "detected_at": "2026-12-25T12:23:51.861176+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/super-light-2-0-cover-black",
+          "hash": "05f5ada14430e057",
+          "detected_at": "2026-12-25T12:23:51.861183+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/yate-underquilt-nesto-viz-obrazek",
+          "hash": "9d171b157c8fac0f",
+          "detected_at": "2026-12-25T12:23:51.861299+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/trekmates-bivakovaci-pytel-emergency-bivi-oranzova",
+          "hash": "eadc487e1c5e506d",
+          "detected_at": "2026-12-25T12:23:51.861405+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/kids-magic-s24-blue-mustard",
+          "hash": "88d3d17700a7273d",
+          "detected_at": "2026-12-25T12:23:51.861520+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/kids-magic-s24-blue-purple",
+          "hash": "ccc8c5bb43d1ce65",
+          "detected_at": "2026-12-25T12:23:51.861608+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/kids-merlot-s24-mint",
+          "hash": "952d9a643429cf2e",
+          "detected_at": "2026-12-25T12:23:51.861616+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/trekmates-bavlnena-modra",
+          "hash": "eb767161c604a2eb",
+          "detected_at": "2026-12-25T12:23:51.861699+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/double-zip-10000-mm-bivakovaci-pytel-levy-khaki",
+          "hash": "882a99f3a8ffa7a0",
+          "detected_at": "2026-12-25T12:23:51.861796+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/yate-underquilt-nesto-viz-obrazek",
+          "hash": "9d171b157c8fac0f",
+          "detected_at": "2026-12-25T12:23:51.861924+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/lightest-hammock-forest-green",
+          "hash": "93fbc03f2b02b548",
+          "detected_at": "2026-12-25T12:23:51.861930+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/compact-burgundy",
+          "hash": "06a7206eddb14314",
+          "detected_at": "2026-12-25T12:23:51.862052+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/spacaky-dekove-gala-0-c-seda-zelena",
+          "hash": "1e865be3801a802d",
+          "detected_at": "2026-12-25T12:23:51.862138+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/gizmo-s24-dark-blue",
+          "hash": "37b2824413974e2b",
+          "detected_at": "2026-12-25T12:23:51.862145+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/gizmo-s24-mustard",
+          "hash": "2a6930542e5117bc",
+          "detected_at": "2026-12-25T12:23:51.862229+00:00"
+        }
+      ]
+    },
+    "pinguin": {
+      "last_check": "2026-12-25T12:23:54.246283+00:00",
+      "items": [
+        {
+          "url": "https://www.pinguin.cz/lava-250",
+          "hash": "c8d850dee145c2a0",
+          "detected_at": "2026-12-25T12:23:54.243374+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/lava-350",
+          "hash": "bd34965a371f9a39",
+          "detected_at": "2026-12-25T12:23:54.243546+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/magma-900",
+          "hash": "271204af2f0aa08b",
+          "detected_at": "2026-12-25T12:23:54.243654+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/magma-1000",
+          "hash": "9a0a9e63ea07942f",
+          "detected_at": "2026-12-25T12:23:54.243741+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/blaze-400",
+          "hash": "3049cd4d0cfc3959",
+          "detected_at": "2026-12-25T12:23:54.243832+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/blaze-700",
+          "hash": "59931e62539b83c1",
+          "detected_at": "2026-12-25T12:23:54.243911+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/lite_mummy",
+          "hash": "c7ce292af16542f8",
+          "detected_at": "2026-12-25T12:23:54.243988+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/micra",
+          "hash": "8829b2de25f0e49b",
+          "detected_at": "2026-12-25T12:23:54.244108+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/topas",
+          "hash": "10c1674adb96cf8a",
+          "detected_at": "2026-12-25T12:23:54.244204+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/spirit-ccs",
+          "hash": "e9502444fc54b9dc",
+          "detected_at": "2026-12-25T12:23:54.244290+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/expert",
+          "hash": "a514d441a10c57b7",
+          "detected_at": "2026-12-25T12:23:54.244374+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/tramp-pfm",
+          "hash": "437b5bd2e87e7ea5",
+          "detected_at": "2026-12-25T12:23:54.244461+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/savana-pfm",
+          "hash": "199917cd009818f4",
+          "detected_at": "2026-12-25T12:23:54.244540+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/savana-lady-pfm",
+          "hash": "37d6d21c2d271293",
+          "detected_at": "2026-12-25T12:23:54.244633+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/savana_junior-pfm",
+          "hash": "274c387df30a07f2",
+          "detected_at": "2026-12-25T12:23:54.244719+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/mistral-pfm",
+          "hash": "0c3e6d0584197ff0",
+          "detected_at": "2026-12-25T12:23:54.244815+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/mistral-lady-pfm",
+          "hash": "cfa91b1b99c7f46b",
+          "detected_at": "2026-12-25T12:23:54.244898+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/mistral-junior-pfm",
+          "hash": "dcabdb86ea671e16",
+          "detected_at": "2026-12-25T12:23:54.244995+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/comfort-pfm",
+          "hash": "4976d1ffc7c57217",
+          "detected_at": "2026-12-25T12:23:54.245104+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/comfort-lady-pfm",
+          "hash": "ac9fbca0bd047abd",
+          "detected_at": "2026-12-25T12:23:54.245196+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/comfort-junior-pfm",
+          "hash": "00b6a0ae09ec2429",
+          "detected_at": "2026-12-25T12:23:54.245294+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/trekking-pfm",
+          "hash": "97d2a088c690a631",
+          "detected_at": "2026-12-25T12:23:54.245391+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/blizzard-pfm",
+          "hash": "4d0f1dce9bf2a6a8",
+          "detected_at": "2026-12-25T12:23:54.245480+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/blizzard-wide-pfm",
+          "hash": "ec682648b8ca4d09",
+          "detected_at": "2026-12-25T12:23:54.245568+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/blizzard-junior-pfm",
+          "hash": "f80f716aa1b13873",
+          "detected_at": "2026-12-25T12:23:54.245653+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/safari-pfm",
+          "hash": "eae8630be2024155",
+          "detected_at": "2026-12-25T12:23:54.245743+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/travel-pfm",
+          "hash": "0b97475adf08db38",
+          "detected_at": "2026-12-25T12:23:54.245834+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/magma-630",
+          "hash": "a1f58022baf85383",
+          "detected_at": "2026-12-25T12:23:54.245916+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/lite_blanket",
+          "hash": "23e3c1b10dc8ddd0",
+          "detected_at": "2026-12-25T12:23:54.245996+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/liner-blanket",
+          "hash": "71cd514d3028d020",
+          "detected_at": "2026-12-25T12:23:54.246089+00:00"
+        },
+        {
+          "url": "https://www.pinguin.cz/liner-mummy",
+          "hash": "66d534d4dfaab3b4",
+          "detected_at": "2026-12-25T12:23:54.246192+00:00"
+        }
+      ]
+    },
+    "yate": {
+      "last_check": "2026-12-25T12:23:57.072534+00:00",
+      "items": [
+        {
+          "url": "https://www.yate.cz/yate-anseris-700--spaci-pytel-perovy-l--vak-na-ulozeni/",
+          "hash": "e68b898f509d9ebb",
+          "detected_at": "2026-12-25T12:23:57.071031+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/yate-anaso-500--seda-petrolejova--spaci-pytel-xl-vak-na-ulozeni/",
+          "hash": "387f4f8216e547a4",
+          "detected_at": "2026-12-25T12:23:57.071233+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/yate-anaso-500--petrolejova--seda--spaci-pytel-xl-vak-na-ulozeni/",
+          "hash": "413cbd3db4086541",
+          "detected_at": "2026-12-25T12:23:57.071364+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/yate-anseris-900--spaci-pytel-perovy-xl--vak-na-ulozeni/",
+          "hash": "1118082a8797ff38",
+          "detected_at": "2026-12-25T12:23:57.071504+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/yate-mons-200-spaci-pytel-dute-vlakno-l/",
+          "hash": "025bc82545aaebb2",
+          "detected_at": "2026-12-25T12:23:57.071639+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/yate-mons-500-spaci-pytel-dute-vlakno-m/",
+          "hash": "566b273db25387f9",
+          "detected_at": "2026-12-25T12:23:57.071754+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/yate-anseris-700-heat--spaci-pytel--l--200x80x50--vak/",
+          "hash": "472a0b0e9f456a3c",
+          "detected_at": "2026-12-25T12:23:57.071863+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/highlander-creature-spaci-pytel-detsky-cervena/",
+          "hash": "f0e818b6d385493f",
+          "detected_at": "2026-12-25T12:23:57.071987+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/highlander-creature-spaci-pytel-detsky-oranzovy/",
+          "hash": "d9debad207fb6b8f",
+          "detected_at": "2026-12-25T12:23:57.072116+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/highlander-creature-spaci-pytel-detsky-zelena/",
+          "hash": "f0bef24263cedb2e",
+          "detected_at": "2026-12-25T12:23:57.072230+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/highlander-creature-spaci-pytel-detsky-modra/",
+          "hash": "b5177f2dcdfb68b4",
+          "detected_at": "2026-12-25T12:23:57.072330+00:00"
+        },
+        {
+          "url": "https://www.yate.cz/highlander-creature-spaci-pytel-detsky-cerna/",
+          "hash": "57099d8922d0b18d",
+          "detected_at": "2026-12-25T12:23:57.072426+00:00"
+        }
+      ]
+    },
+    "nitecore": {
+      "last_check": "2026-12-25T12:24:01.255936+00:00",
+      "items": [
+        {
+          "url": "https://nitecorestore.com/products/summit10-cold-resistant-usbc-power-bank",
+          "hash": "c7984af0e5d8b9d2",
+          "detected_at": "2026-12-25T12:24:01.252999+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/summit-air-extreme-cold-power-bank",
+          "hash": "636d1160c77ee0b3",
+          "detected_at": "2026-12-25T12:24:01.253239+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/carbo20-usbc-fast-charge-powerbank",
+          "hash": "22ad18776b153284",
+          "detected_at": "2026-12-25T12:24:01.253418+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/pocket5-magnetic-powerbank-with-built-in-cable",
+          "hash": "9254017acea4e933",
+          "detected_at": "2026-12-25T12:24:01.253591+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nb10000gen4-usbc-lightweight-power-bank",
+          "hash": "cd8d3a37b8b603bc",
+          "detected_at": "2026-12-25T12:24:01.253770+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/carbo-10000-gen2-power-bank",
+          "hash": "e29e9a308cde3645",
+          "detected_at": "2026-12-25T12:24:01.253944+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nb-plus-10000mah-lightweight-power-bank",
+          "hash": "7025ccec89011013",
+          "detected_at": "2026-12-25T12:24:01.254145+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nb-air-ultra-lightweight-usbc-power-bank",
+          "hash": "dad393dc1f91caf9",
+          "detected_at": "2026-12-25T12:24:01.254309+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/pocket-10000-usbc-power-bank-with-built-in-cable",
+          "hash": "e8e5b599cd21c586",
+          "detected_at": "2026-12-25T12:24:01.254486+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nitecore-nb20000-gen-3-dual-usb-c-power-bank",
+          "hash": "eebf2fef5c8740aa",
+          "detected_at": "2026-12-25T12:24:01.254663+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nitecore-carbo-10000-lightweight-qc-10000mah-power-bank",
+          "hash": "605798d79d0e0ba9",
+          "detected_at": "2026-12-25T12:24:01.254826+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nitecore-carbon-battery-6k-usb-c-6000mah-power-bank",
+          "hash": "5332495c5e97a965",
+          "detected_at": "2026-12-25T12:24:01.255000+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nitecore-nb10000-gen-2-qc-dual-port-10000mah-power-bank",
+          "hash": "2c58e5ab06da4200",
+          "detected_at": "2026-12-25T12:24:01.255182+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nitecore-nw5000-magnetic-wireless-charging-and-usb-c-5000mah-power-bank",
+          "hash": "ba5e5f7935c4ece4",
+          "detected_at": "2026-12-25T12:24:01.255377+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nitecore-summit-10000-10000mah-low-temperature-power-bank",
+          "hash": "5b8ede4838f00b3f",
+          "detected_at": "2026-12-25T12:24:01.255570+00:00"
+        },
+        {
+          "url": "https://nitecorestore.com/products/nitecore-summit-20000-low-temperature-power-bank-20000mah",
+          "hash": "3fc5c90f8c67a3b5",
+          "detected_at": "2026-12-25T12:24:01.255753+00:00"
+        }
+      ]
+    },
+    "biolite": {
+      "last_check": "2026-12-25T12:24:03.038608+00:00",
+      "items": [
+        {
+          "url": "https://www.bioliteenergy.com/products/charge-100-max",
+          "hash": "dd109b50f879cc2e",
+          "detected_at": "2026-12-25T12:24:03.037861+00:00"
+        },
+        {
+          "url": "https://www.bioliteenergy.com/products/charge-80-pd",
+          "hash": "a184906761048f9c",
+          "detected_at": "2026-12-25T12:24:03.038097+00:00"
+        },
+        {
+          "url": "https://www.bioliteenergy.com/products/charge-20-pd",
+          "hash": "24b56a9840c7333a",
+          "detected_at": "2026-12-25T12:24:03.038273+00:00"
+        },
+        {
+          "url": "https://www.bioliteenergy.com/products/charge-40-pd",
+          "hash": "ea11c2c6eebbeb21",
+          "detected_at": "2026-12-25T12:24:03.038439+00:00"
+        }
+      ]
+    },
+    "goal-zero": {
+      "last_check": "2026-12-25T12:24:06.701201+00:00",
+      "items": [
+        {
+          "url": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
+          "hash": "f6808665ddfd21fc",
+          "detected_at": "2026-12-25T12:24:06.699703+00:00"
+        },
+        {
+          "url": "https://www.goalzero.com/products/new-sherpa-100pd-wireless-power-bank",
+          "hash": "5b5a33906b76dc96",
+          "detected_at": "2026-12-25T12:24:06.700252+00:00"
+        },
+        {
+          "url": "https://www.goalzero.com/products/venture-35-power-bank",
+          "hash": "301942e101aa18c1",
+          "detected_at": "2026-12-25T12:24:06.700709+00:00"
+        },
+        {
+          "url": "https://www.goalzero.com/products/venture-75-power-bank",
+          "hash": "18f26c9ed95ced78",
+          "detected_at": "2026-12-25T12:24:06.700781+00:00"
+        },
+        {
+          "url": "https://www.goalzero.com/products/flip-36-power-bank",
+          "hash": "a09d82bbe94662f7",
+          "detected_at": "2026-12-25T12:24:06.700861+00:00"
+        },
+        {
+          "url": "https://www.goalzero.com/products/flip-24-power-bank",
+          "hash": "1dca270374235d2d",
+          "detected_at": "2026-12-25T12:24:06.700957+00:00"
+        },
+        {
+          "url": "https://www.goalzero.com/products/flip-12-power-bank",
+          "hash": "5ace3e88b59bf27a",
+          "detected_at": "2026-12-25T12:24:06.701033+00:00"
+        }
+      ]
+    },
+    "sunslice": {
+      "last_check": "2026-12-25T12:24:08.939812+00:00",
+      "items": [
+        {
+          "url": "https://www.sunslice-solar.com/products/gravity-20-extreme-pro-20000-mah",
+          "hash": "c2f5fee7754af021",
+          "detected_at": "2026-12-25T12:24:08.937726+00:00"
+        },
+        {
+          "url": "https://www.sunslice-solar.com/products/gravity-10-extreme-10000-mah",
+          "hash": "2510f60b9214ae07",
+          "detected_at": "2026-12-25T12:24:08.938192+00:00"
+        },
+        {
+          "url": "https://www.sunslice-solar.com/products/electron-solar-power-bank",
+          "hash": "eb7538ad583dbc0e",
+          "detected_at": "2026-12-25T12:24:08.938516+00:00"
+        },
+        {
+          "url": "https://www.sunslice-solar.com/products/gravity-20000-power-bank",
+          "hash": "1c03d7b38b828787",
+          "detected_at": "2026-12-25T12:24:08.938723+00:00"
+        },
+        {
+          "url": "https://www.sunslice-solar.com/products/gravity-10000-mah-power-bank",
+          "hash": "973d59d45bd42b8d",
+          "detected_at": "2026-12-25T12:24:08.939010+00:00"
+        },
+        {
+          "url": "https://www.sunslice-solar.com/products/gravity-5000-mah-power-bank",
+          "hash": "7b467782b7669419",
+          "detected_at": "2026-12-25T12:24:08.939333+00:00"
+        },
+        {
+          "url": "https://www.sunslice-solar.com/products/photon-solar-power-bank-for-phone",
+          "hash": "749e0e5c247ffc5a",
+          "detected_at": "2026-12-25T12:24:08.939610+00:00"
+        }
+      ]
+    },
+    "xtorm": {
+      "last_check": "2026-12-25T12:24:11.225963+00:00",
+      "items": [
+        {
+          "url": "https://www.xtorm.eu/products/go2-powerbank-solar-flashlight-10000mah-15w",
+          "hash": "5c1bb4b508149a33",
+          "detected_at": "2026-12-25T12:24:11.224671+00:00"
+        },
+        {
+          "url": "https://www.xtorm.eu/products/flashlight-powerbank-10-500-mah",
+          "hash": "bb4b5558b93c625f",
+          "detected_at": "2026-12-25T12:24:11.224927+00:00"
+        },
+        {
+          "url": "https://www.xtorm.eu/products/xtorm-xr201-xtreme-power-bank-rugged-20w-10-000-mah-outdoor-waterproof-with-flashlight-quick-charge-3-0",
+          "hash": "5377946584fbae64",
+          "detected_at": "2026-12-25T12:24:11.225087+00:00"
+        },
+        {
+          "url": "https://www.xtorm.eu/products/rugged-flashlight-powerbank-100w-40-000-mah",
+          "hash": "1e5efcbc47c4a2f7",
+          "detected_at": "2026-12-25T12:24:11.225344+00:00"
+        },
+        {
+          "url": "https://www.xtorm.eu/products/rugged-solar-powerbank-10-000-mah-20w",
+          "hash": "2f55f2d1dafe6b47",
+          "detected_at": "2026-12-25T12:24:11.225529+00:00"
+        },
+        {
+          "url": "https://www.xtorm.eu/products/xtorm-xr202-xtreme-power-bank-rugged-35w-20-000-mah-outdoor-waterproof-with-flashlight-quick-charge-3-0",
+          "hash": "6c7648d19d3cbf11",
+          "detected_at": "2026-12-25T12:24:11.225697+00:00"
+        }
+      ]
+    },
+    "viking": {
+      "last_check": "2026-12-25T12:24:13.994466+00:00",
+      "items": [
+        {
+          "url": "https://www.best-power.cz/energy/solarni-powerbanka-viking-tyr-iii/",
+          "hash": "a78d0d89df4f379a",
+          "detected_at": "2026-12-25T12:24:13.993414+00:00"
+        },
+        {
+          "url": "https://www.best-power.cz/energy/solarni-powerbanka-viking-tyr-ii/",
+          "hash": "f8692a4e3a8930ec",
+          "detected_at": "2026-12-25T12:24:13.993656+00:00"
+        },
+        {
+          "url": "https://www.best-power.cz/energy/solarni-powerbanka-viking-w24w-24000mah/",
+          "hash": "9a626c0390c840fa",
+          "detected_at": "2026-12-25T12:24:13.993808+00:00"
+        },
+        {
+          "url": "https://www.best-power.cz/energy/outdoorova-powerbanka-viking-vidar-ii/",
+          "hash": "d55d8e805394c7b1",
+          "detected_at": "2026-12-25T12:24:13.993970+00:00"
+        },
+        {
+          "url": "https://www.best-power.cz/energy/solarni-powerbanka-viking-tyr-i/",
+          "hash": "5496d51e7476776f",
+          "detected_at": "2026-12-25T12:24:13.994162+00:00"
+        },
+        {
+          "url": "https://www.best-power.cz/energy/outdoorova-powerbanka-viking-vidar-i/",
+          "hash": "4faa50e7ba97a068",
+          "detected_at": "2026-12-25T12:24:13.994300+00:00"
         }
       ]
     }
