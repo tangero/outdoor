@@ -10,6 +10,7 @@ import automat_lib as lib  # noqa: E402
 import hledanost  # noqa: E402
 import monitor  # noqa: E402
 import novinky  # noqa: E402
+import partneri  # noqa: E402
 import recenze  # noqa: E402
 import trideni  # noqa: E402
 
@@ -158,6 +159,20 @@ class Hledanost(unittest.TestCase):
                                "keywordMetrics": {"avgMonthlySearches": "70"}}, {"text": "neznámý"}])
         self.assertEqual(r[lib.dotaz_modelu("AirZone™ Trek 45:55")], 70)
         self.assertEqual((r["air zone trek"], r["neznámý"]), (70, 0))
+
+
+class Partneri(unittest.TestCase):
+    def test_vyber_z_feedu(self):
+        def polozka(i, cena, stav, web="https://www.kronium.cz"):
+            return (f"<entry><g:id>{i}</g:id><g:price>{cena}</g:price><g:availability>{stav}</g:availability>"
+                    f"<g:link>{web}/x/prod_1.html</g:link><g:image_link>{web}/a.jpg</g:image_link></entry>")
+        xml = ('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">'
+               + polozka("A", "2599 CZK", "in stock") + polozka("B", "799 CZK", "out of stock")
+               + polozka("C", "10 EUR", "in stock") + polozka("D", "5 CZK", "in stock", "https://jinam.cz") + "</feed>")
+        partner = {"web": "https://www.kronium.cz/",
+                   "produkty": [{"id": i, "nazev": i, "popis": ""} for i in "ABCDE"]}
+        out = partneri.vyber(partner, partneri.precti_feed(xml.encode()), lambda u, w: u)
+        self.assertEqual([(p["id"], p["cena"]) for p in out], [("A", "2\u00a0599\u00a0Kč")])
 
 
 if __name__ == "__main__":

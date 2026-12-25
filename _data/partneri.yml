@@ -1,0 +1,21 @@
+# Reklamní blok pod recenzemi a v rubrikách (_includes/partner.html).
+# Ceny, fotky a dostupnost stahuje denně scripts/partneri.py do _data/partneri_produkty.json.
+#   id: označení produktu ve feedu (g:id);  popis: vlastní krátký text jen z údajů výrobce
+#   aktivni: false  blok na celém webu vypne
+- klic: kronium
+  nazev: "Kronium.cz"
+  aktivni: true
+  nadpis: "Světlo na túru a do stanu"
+  web: "https://www.kronium.cz/"
+  feed: "https://www.kronium.cz/_XMLfeed2.php?target=google"
+  produkty:
+    - { id: HM23V20, nazev: "Čelovka Fenix HM23 V2.0", popis: "300 lm na jednu tužkovou baterii" }
+    - { id: HM51RV30C1150, nazev: "Čelovka Fenix HM51R Ruby V3.0", popis: "nabíjecí, 860 lm, i červené světlo" }
+    - { id: CL20RV20, nazev: "Lucerna Fenix CL20R V2.0", popis: "nabíjecí světlo do stanu a kempu" }
+    - { id: HL17R, nazev: "Čelovka Fenix HL17R", popis: "nabíjecí, 500 lm, váží 65 g" }
+    - { id: HM61RV30, nazev: "Čelovka Fenix HM61R Amber V3.0", popis: "nabíjecí, 1 800 lm, dosvit 195 m" }
+    - { id: E03RV20, nazev: "Svítilna Fenix E03R V2.0", popis: "nabíjecí na klíče, 500 lm, váží 30 g" }
+    - { id: HL16V2, nazev: "Čelovka Fenix HL16", popis: "450 lm na tři baterie AAA" }
+    - { id: HM65RTV20, nazev: "Čelovka Fenix HM65R-T V2.0", popis: "nabíjecí, dva reflektory, 1 600 lm" }
+    - { id: CL26RPRO, nazev: "Lucerna Fenix CL26R PRO", popis: "nabíjecí, poslouží i jako powerbanka" }
+    - { id: HL12RV20, nazev: "Čelovka Fenix HL12R V2.0", popis: "nabíjecí, 500 lm, váží 73 g" }

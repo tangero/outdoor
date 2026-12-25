@@ -59,6 +59,9 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   ruční přepis `rating_slug`) a rozbalovací seznam `zdroje`. „Naše akce“ plní `assets/js/promo.js`
   z `vibecoding.cz/api/active-promotion` (správa v admin/promo); bez odpovědi zůstane skrytý.
   Obě API vyžadují doménu webu v CORS allowlistu vibecoding.cz. Google AdSense je vypnutý.
+- **Reklamní blok Kronium.cz (`_includes/partner.html`, styly `prt*`):** pod recenzí a v rubrice, tři produkty z `_data/partneri.yml`
+  (vypnutí `aktivni: false`). Ceny a dostupnost bere denně `scripts/partneri.py` z feedu e-shopu do `_data/partneri_produkty.json`,
+  vyprodané vynechá. Odkazy musí mít `rel="sponsored"` a štítek „Reklama“. Na známky recenzí nemá vliv.
 - **Značky:** `_data/znacky.yml` (název, slug, prefixy modelu); pole `znacka` ve front matter
   recenzí i novinek; stránka `/znacky/`. Automat značku doplňuje sám (`lib.brand_of`).
 - **Stránka rubriky (`_layouts/category.liquid`, styly `kat-*`, skript `assets/js/katalog.js`):** katalog recenzí

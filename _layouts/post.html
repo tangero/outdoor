@@ -178,6 +178,10 @@ kategorie a alternativy; data karty počítá _plugins/srovnani.rb do page.srovn
         </div>
     </section>
     {% endif %}
+
+    {%- comment -%} Číslo dne v roce posouvá výběr produktů, ať na každé recenzi nejsou stejné {%- endcomment %}
+    {% assign den = page.date | date: "%-j" %}
+    {% include partner.html posun=den misto="recenze" %}
 </div>
 
 {%- if page.recenze_ld %}

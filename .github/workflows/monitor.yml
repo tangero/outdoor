@@ -91,10 +91,15 @@ jobs:
         if: env.REZIM == 'monitor'
         run: python scripts/novinky.py --pocet "$NOVINKY" --verbose
 
+      - name: Ceny reklamních produktů
+        if: env.REZIM == 'monitor'
+        continue-on-error: true
+        run: python scripts/partneri.py
+
       - name: Commit stavu
         if: env.REZIM == 'monitor'
         run: |
-          git add _automat/ _novinky/
+          git add _automat/ _novinky/ _data/partneri_produkty.json
           if git diff --cached --quiet; then
             echo "Beze změn."
           else

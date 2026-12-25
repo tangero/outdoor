@@ -144,6 +144,9 @@ Bez JavaScriptu se ukáže celá tabulka; filtry, řazení a „Načíst další
     </section>
     {% endif %}
 
+    {% assign delka = page.name | size %}
+    {% include partner.html posun=delka misto="rubrika" %}
+
     {% if k.clanky.size > 0 %}
     <section class="kat-clanky" aria-labelledby="kat-clanky-nadpis">
         <h2 id="kat-clanky-nadpis">{% if k.pocet > 0 %}Další články z rubriky{% else %}Články{% endif %}</h2>
