@@ -54,20 +54,30 @@ def nahled(url: str, web: str) -> str:
     return ""
 
 
-def vyber(partner: dict, feed: dict[str, dict], obrazek=nahled) -> list[dict]:
+def cena_text(cena: str) -> str:
+    """„2599 CZK“ → „2 599 Kč“, „999.90 CZK“ → „999,90 Kč“; jiná měna → prázdné."""
+    m = re.match(r"(\d+)(?:[.,](\d{1,2}))?\s*CZK$", cena)
+    if not m:
+        return ""
+    halere = (m[2] or "").ljust(2, "0")
+    return f"{int(m[1]):,}".replace(",", "\u00a0") + (f",{halere}" if int(halere) else "") + "\u00a0Kč"
+
+
+def vyber(partner: dict, feed: dict[str, dict], drive: list[dict] = (), obrazek=nahled) -> list[dict]:
+    fotky = {p["id"]: p["obrazek"] for p in drive}  # při výpadku obrázků platí poslední známá fotka
     produkty = []
     for p in partner["produkty"]:
         d = feed.get(p["id"], {})
-        cena = re.match(r"(\d+)(?:[.,]\d+)?\s*CZK$", d.get("price", ""))
+        cena = cena_text(d.get("price", ""))
         if d.get("availability", "").replace("_", " ") != "in stock" or not cena or not na_webu(d.get("link", ""), partner["web"]):
             print(f"   – {p['id']}: není skladem nebo chybí ve feedu, vynechávám")
             continue
-        foto = obrazek(d.get("image_link", ""), partner["web"])
+        foto = obrazek(d.get("image_link", ""), partner["web"]) or fotky.get(p["id"], "")
         if not foto:
             print(f"   – {p['id']}: bez obrázku, vynechávám")
             continue
         produkty.append({"id": p["id"], "nazev": p["nazev"], "popis": p["popis"], "url": d["link"].split("?")[0],
-                         "obrazek": foto, "cena": f"{int(cena[1]):,}".replace(",", "\u00a0") + "\u00a0Kč"})
+                         "obrazek": foto, "cena": cena})
     return produkty
 
 
@@ -89,7 +99,7 @@ def main() -> None:
             print(f"::warning::Feed {partner['nazev']} se nepodařilo načíst, nechávám poslední data: {e}")
             chyby += 1
             continue
-        data[partner["klic"]] = vyber(partner, feed)
+        data[partner["klic"]] = vyber(partner, feed, data.get(partner["klic"], []))
         print(f"✅ {partner['nazev']}: {len(data[partner['klic']])} z {len(partner['produkty'])} produktů")
     lib.save_json(VYSTUP, data)
     sys.exit(1 if chyby else 0)

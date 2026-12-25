@@ -4,6 +4,7 @@
 #   aktivni: false  blok na celém webu vypne
 - klic: kronium
   nazev: "Kronium.cz"
+  vztah: "spřízněný e-shop"   # ukáže se ve štítku „Reklama · …“
   aktivni: true
   nadpis: "Světlo na túru a do stanu"
   web: "https://www.kronium.cz/"

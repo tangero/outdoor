@@ -171,8 +171,13 @@ class Partneri(unittest.TestCase):
                + polozka("C", "10 EUR", "in stock") + polozka("D", "5 CZK", "in stock", "https://jinam.cz") + "</feed>")
         partner = {"web": "https://www.kronium.cz/",
                    "produkty": [{"id": i, "nazev": i, "popis": ""} for i in "ABCDE"]}
-        out = partneri.vyber(partner, partneri.precti_feed(xml.encode()), lambda u, w: u)
+        out = partneri.vyber(partner, partneri.precti_feed(xml.encode()), obrazek=lambda u, w: u)
         self.assertEqual([(p["id"], p["cena"]) for p in out], [("A", "2\u00a0599\u00a0Kč")])
+        self.assertEqual(partneri.cena_text("999.90 CZK"), "999,90\u00a0Kč")
+        self.assertEqual(partneri.cena_text("999.00 CZK"), "999\u00a0Kč")
+        # Výpadek serveru s obrázky reklamu nevyprázdní
+        znovu = partneri.vyber(partner, partneri.precti_feed(xml.encode()), out, lambda u, w: "")
+        self.assertEqual(znovu, out)
 
 
 if __name__ == "__main__":
