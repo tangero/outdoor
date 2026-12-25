@@ -70,7 +70,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
 - **Srovnávací stránky (`/batohy/do-1-kg/` apod.):** zadání a texty v `_data/vybery.yml`, stránky skládá `_plugins/vybery.rb`
   z front matter recenzí (`_layouts/vyber.html`, styly `vyb-*`), bez AI. Pod 5 vyhovujících recenzí stránka nevznikne.
   Odkazy v rubrice, na `/srovnani/` a v `llms.txt` přibývají samy (`_includes/vybery-odkazy.html`).
-- **Rubriky:** kolekce `_categories/*.md` + `_data/rubriky.yml`. Srovnávací tabulky
+- **Rubriky:** kolekce `_categories/*.md` (`nadpis` = H1, `seo_titulek`, `uvod`) + `_data/rubriky.yml` (`doporuceni` = nejlépe hodnocený model podle použití). Srovnávací tabulky
   `batohy/prehled.md`, `boty/prehled.md`, `karimatky/prehled.md` (Liquid nad front matter).
 - **Vlastní pluginy (`_plugins/`):** `product_linker.rb` po renderu převede zmínky
   produktů z `_data/products.yml` (`name`, pak `variants`) na odkazy na recenze;
@@ -87,6 +87,8 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
      fronty `_automat/kandidati.json` (barevné varianty se slučují podle názvu).
   2. `trideni.py` (Haiku) určí rubriku, jednotný `model` a prioritu; stavy
      `novy → vhodny | zamitnuty | duplicitni` (duplicita proti `_posts` i frontě).
+  - `hledanost.py` (ručně, asi jednou za měsíc) uloží do `_automat/hledanost.json` měsíční hledanost modelů v ČR
+    z Google Ads (proměnné `GOOGLE_ADS_*`, v Actions nejsou). `recenze.py` dává přednost modelům s 50+ hledáními.
   3. `recenze.py` (út a pá 6:00 UTC, 3 kusy) vezme `vhodny` podle priority a střídá
      rubriky (první je ta s nejstarším posledním článkem, v rubrice se střídají značky;
      `--rubrika` omezí výběr): rešerše (stránka výrobce + nezávislé testy a srovnání přes

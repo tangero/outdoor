@@ -806,3 +806,12 @@ tr:hover {
     .vyb .kat-tabulka td:nth-last-child(2):not(.kat-tabulka__znamka),
     .vyb .kat-tabulka thead th:nth-last-child(2) { display: table-cell; }
 }
+.kat-uvod { margin: 0 0 1.25rem; }
+.kat-doporucene { margin: 0 0 2rem; }
+.kat-doporucene h2 { margin-bottom: 1rem; font-size: 1.35rem; font-weight: 700; }
+@media (max-width: 767px) {
+    /* na mobilu jen název a parametry, ať je katalog blízko */
+    .kat-doporucene .vyb-tipy { gap: .75rem; }
+    .kat-doporucene .vyb-tip { padding: .9rem 1rem; }
+    .kat-doporucene .vyb-tip p:not(.hp-stitek):not(.hp-meta) { display: none; }
+}

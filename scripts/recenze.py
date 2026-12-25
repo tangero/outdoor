@@ -320,7 +320,9 @@ def newest_by_rubric() -> dict[str, str]:
 
 def pick_candidates(queue: dict, count: int, only_id: str | None,
                     rubriky: list[str] | None = None) -> list[dict]:
-    """Seřazení kandidáti: rubriky se střídají od té, kde je nejnovější článek nejstarší."""
+    """Seřazení kandidáti: rubriky se střídají od té, kde je nejnovější článek nejstarší.
+    V rubrice mají přednost modely, které lidé v Česku hledají (_automat/hledanost.json)."""
+    demand = lib.load_json(lib.DEMAND_PATH, {}).get("modely", {})
     now = datetime.now(timezone.utc)
     ready = []
     for c in queue["items"]:
@@ -339,15 +341,17 @@ def pick_candidates(queue: dict, count: int, only_id: str | None,
         ready.append(c)
     # Značky, o kterých se psalo v posledních dnech, dostanou přednost až po ostatních.
     recent = recent_brands(BRAND_PAUSE_DAYS)
-    ready.sort(key=lambda c: (lib.brand_of(c.get("model", ""), c.get("brand", "")) not in recent,
+    ready.sort(key=lambda c: (lib.demand_tier(c.get("model", ""), demand),
+                              lib.brand_of(c.get("model", ""), c.get("brand", "")) not in recent,
                               c.get("priorita", 0), c.get("published_at") or ""), reverse=True)
     # Střídat rubriky; začíná ta, která má nejstarší poslední článek (ať nezaostává).
     newest = newest_by_rubric()
     queues, rounds = {}, {}
-    for c in ready:  # v rámci rubriky střídat značky (stabilně podle pořadí výše)
+    for c in ready:  # v rámci rubriky a hledanosti střídat značky (stabilně podle pořadí výše)
         brand = lib.brand_of(c.get("model", ""), c.get("brand", ""))
-        rounds[brand] = rounds.get(brand, 0) + 1
-        queues.setdefault(c["rubrika"], []).append((rounds[brand], c))
+        key = (c["rubrika"], tier := lib.demand_tier(c.get("model", ""), demand), brand)
+        rounds[key] = rounds.get(key, 0) + 1
+        queues.setdefault(c["rubrika"], []).append(((-tier, rounds[key]), c))
     queues = {r: [c for _, c in sorted(q, key=lambda x: x[0])] for r, q in queues.items()}
     order = sorted(queues, key=lambda r: newest.get(r, ""))
     picked = []
