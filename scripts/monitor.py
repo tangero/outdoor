@@ -58,9 +58,9 @@ SHOPIFY_MAX_PAGES = 8          # 8 × 250 produktů
 SHOPIFY_DEFAULT_MAX_AGE = 45   # dní
 # Stany: rubrika začíná od nuly, u zdrojů se `stany_max_age_days` se berou i starší modely z nabídky.
 TENT_RE = re.compile(r"\b(?:tents?|shelters?)\b", re.I)
-TENT_ACCESSORY_RE = re.compile(r"footprint|\bparts?\b|\bpoles?\b|stakes?|\bbags?\b|\bsacks?\b|accessor|vestibule|"
-                               r"\bfly\b|bundle|repair|bargain|past season|sample|ground ?(?:cloth|sheet)|\bbody\b|"
-                               r"\bclip|\bwall\b|guyline|\bkit\b|bikepack|"
+TENT_ACCESSORY_RE = re.compile(r"footprint|\bparts?\b|\bpoles\b|\bpole (?:bag|clip|set)|stakes?|\bbags?\b|\bsacks?\b|accessor|vestibule|"
+                               r"bundle|repair|bargain|past season|sample|ground ?(?:cloth|sheet)|\bbody\b|"
+                               r"\bclip|guyline|\bkit\b|bikepack|"
                                r"\bdisc\b|redirect|like new|guy ?lines?|controller|net shelter", re.I)
 EXA_DEFAULT_LOOKBACK = 30      # dní, když zdroj ještě nemá last_check
 STATE_ITEMS_PER_SOURCE = 2000

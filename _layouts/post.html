@@ -71,6 +71,7 @@ kategorie a alternativy; data karty počítá _plugins/srovnani.rb do page.srovn
                 {%- if page.tloustka -%}<div class="cl-chip"><b>{{ page.tloustka | replace: ".", "," }} cm</b><span>tloušťka</span></div>{%- endif -%}
                 {%- if page.typ -%}<div class="cl-chip"><b>{{ page.typ }}</b><span>typ</span></div>{%- endif -%}
             {%- elsif rubrika == "stany" -%}
+                {%- if page.vaha_min -%}<div class="cl-chip"><b>{{ page.vaha_min }} g</b><span>minimální hmotnost</span></div>{%- endif -%}
                 {%- if page.osoby -%}<div class="cl-chip"><b>{{ page.osoby }}</b><span>počet osob</span></div>{%- endif -%}
                 {%- if page.konstrukce -%}<div class="cl-chip"><b>{{ page.konstrukce }}</b><span>konstrukce</span></div>{%- endif -%}
                 {%- if page.vodni_sloupec -%}<div class="cl-chip"><b>{{ page.vodni_sloupec }} mm</b><span>vodní sloupec</span></div>{%- endif -%}

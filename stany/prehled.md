@@ -16,7 +16,7 @@ description: "Přehled recenzovaných stanů v tabulce: počet osob, hmotnost, k
     <tr>
       <th>Model (odkaz)</th>
       <th>Osob</th>
-      <th>Hmotnost (g)</th>
+      <th>Celková hmotnost (g)</th>
       <th>Konstrukce</th>
       <th>Vodní sloupec (mm)</th>
       <th>Pro a proti</th>
@@ -28,7 +28,7 @@ description: "Přehled recenzovaných stanů v tabulce: počet osob, hmotnost, k
     <tr>
       <td><a href="{{ post.url }}">{{ post.model }}</a></td>
       <td>{{ post.osoby }}</td>
-      <td>{{ post.vaha }}</td>
+      <td>{% if post.vaha %}{{ post.vaha }}{% elsif post.vaha_min %}neuvedena, minimální {{ post.vaha_min }}{% else %}–{% endif %}</td>
       <td>{{ post.konstrukce }}</td>
       <td>{{ post.vodni_sloupec }}</td>
       <td>{{ post.pro }}<br>{{ post.proti }}</td>

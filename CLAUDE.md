@@ -111,7 +111,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   - batohy: `vaha` (g), `objem` (l, číslo — přehled podle něj třídí), `material`, `sex`
   - boty: `vaha`, `tvar` (`nízké`/`střední`/`vysoké`, přehled podle něj seskupuje), `pohlavi`, `material`, `urceni`
   - karimatky: `vaha`, `R-faktor`, `tloustka` (cm), `typ` (`nafukovací`/`samonafukovací`/`pěnová`)
-  - stany: `vaha` (celková), `osoby` (číslo), `konstrukce` (`samonosný`/`polosamonosný`/`nesamonosný`), `vodni_sloupec` (mm), `material`
+  - stany: `vaha` (jen celková, podle ní se řadí), `vaha_min`, `osoby` (číslo), `konstrukce` (`samonosný`/`polosamonosný`/`nesamonosný`), `vodni_sloupec` (mm), `material`
   Automatické recenze mají navíc `automat: true` a `zdroje` (seznam URL, na webu se nezobrazuje).
 - **Recenze jsou rešeršní a názorové:** fakta jen z podkladů, o alternativách jen z tabulky
   už recenzovaných a nezávislých zdrojů, žádné vymyšlené osobní zážitky. Redakční hodnocení

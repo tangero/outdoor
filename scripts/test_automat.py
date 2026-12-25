@@ -123,6 +123,7 @@ class Stany(unittest.TestCase):
         c = {"status": "zamitnuty", "category_hint": "stany", "strategy": "shopify", "trideno_at": "2026-11-04T09:00"}
         self.assertTrue(trideni.znovu_stany(c))
         self.assertTrue(trideni.znovu_stany({**c, "category_hint": "batohy", "title": "Telos Backpacking Tent"}))
+        self.assertTrue(trideni.znovu_stany({**c, "category_hint": "batohy", "data": {"product_type": "Tarps & Shelters"}}))
         self.assertFalse(trideni.znovu_stany({**c, "stany_trideno": True}))
         self.assertFalse(trideni.znovu_stany({**c, "category_hint": "boty"}))
 
@@ -131,7 +132,8 @@ class Stany(unittest.TestCase):
         self.assertEqual(monitor.detect_category("Exos 58 Backpack"), "batohy")
 
     def test_stan_a_prislusenstvi(self):
-        for t in ("Hubba Hubba™ LT 2-Person Tent", "X-Dome 1+ Tents", "Lunar Solo Tent"):
+        for t in ("Hubba Hubba™ LT 2-Person Tent", "X-Dome 1+ Tents", "Lunar Solo Tent", "Fly Creek HV UL2 TENTS",
+                  "Single Wall Trekking Pole Tent"):
             self.assertTrue(monitor.TENT_RE.search(t) and not monitor.TENT_ACCESSORY_RE.search(t), t)
         for t in ("Elixir™ Tent Parts", "Tent Stakes", "Alto Bigfoot Footprint Tent Accessories"):
             self.assertTrue(monitor.TENT_ACCESSORY_RE.search(t), t)

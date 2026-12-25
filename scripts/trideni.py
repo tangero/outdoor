@@ -76,7 +76,9 @@ def znovu_stany(c: dict) -> bool:
     """Stan zamítnutý dřív, než web měl rubriku stany: roztřídit znovu (jednou)."""
     return (c.get("status") == "zamitnuty" and not c.get("stany_trideno")
             and c.get("strategy") != "drafts-import"
-            and bool(c.get("category_hint") == "stany" or re.search(r"\btents?\b", c.get("title", ""), re.I)))
+            and bool(c.get("category_hint") == "stany" or re.search(
+                r"\b(?:tent|shelter|tarp|bivy)s?\b",
+                f"{c.get('title', '')} {(c.get('data') or {}).get('product_type', '')}", re.I)))
 
 
 def norm(model: str) -> str:

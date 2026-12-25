@@ -55,13 +55,13 @@ PARAMS_BY_RUBRIKA = {
     "batohy": ["vaha", "objem", "material", "sex"],
     "boty": ["vaha", "tvar", "pohlavi", "material", "urceni"],
     "karimatky": ["vaha", "R-faktor", "tloustka", "typ"],
-    "stany": ["vaha", "osoby", "konstrukce", "vodni_sloupec", "material"],
+    "stany": ["vaha", "vaha_min", "osoby", "konstrukce", "vodni_sloupec", "material"],
 }
 REQUIRED_BY_RUBRIKA = {
     "batohy": ["objem"],
     "boty": ["tvar"],
     "karimatky": ["R-faktor", "typ"],
-    "stany": ["vaha", "osoby", "konstrukce"],
+    "stany": ["osoby", "konstrukce"],
 }
 
 SYSTEM_WRITER = """Jsi redaktor českého webu Vybavení do přírody (vybavenidoprirody.com) a píšeš recenze
@@ -208,8 +208,9 @@ def writer_schema(rubrika: str) -> dict:
         params["tloustka"] = {**num_or_null, "description": "tloušťka v cm"}
         params["typ"] = {"type": "string", "enum": ["nafukovací", "samonafukovací", "pěnová"]}
     elif rubrika == "stany":
-        params["vaha"] = {**num_or_null, "description": "celková hmotnost v gramech (tropiko, ložnice, tyče, kolíky); "
-                          "když ji výrobce neuvádí, minimální. V textu řekni, která to je"}
+        params["vaha"] = {**num_or_null, "description": "celková hmotnost v gramech (tropiko, ložnice, tyče, kolíky). "
+                          "Když ji podklady neuvádějí, null; minimální sem nepiš, stany srovnáváme podle celkové"}
+        params["vaha_min"] = {**num_or_null, "description": "minimální hmotnost v gramech (bez kolíků a obalů)"}
         params["osoby"] = {**num_or_null, "description": "pro kolik osob; u více velikostí ta recenzovaná"}
         params["konstrukce"] = {"type": "string", "enum": ["samonosný", "polosamonosný", "nesamonosný"]}
         params["vodni_sloupec"] = {**num_or_null, "description": "vodní sloupec tropika v mm, bez jednotky"}
