@@ -50,7 +50,7 @@ Mammut Aenergy 18 je lehký denní batoh z řady, kterou výrobce označuje jako
 
 - **Nosnost:** výrobce žádnou nosnost neuvádí a bederní pás je úzký, bez polstrování. Japonský uživatel jej snímá, protože nenosí těžké věci. Za nás je to hranice použití: nad několik kilogramů bychom do něj nic nenakládali.
 - **Drobné prvky:** jeden majitel na stránce výrobce by uvítal širší pás, širší kapsy na popruzích a hlubší vnitřní kapsu. Japonský uživatel zmiňuje malé laděné prvky, které se špatně ovládají v lyžařských rukavicích, a úzké 10mm popruhy. Podle nás to nejsou zásadní chyby, ale na lehký batoh typické kompromisy.
-- **Jedna velikost:** podle testbericht.de existuje jen jedna velikost zad. Člověku s extrémní výškou postavy nemusí sedět. Konkrétní ohlas na to v podkladech není.
+- **Jedna velikost:** podle testbericht.de existuje jen jedna velikost zad. Člověku s extrémní výškou postavy nemusí sedět. Konkrétní ohlas na to jsme nenašli.
 - **Málo nezávislých testů:** vlastní testy v odborných médiích jsme nenašli. Máme k dispozici hodnocení zákazníků na stránce výrobce, krátký ohlas na Bergfreunde, komentář na Redditu, blog japonského uživatele a jedno hodnocení na testbericht.de. Na dlouhodobou odolnost proto nemáme dost dat. Japonský uživatel píše, že impregnace drží půl sezóny, ale na trvanlivost je prý brzy.
 - **Objem:** 18 l je málo na celodenní túru s více vrstvami. Jeden majitel proto navrhuje vyšší rolltop.
 
@@ -71,7 +71,7 @@ U konkurence nemáme ověřené ceny, proto srovnáváme jen použití a paramet
 
 ## Kdo by měl zvážit jinou variantu?
 
-- **Pokud nosíte víc než 5–6 kg:** Aenergy s úzkým bederním pásem na to není stavěný a ani Osprey Hikelite 26 s minimálním polstrováním pásu bychom pro těžší náklad nedoporučili. Při takové zátěži bychom zvolili větší batoh s plnohodnotným bederním pásem a před koupí si ověřili, jak je pás vypolstrovaný. Konkrétní model s výraznějším pásem z našich podkladů doporučit nemůžeme.
+- **Pokud nosíte víc než 5–6 kg:** Aenergy s úzkým bederním pásem na to není stavěný a ani Osprey Hikelite 26 s minimálním polstrováním pásu bychom pro těžší náklad nedoporučili. Při takové zátěži bychom zvolili větší batoh s plnohodnotným bederním pásem a před koupí si ověřili, jak je pás vypolstrovaný.
 - **Pokud chodíte celodenní túry se spoustou vrstev, foťákem nebo hůlkami navíc:** 18 l je těsné i s rolltopem. Zvolili bychom 24–26 l, třeba Osprey Hikelite 26, ale jen při lehkém nákladu.
 - **Pokud chcete větrané síťované záda:** Aenergy to nenabízí. Lowe Alpine AirZone Ultra ND26 je lepší volba pro ženy.
 - **Pokud chcete v kapsách na popruzích vozit telefon:** podle jednoho majitele jsou pro něj úzké. Raději si ho ověřte před koupí, nebo telefon noste jinde.

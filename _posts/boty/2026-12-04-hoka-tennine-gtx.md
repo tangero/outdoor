@@ -52,7 +52,7 @@ Za nás je to bota na pohodlné dlouhé túry po stezkách, ne na skály. Výraz
 - **Přesah paty.** Canice z RoadTrailRun píše, že se široká pata zachytává v těsném technickém terénu, GearWeAre ji označuje za obtížnou při skákání po kamenech a upozorňuje, že může nahazovat kamínky dovnitř. Pro nás je to největší omezení.
 - **Užší špička.** Oba testery RoadTrailRun i GearWeAre ji u někoho shledávají úzkou; Canice naopak chválí prostornou špičku. Zkušenosti se tedy liší. Širší nohu bychom raději zkoušeli v obchodě.
 - **Měkká manžeta.** Podle Canice je málo vhodná pro těžší náklad. S těžkým batohem bychom ji nevzali.
-- **Vzhled a cena.** Podle WalkJogRun není vzhled každému po chuti. Canice zmiňuje, že za 250 USD lze koupit kožené boty, které vydrží roky. Dlouhodobé zkušenosti majitelů s odolností v podkladech nemáme.
+- **Vzhled a cena.** Podle WalkJogRun není vzhled každému po chuti. Canice zmiňuje, že za 250 USD lze koupit kožené boty, které vydrží roky. Dlouhodobé zkušenosti majitelů s odolností jsme nenašli.
 - **Prodyšnost a manévrování.** Hoka varuje před chůzí po schodech a řízením. Sam z RoadTrailRun s nimi schody zvládal.
 
 ## Srovnání s konkurencí
