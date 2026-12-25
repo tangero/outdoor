@@ -212,11 +212,12 @@ WEEKLY_LIMIT_USD = float(os.environ.get("AUTOMAT_TYDENNI_LIMIT_USD", "2.0"))
 BUDGET_PATH = os.path.join(AUTOMAT_DIR, "rozpocet.yml")
 
 MODEL_TRIAGE = "claude-haiku-5-5"
-MODEL_WRITER = "claude-sonnet-5-5"
+MODEL_WRITER = "claude-sonnet-5-6"
 
 # USD za 1M tokenů: (vstup, výstup, čtení cache, zápis cache)
 PRICES = {
     "claude-haiku-5-5": (0.10, 0.50, 0.01, 0.125),
+    "claude-sonnet-5-6": (2.00, 10.00, 0.10, 2.50),
     "claude-sonnet-5-5": (2.00, 10.00, 0.10, 2.50),
     "claude-opus-5-5": (4.00, 20.00, 0.20, 5.00),
 }
@@ -291,7 +292,7 @@ def claude_json(model: str, system: str, user: str | list[dict[str, Any]], schem
         messages=[{"role": "user", "content": user}],
         output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
     )
-    if model in ("claude-sonnet-5-5", "claude-opus-5-5"):
+    if model in ("claude-sonnet-5-6", "claude-sonnet-5-5", "claude-opus-5-5"):
         # Při odmítnutí bezpečnostním klasifikátorem API samo zkusí záložní model.
         with _client.beta.messages.stream(
             betas=["server-side-fallback-2026-07-01"], fallbacks="default", **params
