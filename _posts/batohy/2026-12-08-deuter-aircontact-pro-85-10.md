@@ -54,7 +54,7 @@ Podle nás je to batoh pro menšinu turistů. Většině lidí bohatě stačí o
 - **Velikost:** Scandinavian Outdoor sám uvádí, že 85 l je dnes velký až obrovský batoh, protože dnešní vybavení je kompaktnější. Za nás je pokušení přeplnit ho velké a tím i náklad těžší, než musí být.
 - **Rozporné údaje o nosnosti a délce zad:** výrobce píše 15–30 kg a 44–54 cm, Snowleader 15–20 kg a 42–62 cm. Pro lidi s postavou na hranici rozsahu je to důležité.
 - **Jedna velikost a jen pánský střih:** výrobce uvádí pro výšku postavy 170–195 cm a délku zad 44–54 cm. Kdo je menší nebo vyšší, měl by hledat jinou krosnu. Ženská verze tohoto modelu v nabídce výrobce není, ženské střihy SL má Deuter jen u menších objemů Aircontact Pro 65+10 a 75+10. Pro ženy, které potřebují velký objem, tak zbývá volba jiné řady nebo značky.
-- **Cena:** výrobce uvádí 400 €, Hardloop 399,90 €, Snowleader 319,90 € po slevě 20 %. Ceny v českých korunách v podkladech nemáme.
+- **Cena:** výrobce uvádí 400 €, Hardloop 399,90 €, Snowleader 319,90 € po slevě 20 %. Cenu v českých obchodech ověřenou nemáme.
 - **Málo ověřených zkušeností:** u této nové verze jsme našli jen kladný ohlas jednoho zákazníka na Scandinavian Outdoor (zkušenost z cest po Indii) a obecnou pochvalu na Bergfreunde. Dlouhodobou odolnost proto neumíme potvrdit.
 
 ## Srovnání s konkurencí

@@ -60,7 +60,7 @@ Za nás je to dobrá volba pro dlouhé dny na stezkách, v kopcích i na štěrk
 
 ## Srovnání s konkurencí
 
-Ceny alternativ v podkladech nemáme, takže srovnáváme jen použití a parametry.
+Ceny alternativ ověřené nemáme, takže srovnáváme jen použití a parametry.
 
 [Hoka Speedgoat 5](/boty/hoka-speedgoat-5/) váží 291 g a je to také tlumená bota na dlouhé trasy. Naše recenze ji hodnotí za výbornou trakci a ochranu v náročném terénu, zato je méně citlivá. Doctors of Running uvádějí, že Ultra Glide 4 ve výbavě u jednoho z testerů nahradila Speedgoat. Na technické dlouhé trasy bychom zvolili Speedgoat, na pohodlné dlouhé túry Ultra Glide 4.
 

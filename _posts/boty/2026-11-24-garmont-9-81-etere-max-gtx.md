@@ -54,7 +54,7 @@ Nejvíc nás zaujala kombinace nízké hmotnosti, vodotěsné membrány a podeš
 - Ochrana je podle výrobce střední (4 z 6) a tuhost nízká (3 z 6). Mezipodešev je z lehké jednodenzitní EVA, která podle testerů dává přímý kontakt s terénem. Za nás je to znamení, že bota je stavěná na rychlost, ne na nošení velké zátěže.
 - Pro klasickou pomalou turistiku jde spíš o specializovanější obuv (3 z 6).
 - Testy, které jsme našli, jsou spíše představením nové boty než dlouhodobým testem. Chybí údaje o odolnosti svršku po delším používání.
-- Obchody uvádějí model jako mužský, ženskou verzi jsme v podkladech nenašli.
+- Obchody uvádějí model jako mužský, ženskou verzi jsme nenašli.
 
 ## Srovnání s konkurencí
 
