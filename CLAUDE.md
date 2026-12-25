@@ -155,11 +155,9 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   build padá na `boty/prehled.md` (Jekyll 3.10). Produkce je Cloudflare Pages.
 - **Shopify katalogy obsahují i oblečení, lezecké a lyžařské vybavení** — filtruje
   až `trideni.py`. U Sea to Summit funguje jen `https://seatosummit.com` bez `www.`
-- **Zbytky šablony, ne funkční součást projektu:** workflowy `publish-build.yml`,
-  `gem-build.yml`, `docker-build.yml`, `build.yml`, `gem-github-page.yml`,
-  `.github/hooks/`, `.gitpod.yml`, `site/`, autoři `sal` v `_config.yml`,
-  `assets/img/portfolio/`, `_posts/soubory z designu.zip`, soubor `Terminal`.
-  Mazat jen na pokyn.
+- **Zbytky šablony, ne funkční součást projektu:** `.github/hooks/`, `.github/workflows/labeler.yml`,
+  `.gitpod.yml`, `site/`, autoři `sal` v `_config.yml`, `assets/img/portfolio/`,
+  `_posts/soubory z designu.zip`, soubor `Terminal`. Mazat jen na pokyn.
 
 ## Pracovní dohoda
 
