@@ -5,7 +5,7 @@ sitemap: false
 ---
 # {{ site.name }}
 
-> Český nezávislý web s recenzemi, srovnáními a novinkami outdoorového vybavení: batohy, trekové boty a pohorky, karimatky, stany, spacáky. Recenze shrnují parametry výrobce a zkušenosti uživatelů z českých i zahraničních zdrojů; každá má verdikt, hodnocení, pro a proti a alternativy.
+> Český nezávislý web s recenzemi, srovnáními a novinkami outdoorového vybavení: batohy, trekové boty a pohorky, karimatky, stany, spacáky, powerbanky. Recenze shrnují parametry výrobce a zkušenosti uživatelů z českých i zahraničních zdrojů; každá má verdikt, hodnocení, pro a proti a alternativy.
 
 Jazyk: čeština. Web: {{ site.url }}/
 
@@ -21,6 +21,7 @@ Jazyk: čeština. Web: {{ site.url }}/
 - [Přehled karimatek]({{ "/karimatky/prehled/" | absolute_url }}): tabulka karimatek podle typu
 - [Přehled stanů]({{ "/stany/prehled/" | absolute_url }}): tabulka stanů od nejlehčího
 - [Přehled spacáků]({{ "/spacaky/prehled/" | absolute_url }}): tabulka spacáků podle komfortní teploty
+- [Přehled powerbank]({{ "/powerbanky/prehled/" | absolute_url }}): tabulka powerbank podle kapacity
 - [Srovnání]({{ "/srovnani/" | absolute_url }}): srovnání modelů
 {%- for v in site.data.vybery_hotove %}
 - [{{ v.title }}]({{ v.url | absolute_url }}): {{ v.pocet_text }}

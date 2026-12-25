@@ -79,9 +79,20 @@
   vyzva: "Který spacák máme recenzovat?"
 
 - name: "powerbanky"
-  title: "Power banky"
+  title: "Powerbanky"
   icon: "/assets/icon/powerbank.svg"
-  prazdna: "Recenze power bank zatím nemáme. Než přibudou, přečtěte si, podle čeho power banku vybírat."
-  vyzva: "Kterou power banku máme recenzovat?"
+  rada:
+    - { rozsah: "do 10 000 mAh", nazev: "Víkend, jen telefon" }
+    - { rozsah: "10 000–20 000 mAh", nazev: "Tři až pět dní" }
+    - { rozsah: "nad 20 000 mAh", nazev: "Dlouhý trek, víc zařízení" }
+  doporuceni:
+    - { nazev: "Na víkend", podminky: { kapacita_do: 10000 } }
+    - { nazev: "Na tři až pět dní", podminky: { kapacita_od: 10001, kapacita_do: 20000 } }
+    - { nazev: "Na dlouhý trek", podminky: { kapacita_od: 20001 } }
+  filtry: [kapacita, hmotnost, znacka]
+  sloupce: [kapacita, vykon, vaha]
+  razeni: [datum, vaha, kapacita, hodnoceni]
+  prazdna: "Recenze powerbank právě připravujeme. Než přibudou, přečtěte si, podle čeho powerbanku vybírat."
+  vyzva: "Kterou powerbanku máme recenzovat?"
 
 ## Obrázky beru z   https://www.svgrepo.com/

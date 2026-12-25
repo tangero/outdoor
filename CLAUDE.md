@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 Web **„Vybavení do přírody“** (www.vybavenidoprirody.com): český recenzní web
-o outdoorovém vybavení (batohy, boty, karimatky, stany, spacáky; připravená rubrika
+o outdoorovém vybavení (batohy, boty, karimatky, stany, spacáky,
 powerbanky). Statický Jekyll na šabloně Mediumish. Recenze píše **automat**
 (sleduje nabídku výrobců, píše přes Claude API, otevírá PR). `README.md` je
 původní README šablony, o projektu nic neříká.
@@ -53,7 +53,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   rozhodovací kartu (fotka, známka, verdikt, parametry, pro/proti), řadu odkazů na oddíly z nadpisů,
   boční žebříček kategorie, blok „Naše akce“ a tři alternativy. Data karty počítá plugin
   `_plugins/srovnani.rb` do `page.srovnani`: kategorie (batohy podle objemu, karimatky podle `typ`,
-  boty podle `tvar`, spacáky podle komfortní teploty), pořadí podle hmotnosti (u bot podle hodnocení, váhy bot nejsou jednotné),
+  boty podle `tvar`, spacáky podle komfortní teploty, powerbanky podle kapacity), pořadí podle hmotnosti (u bot podle hodnocení, váhy bot nejsou jednotné),
   zdůvodnění známky z řádku `**Hodnocení:** X/10` (automat ho doplní z `zduvodneni_hodnoceni`). Pod textem hodnocení reakcemi (`mg-comments`
   z vibecoding.cz, vypnutí `rating: false`, slug je `vybavenidoprirody-<cesta>` a nesmí se měnit,
   ruční přepis `rating_slug`) a rozbalovací seznam `zdroje`. „Naše akce“ plní `assets/js/promo.js`
@@ -74,7 +74,7 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   z front matter recenzí (`_layouts/vyber.html`, styly `vyb-*`), bez AI. Pod 5 vyhovujících recenzí stránka nevznikne.
   Odkazy v rubrice, na `/srovnani/` a v `llms.txt` přibývají samy (`_includes/vybery-odkazy.html`).
 - **Rubriky:** kolekce `_categories/*.md` (`nadpis` = H1, `seo_titulek`, `uvod`) + `_data/rubriky.yml` (`doporuceni` = nejlépe hodnocený model podle použití). Srovnávací tabulky
-  `batohy/prehled.md`, `boty/prehled.md`, `karimatky/prehled.md`, `stany/prehled.md`, `spacaky/prehled.md` (Liquid nad front matter).
+  `batohy/prehled.md`, `boty/prehled.md`, `karimatky/prehled.md`, `stany/prehled.md`, `spacaky/prehled.md`, `powerbanky/prehled.md` (Liquid nad front matter).
 - **Vlastní pluginy (`_plugins/`):** `product_linker.rb` po renderu převede zmínky
   produktů z `_data/products.yml` (`name`, pak `variants`) na odkazy na recenze;
   `fix_categories.rb` převádí `categories` ze stringu na pole.
@@ -125,6 +125,8 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
   - stany: `vaha` (jen celková, podle ní se řadí), `vaha_min`, `osoby` (číslo), `konstrukce` (`samonosný`/`polosamonosný`/`nesamonosný`), `vodni_sloupec` (mm), `material`
   - spacáky (`spacaky`): `vaha`, `komfort` a `limit` (°C podle EN 13537 / ISO 23537), `napln` (`péří`/`syntetika`/`jiná`), `cuin`, `vaha_naplne`, `delka` (cm).
     Řadí se, filtruje a srovnává jen podle `komfort`; když ho výrobce neuvádí, nech ho prázdný a limitní teplotu tam nepiš
+  - powerbanky: `vaha` (bez obalu; katalogy Shopify uvádějí i s obalem, automat ji proto nedostává), `kapacita` (mAh), `energie` (Wh, jen když ji
+    výrobce uvádí; do letadla max. 100), `vykon` (W), `porty`, `kryti` (např. `IP67`)
   Automatické recenze mají navíc `automat: true` a `zdroje` (seznam URL, na webu se nezobrazuje).
 - **Recenze jsou rešeršní a názorové:** fakta jen z podkladů, o alternativách jen z tabulky
   už recenzovaných a nezávislých zdrojů, žádné vymyšlené osobní zážitky. Redakční hodnocení

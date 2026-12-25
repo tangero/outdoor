@@ -86,6 +86,12 @@ kategorie a alternativy; data karty počítá _plugins/srovnani.rb do page.srovn
                 {%- if page.napln -%}<div class="cl-chip"><b>{{ page.napln }}{% if page.cuin %}, {{ page.cuin }} cuin{% endif %}</b><span>náplň</span></div>{%- endif -%}
                 {%- if page.vaha_naplne -%}<div class="cl-chip"><b>{{ page.vaha_naplne }} g</b><span>hmotnost náplně</span></div>{%- endif -%}
                 {%- if page.delka -%}<div class="cl-chip"><b>do {{ page.delka }} cm</b><span>výška postavy</span></div>{%- endif -%}
+            {%- elsif rubrika == "powerbanky" -%}
+                {%- if s.kapacita -%}<div class="cl-chip"><b>{{ s.kapacita }}</b><span>kapacita</span></div>{%- endif -%}
+                {%- if page.energie -%}<div class="cl-chip"><b>{{ page.energie | replace: ".", "," }} Wh</b><span>energie</span></div>{%- endif -%}
+                {%- if page.vykon -%}<div class="cl-chip"><b>{{ page.vykon | replace: ".", "," }} W</b><span>nejvyšší výkon</span></div>{%- endif -%}
+                {%- if page.porty -%}<div class="cl-chip"><b>{{ page.porty }}</b><span>porty</span></div>{%- endif -%}
+                {%- if page.kryti -%}<div class="cl-chip"><b>{{ page.kryti }}</b><span>krytí</span></div>{%- endif -%}
             {%- elsif rubrika == "boty" -%}
                 {%- if page.tvar -%}<div class="cl-chip"><b>{{ page.tvar }}</b><span>výška</span></div>{%- endif -%}
                 {%- if page.pohlavi -%}<div class="cl-chip"><b>{{ page.pohlavi }}</b><span>střih</span></div>{%- endif -%}

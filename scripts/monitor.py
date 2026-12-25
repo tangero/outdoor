@@ -367,7 +367,7 @@ def parse_scrape(source: dict[str, Any], since: datetime) -> list[dict[str, Any]
     items = []
     for elem in soup.select(item_sel):
         title_node = elem.select_one(title_sel) if title_sel else elem
-        title = title_node.get_text(strip=True) if title_node else ""
+        title = title_node.get_text(" ", strip=True) if title_node else ""
 
         link = ""
         if link_sel:

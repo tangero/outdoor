@@ -7,6 +7,9 @@
 - name: "Big Agnes"
   slug: "big-agnes"
   prefixy: ["Big Agnes"]
+- name: "BioLite"
+  slug: "biolite"
+  prefixy: ["BioLite"]
 - name: "Black Diamond"
   slug: "black-diamond"
   prefixy: ["Black Diamond"]
@@ -22,6 +25,9 @@
 - name: "Garmont"
   slug: "garmont"
   prefixy: ["Garmont"]
+- name: "Goal Zero"
+  slug: "goal-zero"
+  prefixy: ["Goal Zero"]
 - name: "Gossamer Gear"
   slug: "gossamer-gear"
   prefixy: ["Gossamer Gear"]
@@ -67,6 +73,9 @@
 - name: "Nemo"
   slug: "nemo"
   prefixy: ["Nemo", "NEMO"]
+- name: "Nitecore"
+  slug: "nitecore"
+  prefixy: ["Nitecore"]
 - name: "Osprey"
   slug: "osprey"
   prefixy: ["Osprey"]
@@ -91,15 +100,24 @@
 - name: "Six Moon Designs"
   slug: "six-moon-designs"
   prefixy: ["Six Moon"]
+- name: "Sunslice"
+  slug: "sunslice"
+  prefixy: ["Sunslice"]
 - name: "Tecnica"
   slug: "tecnica"
   prefixy: ["Tecnica"]
 - name: "Therm-a-Rest"
   slug: "therm-a-rest"
   prefixy: ["Therm-a-Rest", "Thermarest"]
+- name: "Viking"
+  slug: "viking"
+  prefixy: ["Viking"]
 - name: "Warmpeace"
   slug: "warmpeace"
   prefixy: ["Warmpeace"]
+- name: "Xtorm"
+  slug: "xtorm"
+  prefixy: ["Xtorm"]
 - name: "Yate"
   slug: "yate"
   prefixy: ["Yate"]

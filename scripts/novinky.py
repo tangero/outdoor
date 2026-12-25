@@ -38,7 +38,7 @@ META_RE = re.compile(r"\bAI\b|(?i:umělá inteligence|automaticky vygener|jazyko
                      r"|\b(?:v|ve|z|ze|podle|dle)\s+(?:dodaných\s+|dostupných\s+)?podklad(?:ů|ech)\b"
                      r"|\bpodklady\s+(?:neuvád|uvád|neobsah|nezmiň))")
 
-SYSTEM = """Píšeš krátké novinky pro český web o outdoorovém vybavení (batohy, boty, karimatky, stany, spacáky).
+SYSTEM = """Píšeš krátké novinky pro český web o outdoorovém vybavení (batohy, boty, karimatky, stany, spacáky, powerbanky).
 Novinka představuje nový produkt čtenářům a pomáhá jim prvním redakčním pohledem pochopit,
 zda se jím mají zabývat.
 
@@ -138,7 +138,7 @@ def describe(c: dict) -> str:
     if data.get("price_range"):
         lines.append(f"Cena v katalogu výrobce bez měny (uveď jen, když měnu potvrzuje stránka): "
                      f"{data['price_range']}")
-    if data.get("grams"):
+    if data.get("grams") and c.get("rubrika") != "powerbanky":  # u powerbank je v katalogu hmotnost i s obalem
         lines.append(f"Hmotnost v katalogu (gramy, bez upřesnění): {data['grams']}")
     if data.get("tags"):
         lines.append("Tagy: " + ", ".join(data["tags"][:15]))

@@ -11,10 +11,11 @@ module Jekyll
       "karimatky" => "/karimatky/prehled/",
       "stany" => "/stany/prehled/",
       "spacaky" => "/spacaky/prehled/",
+      "powerbanky" => "/powerbanky/prehled/",
     }.freeze
 
     # U bot hmotnost neporovnáváme: starší recenze uvádějí někdy pár, někdy jednu botu.
-    PODLE_HMOTNOSTI = %w[batohy karimatky stany spacaky].freeze
+    PODLE_HMOTNOSTI = %w[batohy karimatky stany spacaky powerbanky].freeze
 
     def generate(site)
       recenze = site.posts.docs.select { |p| p.data["model"] && rubrika(p) }
@@ -86,6 +87,13 @@ module Jekyll
       when "spacaky"
         { "leto" => "Letní spacáky", "trisezonni" => "Třísezónní spacáky",
           "zima" => "Zimní spacáky" }.fetch(sezona(p), "Spacáky")
+      when "powerbanky"
+        k = cislo(d["kapacita"])
+        return "Powerbanky" unless k
+        if k <= 10_000 then "Powerbanky do 10 000 mAh"
+        elsif k <= 20_000 then "Powerbanky 10 000–20 000 mAh"
+        else "Powerbanky nad 20 000 mAh"
+        end
       when "boty"
         { "nízké" => "Nízké boty", "střední" => "Středně vysoké boty",
           "vysoké" => "Vysoké boty" }.fetch(d["tvar"].to_s.downcase, "Boty")
@@ -107,12 +115,18 @@ module Jekyll
       "Stany pro tři a více" => "stanů pro tři a více", "Stany" => "stanů",
       "Letní spacáky" => "letních spacáků", "Třísezónní spacáky" => "třísezónních spacáků",
       "Zimní spacáky" => "zimních spacáků",
+      "Powerbanky do 10 000 mAh" => "powerbank do 10 000 mAh",
+      "Powerbanky 10 000–20 000 mAh" => "powerbank s 10 000–20 000 mAh",
+      "Powerbanky nad 20 000 mAh" => "powerbank nad 20 000 mAh", "Powerbanky" => "powerbank",
     }.freeze
 
+    def s_jednotkou(v, jednotka)
+      n = cislo(v)
+      n && "#{n.round.to_s.reverse.scan(/\d{1,3}/).join(' ').reverse} #{jednotka}"
+    end
+
     def gramy(v)
-      g = cislo(v)
-      return nil unless g
-      g.round.to_s.reverse.scan(/\d{1,3}/).join(" ").reverse + " g"
+      s_jednotkou(v, "g")
     end
 
     def desetinne(v)
@@ -126,6 +140,7 @@ module Jekyll
               when "karimatky" then [gramy(d["vaha"]), (d["R-faktor"] && "R #{desetinne(d['R-faktor'])}")]
               when "stany" then [gramy(d["vaha"]), d["konstrukce"]]
               when "spacaky" then [gramy(d["vaha"]), (stupne(d["komfort"]) && "komfort #{stupne(d['komfort'])}")]
+              when "powerbanky" then [gramy(d["vaha"]), s_jednotkou(d["kapacita"], "mAh")]
               else [d["tvar"], d["urceni"]]
               end
       casti << "#{desetinne(d['hodnoceni'])}/10" if d["hodnoceni"]
@@ -157,6 +172,7 @@ module Jekyll
       hodn = ->(q) { cislo(q.data["hodnoceni"]) || 0 }
       vaha = ->(q) { cislo(q.data["vaha"]) }
       vysledek = { "segment" => seg, "prehled" => PREHLEDY[rub], "pocet" => ostatni.size + 1 }
+      vysledek["kapacita"] = s_jednotkou(p.data["kapacita"], "mAh") if p.data["kapacita"]
       zduvodneni = zduvodneni_znamky(p.content)
       vysledek["zduvodneni"] = zduvodneni if zduvodneni
 

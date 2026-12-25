@@ -11,7 +11,7 @@ module Jekyll
     Varianta = Struct.new(:data, :url, :date)
     TIPY = { "hodnoceni" => "Nejlépe hodnocen%s", "vaha" => "Nejlehčí", "r" => "Nejteplejší", "komfort" => "Nejteplejší" }.freeze
     # Koncovka podle rodu: nejlépe hodnocený batoh, hodnocená karimatka, hodnocené boty
-    KONCOVKY = { "karimatky" => "á", "boty" => "é" }.freeze
+    KONCOVKY = { "karimatky" => "á", "powerbanky" => "á", "boty" => "é" }.freeze
 
     def generate(site)
       nastaveni = Array(site.data["rubriky"]).to_h { |r| [r["name"], r] }
@@ -72,6 +72,9 @@ module Jekyll
         when "r_nad" then (v = cislo(d["R-faktor"])) && v > mez
         when "komfort_do" then (v = teplota(d["komfort"])) && v <= mez
         when "komfort_od" then (v = teplota(d["komfort"])) && v >= mez
+        when "kapacita_od" then (v = cislo(d["kapacita"])) && v >= mez
+        when "kapacita_do" then (v = cislo(d["kapacita"])) && v <= mez
+        when "energie_do" then (v = cislo(d["energie"])) && v <= mez
         when "sex", "tvar", "typ", "napln" then d[klic].to_s.downcase == mez
         else raise "Neznámá podmínka výběru: #{klic}"
         end
@@ -82,7 +85,7 @@ module Jekyll
     def poradi(p, podle)
       d = p.data
       hlavni = case podle
-               when "vaha", "objem" then cislo(d[podle]) || Float::INFINITY
+               when "vaha", "objem", "kapacita" then cislo(d[podle]) || Float::INFINITY
                when "r" then -(cislo(d["R-faktor"]) || 0)
                when "komfort" then teplota(d["komfort"]) || Float::INFINITY
                when "hodnoceni" then -(cislo(d["hodnoceni"]) || 0)

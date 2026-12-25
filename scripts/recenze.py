@@ -58,6 +58,7 @@ PARAMS_BY_RUBRIKA = {
     "karimatky": ["vaha", "R-faktor", "tloustka", "typ"],
     "stany": ["vaha", "vaha_min", "osoby", "konstrukce", "vodni_sloupec", "material"],
     "spacaky": ["vaha", "komfort", "limit", "napln", "cuin", "vaha_naplne", "delka"],
+    "powerbanky": ["vaha", "kapacita", "energie", "vykon", "porty", "kryti"],
 }
 REQUIRED_BY_RUBRIKA = {
     "batohy": ["objem"],
@@ -65,6 +66,7 @@ REQUIRED_BY_RUBRIKA = {
     "karimatky": ["R-faktor", "typ"],
     "stany": ["osoby", "konstrukce"],
     "spacaky": ["napln"],
+    "powerbanky": ["kapacita"],
 }
 
 SYSTEM_WRITER = """Jsi redaktor českého webu Vybavení do přírody (vybavenidoprirody.com) a píšeš recenze
@@ -129,6 +131,8 @@ Pravidla:
 - Teplotu spacáků porovnávej jen podle komfortní teploty (EN 13537 / ISO 23537). Limitní ani
   extrémní teplotu nevydávej za komfortní a neporovnávej limitní teplotu jednoho spacáku
   s komfortní teplotou druhého. Když výrobce komfortní teplotu neuvádí, řekni to a teploty nesrovnávej.
+- Hmotnost powerbank porovnávej jen u podobné kapacity. Udávaná kapacita v mAh platí pro články uvnitř, ne pro výstup:
+  nevydávej ji za energii, kterou dostane telefon. O cestě letadlem piš jen podle energie ve Wh z podkladů.
 - Titulek ve tvaru „<Model>: <krátký výstižný podtitulek>“.
 - pro / proti: jedna věta s výčtem 3–5 bodů oddělených čárkou.
 
@@ -163,6 +167,7 @@ Za závažný problém („vysoka“) považuj:
 - nepodložené cenové srovnání, označení alternativy za stejně drahou bez obou cen,
   smíšení slevy a běžné ceny nebo vlastní převod měn,
 - u spacáků záměnu komfortní, limitní a extrémní teploty nebo srovnání různých druhů teplot,
+- u powerbank záměnu hmotnosti s obalem za hmotnost výrobku, nebo záměnu udávané kapacity za skutečně využitelnou,
 - vnitřní rozpor, zejména když text tvrdí, že cenu, parametr nebo test nemá, a jinde je uvádí,
 - chybějící povinný oddíl, konkrétní doporučení pro čtenáře nebo jednoznačný verdikt v závěru,
 - srovnání, které jen vypíše parametry a neřekne, kdy zvolit recenzovaný produkt a kdy alternativu,
@@ -237,6 +242,14 @@ def writer_schema(rubrika: str) -> dict:
         params["cuin"] = {**num_or_null, "description": "plnivost peří v cuin; u syntetiky null"}
         params["vaha_naplne"] = {**num_or_null, "description": "hmotnost náplně v gramech u stejné velikosti jako vaha"}
         params["delka"] = {**num_or_null, "description": "největší výška postavy v cm u stejné velikosti jako vaha"}
+    elif rubrika == "powerbanky":
+        params["vaha"] = {**num_or_null, "description": "hmotnost samotné powerbanky v gramech podle textu výrobce nebo testu. "
+                          "Hmotnost variant z katalogu e-shopu bývá i s obalem: nepoužívej ji, raději null"}
+        params["kapacita"] = {**num_or_null, "description": "udávaná kapacita článků v mAh, číslo bez jednotky a oddělovačů"}
+        params["energie"] = {**num_or_null, "description": "energie ve Wh, jen když ji podklady výslovně uvádějí; nedopočítávej"}
+        params["vykon"] = {**num_or_null, "description": "nejvyšší výstupní výkon ve W z jednoho portu"}
+        params["porty"] = {"type": "string", "description": "výstupy stručně, např. „2× USB-C“ nebo „USB-C, USB-A“"}
+        params["kryti"] = {"type": ["string", "null"], "description": "stupeň krytí, např. IP67; neuvedeno = null"}
     return {
         "type": "object",
         "properties": {
@@ -490,7 +503,7 @@ def maker_source(c: dict, page: dict, variants: list[str] | None = None) -> list
     maker_text = page.get("text", "")
     extra = []
     data = c.get("data") or {}
-    if data.get("grams"):
+    if data.get("grams") and c.get("rubrika") != "powerbanky":  # u powerbank je v katalogu hmotnost i s obalem
         extra.append(f"Hmotnost podle e-shopu výrobce (gramy, varianty): {data['grams']}")
     if data.get("price_range"):
         extra.append(f"Cena v e-shopu výrobce: {data['price_range']}")

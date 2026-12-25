@@ -12,20 +12,20 @@ module Jekyll
       "objem" => "Objem", "hmotnost" => "Hmotnost", "strih" => "Střih", "znacka" => "Značka",
       "tvar" => "Výška boty", "typ" => "Typ", "izolace" => "Izolace (R-faktor)",
       "osoby" => "Počet osob", "konstrukce" => "Konstrukce",
-      "komfort" => "Komfortní teplota", "napln" => "Náplň",
+      "komfort" => "Komfortní teplota", "napln" => "Náplň", "kapacita" => "Kapacita",
     }.freeze
 
     NAZVY_SLOUPCU = {
       "objem" => "Objem", "vaha" => "Hmotnost", "strih" => "Střih", "tvar" => "Výška",
       "urceni" => "Určení", "typ" => "Typ", "r" => "R-faktor",
       "osoby" => "Osob", "konstrukce" => "Konstrukce",
-      "komfort" => "Komfort", "napln" => "Náplň",
+      "komfort" => "Komfort", "napln" => "Náplň", "kapacita" => "Kapacita", "vykon" => "Výkon",
     }.freeze
 
     NAZVY_RAZENI = {
       "datum" => "od nejnovějších", "vaha" => "od nejlehčích", "objem" => "podle objemu",
       "r" => "od nejteplejších", "hodnoceni" => "podle známky",
-      "komfort" => "od nejteplejších",
+      "komfort" => "od nejteplejších", "kapacita" => "podle kapacity",
     }.freeze
 
     # Pásma filtrů: [id, popisek, podmínka]
@@ -40,6 +40,11 @@ module Jekyll
                            ["nad-2.5", "nad 2,5 kg", ->(_) { true }]],
       "hmotnost-spacaky" => [["do-800", "do 800 g", ->(v) { v < 800 }], ["800-1200", "800–1200 g", ->(v) { v <= 1200 }],
                              ["nad-1200", "nad 1200 g", ->(_) { true }]],
+      "hmotnost-powerbanky" => [["do-200", "do 200 g", ->(v) { v < 200 }], ["200-400", "200–400 g", ->(v) { v <= 400 }],
+                                ["nad-400", "nad 400 g", ->(_) { true }]],
+      "kapacita" => [["do-10000", "do 10 000 mAh", ->(v) { v <= 10_000 }],
+                     ["do-20000", "10 000–20 000 mAh", ->(v) { v <= 20_000 }],
+                     ["nad-20000", "nad 20 000 mAh", ->(_) { true }]],
       "osoby" => [["1", "1 osoba", ->(v) { v < 2 }], ["2", "2 osoby", ->(v) { v < 3 }], ["3", "3 a více", ->(_) { true }]],
       "izolace" => [["leto", "léto, do 3", ->(v) { v <= 3 }], ["3-5", "tři sezóny, 3–5", ->(v) { v <= 5 }],
                     ["zima", "zima, nad 5", ->(_) { true }]],
@@ -115,6 +120,7 @@ module Jekyll
       vaha = cislo(d["vaha"]) # „1550 (55L), 1650 (65L)“: bere se první číslo, jako na kartě recenze
       r = cislo(d["R-faktor"])
       osoby = cislo(d["osoby"])
+      kapacita = cislo(d["kapacita"])
       hodn = cislo(d["hodnoceni"])
       strih = { "unisex" => "unisex", "ženy" => "damsky", "muži" => "pansky" }[d["sex"].to_s.downcase]
       hodnoty = {
@@ -129,6 +135,8 @@ module Jekyll
         "r" => r && "R #{desetinne(d['R-faktor'])}",
         "komfort" => stupne(d["komfort"]),
         "napln" => d["napln"].to_s.downcase.then { |t| t.empty? ? nil : t },
+        "kapacita" => s_jednotkou(d["kapacita"], "mAh"),
+        "vykon" => d["vykon"] && "#{desetinne(d['vykon'])} W",
       }
       hmotnost_pasma = PASMA["hmotnost-#{jmeno}"]
       pasma = {
@@ -139,6 +147,7 @@ module Jekyll
         "osoby" => osoby && pasmo(PASMA["osoby"], osoby),
         "konstrukce" => bez_diakritiky(d["konstrukce"]).then { |t| t.empty? ? nil : t },
         "komfort" => sezona(p),
+        "kapacita" => kapacita && pasmo(PASMA["kapacita"], kapacita),
         "napln" => bez_diakritiky(d["napln"]).then { |t| t.empty? ? nil : t },
         "tvar" => bez_diakritiky(d["tvar"]).then { |t| t.empty? ? nil : t },
         "typ" => bez_diakritiky(d["typ"]).then { |t| t.empty? ? nil : t },
@@ -149,7 +158,7 @@ module Jekyll
         "znacka" => d["znacka"].to_s, "hodnoceni" => hodn && desetinne(d["hodnoceni"]),
         "hodnoty" => hodnoty, "pasma" => pasma.compact,
         "trideni" => { "datum" => poradi, "vaha" => vaha, "objem" => objem, "r" => r, "komfort" => teplota(d["komfort"]),
-                       "hodnoceni" => hodn }.compact,
+                       "kapacita" => kapacita, "hodnoceni" => hodn }.compact,
       }
     end
 

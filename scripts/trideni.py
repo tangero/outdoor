@@ -32,21 +32,26 @@ Web má rubriky:
   předsíně, tyče, kolíky, náhradní díly, plachty k autu, párty a rodinné kempové stany, výprodeje „past season“).
 - spacaky: spací pytle a quilty na turistiku, trek a expedice pro dospělé, péřové i syntetické (ne vložky do
   spacáků, bivakovací pytle, polštáře, hamaky a jejich podložky, dětské spacáky, obaly, výprodeje „past season“).
+- powerbanky: přenosné powerbanky do přírody, i solární a odolné, zhruba do 30 000 mAh (ne samostatné baterie a články,
+  nabíječky, samotné solární panely, svítilny a lucerny s funkcí powerbanky, elektrické stanice, startovací zdroje,
+  pouzdra, sady s panelem nebo kabelem, použité a rozbalené zboží). Stolní a čistě kancelářské modely priorita max. 2.
 
 Pro každého kandidáta urči:
 - relevantni: true jen pokud jde o jeden konkrétní produkt, který patří do některé rubriky.
   False pro homepage, kategorie, tiskové zprávy, články, výsledky firmy, oblečení, doplňky,
   lezecké vybavení, lyžařské boty a vše mimo rubriky.
-- rubrika: batohy | boty | karimatky | stany | spacaky | zadna.
+- rubrika: batohy | boty | karimatky | stany | spacaky | powerbanky | zadna.
 - model: jednotný název produktu ve tvaru „Značka Model“ bez barvy, velikosti a pohlaví
   (např. „Scarpa Ribelle Run 2 GTX“, „Osprey Exos 58“). Dámské a pánské verze téhož modelu
   mají stejný model. Druh zboží a náplň do názvu nepatří („SPACÁK VIKING 900“ → „Warmpeace Viking 900“),
-  číslo řady ano. Když produkt nemá jasný název, nech prázdné a relevantni=false.
+  číslo řady ano. U powerbank vynech i kapacitu a výkon, pokud nejsou součástí jména řady („Nitecore Carbo 20 20,000mAh
+  65W Power Bank“ → „Nitecore Carbo 20“, „Gravity 10'000 mAh“ → „Sunslice Gravity 10000“). Když produkt nemá jasný název, nech prázdné a relevantni=false.
 - priorita 1–5: 5 = nový nebo významný model, o který budou mít čtenáři zájem,
   1 = okrajový produkt. Městské a lifestyle produkty max. 2.
 - uz_recenzovano: true, pokud jde o stejný produkt jako některý z už recenzovaných modelů
   (i pod mírně jiným názvem, např. „WP“ × „Waterproof“, jiná velikost téže řady batohu nebo stanu).
   Spacáky s jiným číslem (Viking 300 × Viking 900) jsou různé modely s jinou teplotou, ne duplicity.
+  Powerbanky s jinou kapacitou nebo generací (NB10000 × NB20000, Gen 3 × Gen 4) jsou také různé modely.
 - duvod: krátce česky, proč.
 """
 
@@ -60,7 +65,7 @@ SCHEMA = {
                 "properties": {
                     "id": {"type": "string"},
                     "relevantni": {"type": "boolean"},
-                    "rubrika": {"type": "string", "enum": ["batohy", "boty", "karimatky", "stany", "spacaky", "zadna"]},
+                    "rubrika": {"type": "string", "enum": ["batohy", "boty", "karimatky", "stany", "spacaky", "powerbanky", "zadna"]},
                     "model": {"type": "string"},
                     "priorita": {"type": "integer"},
                     "uz_recenzovano": {"type": "boolean"},
