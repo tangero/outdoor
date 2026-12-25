@@ -63,7 +63,7 @@ Výrobce nabízí čtyři varianty: Regular Contour, Regular Rectangular Wide, L
 | Model | Váha (g) | R-faktor | Tloušťka (cm) | Typ | Hlavní výhody | Hlavní nevýhody |
 |---|---|---|---|---|---|---|
 | **Sea to Summit Pursuit Plus** | **835** | **4.2** | **7,5** | samonafukovací | Tichá, pohodlná, odolná, tvar Contour | Vyšší hmotnost, neúplné samonafukování |
-| Therm-a-Rest ProLite Apex (Regular) | 710 | 4.4 | 3.8 | samonafukovací | Vynikající kombinace pohodlí a tepelné izolace, odolné materiály, snadné samonafukování | Těžší než ultralehké nafukovací modely, větší balení |
+| Therm-a-Rest ProLite Apex (Regular) | 620 | 3.8 | 5 | samonafukovací | Vynikající kombinace pohodlí a tepelné izolace, odolné materiály, snadné samonafukování | Těžší než ultralehké nafukovací modely, větší balení |
 | Therm-a-Rest Trail Pro | 900 | 4.4 | 5 | samonafukovací | Výborná kombinace pohodlí, izolace a odolnosti pro 3-sezónní použití | Váha a skladnost horší než u ultralehkých modelů, delší čas nafouknutí |
 | Therm-a-Rest NeoAir XLite NXT MAX | 454 | 4.5 | 7.6 | nafukovací | Vynikající poměr teplo/váha, kompaktní balení, tichý materiál | Vyšší cena, pomalejší nafukování |
 | Sea to Summit Ether Light XT Insulated | 480 | 3.2 | 10 | nafukovací | Vysoký komfort, velmi nízká hmotnost a skladnost | Vyšší cena, pomalejší nafukování |

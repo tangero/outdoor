@@ -8,7 +8,7 @@ feature-img: "assets/img/feature-img/sleeping-pad.jpg"
 thumbnail: "https://www.trailshop.com/cdn/shop/products/13256_tr_prolite_apex_heatwave_regular_angle.jpg?v=1638833140"
 vaha: 620
 R-faktor: 3.8
-tloustka: 3.8
+tloustka: 5
 typ: samonafukovací
 pro: Vynikající kombinace pohodlí a tepelné izolace (R 3,8), odolné materiály, snadné samonafukování.
 proti: Těžší než ultralehké nafukovací modely, větší balení při sbalení.

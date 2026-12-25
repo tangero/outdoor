@@ -70,7 +70,7 @@ Na stejné adrese teď Klymit prodává nástupce **Insulated Static V Peak**. T
 
 **Sea to Summit Ether Light XR Insulated** má podle naší recenze R 4,1, tloušťku 10 cm a 525 g. Je tedy lehčí, teplejší a silnější, ale z tenčího nylonu 30D a 40D. Tu bychom zvolili na treky, Klymit tam, kde karimatka dostane zabrat.
 
-**Therm-a-Rest NeoAir XTherm NXT** (R 7,3, 430 g) je úplně jiná liga do mrazu. Na zimní noci na sněhu bychom zvolili ji, ne Klymit.
+**Therm-a-Rest NeoAir XTherm NXT** (R 7,3, 440 g) je úplně jiná liga do mrazu. Na zimní noci na sněhu bychom zvolili ji, ne Klymit.
 
 ## Pro koho je ideální?
 

@@ -64,7 +64,7 @@ Nástupce zatím nemá. Proti starší verzi této recenze jsme opravili hmotnos
 
 **Sea to Summit Ether Light XR Pro Insulated** je nejbližší soupeř. Podle naší recenze má R 7,4 a tloušťku 10 cm, ve velikosti Regular (183 × 55 cm) váží 560 g a stojí zhruba 219–289 USD podle velikosti. Obdélníková verze Large Rectangular (198 × 64 cm) ale váží 790 g, tedy víc než Pajak. Kdo chce co nejméně gramů a stačí mu užší karimatka, vezme Sea to Summit Regular. Kdo chce obdélník kolem 198 cm a 11 cm, za nás Pajak.
 
-**Therm-a-Rest NeoAir XTherm NXT** (R 7,3, 430 g, 6,4 cm podle naší recenze) je lehčí a o něco teplejší, ale skoro o polovinu tenčí. Na rychlé zimní výstupy bychom zvolili XTherm, do zimního tábora a pro spaní na boku Expedition.
+**Therm-a-Rest NeoAir XTherm NXT** (R 7,3, 440 g, 7,6 cm) je lehčí a o něco teplejší, ale asi o třetinu tenčí. Na rychlé zimní výstupy bychom zvolili XTherm, do zimního tábora a pro spaní na boku Expedition.
 
 **Pajak Alpine** má R 6,0, tloušťku 6,5 cm a mumiový tvar zúžený na 47 cm. Podle údajů výrobce je asi o 100 g lehčí. Za nás se těch zhruba 100 g navíc za Expedition vyplatí každému, kdo nespí jen na zádech.
 

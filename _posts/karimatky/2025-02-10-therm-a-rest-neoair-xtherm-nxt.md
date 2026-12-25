@@ -8,7 +8,7 @@ feature-img: "assets/img/feature-img/sleeping-pad.jpg"
 thumbnail: "https://m.media-amazon.com/images/I/614O3KcZIZL._AC_SL1500_.jpg"
 vaha: 440
 R-faktor: 7.3
-tloustka: 6.4
+tloustka: 7.6
 typ: nafukovací
 pro: Vynikající poměr tepla a váhy (R 7,3 při 440 g), odolné materiály, kompaktní balení, ideální pro zimní podmínky.
 proti: Vyšší cena, šustivý povrch, ruční nafukování bez integrovaného pumpovacího vaku.

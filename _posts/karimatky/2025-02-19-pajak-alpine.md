@@ -62,7 +62,7 @@ Starší verze této recenze uváděla 420 g, R 4,0 a tloušťku 7 cm. Žádný 
 
 ## Srovnání s konkurencí
 
-**Therm-a-Rest NeoAir XTherm NXT** má podle naší recenze R 7,3, hmotnost 430 g a tloušťku 6,4 cm. Je tedy teplejší i lehčí při stejné tloušťce. Alpine proti ní nabízí širší ramena a pumpovací vak v balení. Kdo chce na zimní noci co nejvíc tepla na gram, za nás má sáhnout po XTherm.
+**Therm-a-Rest NeoAir XTherm NXT** má R 7,3, hmotnost 440 g a tloušťku 7,6 cm. Je tedy teplejší, lehčí a o něco tlustší. Alpine proti ní nabízí širší ramena a pumpovací vak v balení. Kdo chce na zimní noci co nejvíc tepla na gram, za nás má sáhnout po XTherm.
 
 **Sea to Summit Ether Light XR Pro Insulated** (R 7,4, 560 g, 10 cm podle naší recenze) je výrazně silnější a pohodlnější pro spáče na boku. Podle naší recenze stojí zhruba 219–289 USD podle velikosti. Tu bychom zvolili, když chcete zimní teplo a k tomu tloušťku jako doma.
 

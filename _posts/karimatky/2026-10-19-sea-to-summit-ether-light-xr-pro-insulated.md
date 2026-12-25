@@ -65,10 +65,10 @@ Karimatka se vyrábí v pěti provedeních: Small (168 × 55 cm), Regular (183 �
 | Model | Váha (g) | R-faktor | Tloušťka (cm) | Typ | Hlavní výhody | Hlavní nevýhody |
 |---|---|---|---|---|---|---|
 | **Sea to Summit Ether Light XR Pro Insulated** | **560** | **7.4** | **10** | nafukovací | Velmi vysoká izolace, tloušťka 10 cm, pumpovací vak v obalu | Vyšší hmotnost a objem než u lehkých zimních modelů |
-| Therm-a-Rest NeoAir XTherm NXT | 430 | 7.3 | 6.4 | nafukovací | Vynikající poměr tepla a váhy, odolné materiály, kompaktní balení | Vyšší cena, šustivý povrch, ruční nafukování bez integrovaného pumpovacího vaku |
+| Therm-a-Rest NeoAir XTherm NXT | 440 | 7.3 | 7.6 | nafukovací | Vynikající poměr tepla a váhy, odolné materiály, kompaktní balení | Vyšší cena, šustivý povrch, ruční nafukování bez integrovaného pumpovacího vaku |
 | Pajak Expedition | 685 | 6.6 | 11 | nafukovací | Vynikající tepelná izolace a nízká hmotnost | Vyšší cena a omezená šířka pro širší postavy |
 
-NeoAir XTherm NXT nabízí podobnou izolaci při nižší hmotnosti a tloušťce 6,4 cm, ale nemá integrovaný pumpovací vak. Pajak Expedition je tlustší (11 cm) a těžší (685 g), s nižším R-faktorem 6,6. Oproti modelu Sea to Summit Ether Light XR Insulated nabízí Pro verze výrazně vyšší izolaci (R 7,4 oproti 4,1) při stejné tloušťce 10 cm, za cenu vyšší hmotnosti.
+NeoAir XTherm NXT nabízí podobnou izolaci při nižší hmotnosti a tloušťce 7,6 cm, ale nemá integrovaný pumpovací vak. Pajak Expedition je tlustší (11 cm) a těžší (685 g), s nižším R-faktorem 6,6. Oproti modelu Sea to Summit Ether Light XR Insulated nabízí Pro verze výrazně vyšší izolaci (R 7,4 oproti 4,1) při stejné tloušťce 10 cm, za cenu vyšší hmotnosti.
 
 ## Pro koho je ideální?
 
