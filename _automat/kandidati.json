@@ -45637,14 +45637,16 @@
         ],
         "variants": 1
       },
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Nitecore NB10000 Gen4",
       "rubrika": "powerbanky",
       "priorita": 3,
       "duvod": "Nová generace ultralehké powerbanky 10 000 mAh, jiná generace než dosud recenzované modely.",
       "trideno_at": "2026-12-25T12:29:58.905720+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "pokus_at": "2026-12-25T12:32:09.258954+00:00",
+      "soubor": "_posts/powerbanky/2026-12-25-nitecore-nb10000-gen4.md"
     },
     {
       "id": "e29e9a308cde3645",

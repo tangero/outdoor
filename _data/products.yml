@@ -593,3 +593,7 @@
   url: "/batohy/nemo-resolve-15l/"
   variants:
   - Nemo Resolve
+- name: Nitecore NB10000 Gen4
+  url: "/powerbanky/nitecore-nb10000-gen4/"
+  variants:
+  - Nitecore NB
