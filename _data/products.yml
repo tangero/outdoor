@@ -596,4 +596,6 @@
 - name: Nitecore NB10000 Gen4
   url: "/powerbanky/nitecore-nb10000-gen4/"
   variants:
-  - Nitecore NB
+  - Nitecore NB10000 Gen 4
+  - NB10000 Gen4
+  - NB10000 Gen 4
