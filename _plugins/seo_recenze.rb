@@ -61,7 +61,11 @@ module SeoRecenze
     return nil if d["hodnoceni"].nil?
 
     web = site.config["url"].to_s + site.config["baseurl"].to_s
-    autor = { "@type" => "Organization", "name" => site.config["title"], "url" => "#{web}/about" }
+    autor = if site.config["autor_recenzi"]
+              { "@type" => "Person", "name" => site.config["autor_recenzi"], "url" => "#{web}/about" }
+            else
+              { "@type" => "Organization", "name" => site.config["title"], "url" => "#{web}/about" }
+            end
     review = {
       "@type" => "Review",
       "name" => d["title"],

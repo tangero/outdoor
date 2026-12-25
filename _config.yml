@@ -31,6 +31,9 @@ collections:
     permalink: /novinky/:title/
 
 # Authors
+# Podpis recenzí (články s `model`): řádek pod nadpisem a autor ve strukturovaných datech.
+autor_recenzi: "Martin Plachta"
+
 authors:
   sal:
     name: Sal

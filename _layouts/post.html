@@ -28,7 +28,7 @@ kategorie a alternativy; data karty počítá _plugins/srovnani.rb do page.srovn
 
     <h1 class="cl-titul">{{ page.title }}</h1>
     <p class="cl-meta">
-        {% include datum.html d=page.date %}{% if page.last_modified_at %} · aktualizováno {% include datum.html d=page.last_modified_at %}{% endif %} · čtení na {{ minut }} {% if minut < 5 %}minuty{% else %}minut{% endif %}
+        {% if page.model and site.autor_recenzi %}<a href="{{ site.baseurl }}/about" rel="author">{{ site.autor_recenzi }}</a> · {% endif %}{% include datum.html d=page.date %}{% if page.last_modified_at %} · aktualizováno {% include datum.html d=page.last_modified_at %}{% endif %} · čtení na {{ minut }} {% if minut < 5 %}minuty{% else %}minut{% endif %}
         {% if page.zdroje.size > 0 %} · vychází z {{ page.zdroje.size }} {% if page.zdroje.size == 1 %}zdroje{% else %}zdrojů{% endif %}{% endif %}
     </p>
 

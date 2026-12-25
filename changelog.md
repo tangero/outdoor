@@ -1,5 +1,8 @@
 # Mediumish Jekyll Theme - Change Log
 
+## 2026-12-25 (podpis recenzí)
+- Recenze jsou podepsané: Martin Plachta pod nadpisem i jako autor ve strukturovaných datech (`autor_recenzi` v `_config.yml`).
+
 ## 2026-12-25 (powerbanky)
 - Rubrika Powerbanky zapojená do automatu: třídění, recenze, novinky, filtry (kapacita, hmotnost, značka), `/powerbanky/prehled/` a srovnávací stránky od pěti recenzí. Zdroje Nitecore, BioLite, Goal Zero, Sunslice, Xtorm a Viking.
 - Průvodce powerbankami: pravidla do letadla, opravené údaje o mrazu, účinnosti a hmotnosti, aktuální modely.
