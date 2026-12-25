@@ -67,11 +67,27 @@ class Obrazky(unittest.TestCase):
     def test_stejny_model(self):
         ok = [("Men's Forge 2.0 GORE-TEX | Tecnica", "Tecnica Forge 2.0 GTX"), ("Exos 58 Backpack", "Osprey Exos 58")]
         bad = [("Forge 3.0 GTX", "Tecnica Forge 2.0 GTX"), ("Moab 3 Mid", "Merrell Moab 3"),
-               ("Aether 65", "Osprey Aether Pro 75")]
+               ("Aether 65", "Osprey Aether Pro 75"), ("Transalper 24", "Dynafit Transalper"),
+               ("Kaha 3 Low GTX", "Hoka Kaha Low GTX")]
         for text, model in ok:
             self.assertTrue(recenze.same_model(text, model, model.split()[0]), text)
         for text, model in bad:
             self.assertFalse(recenze.same_model(text, model, model.split()[0]), text)
+
+    def test_presmerovani_na_jiny_model(self):
+        jiny = {"url": "https://www.tecnica.com/forge-3", "title": "Forge 3.0 GTX", "text": "forge gtx", "og_images": []}
+        with mock.patch.object(lib, "fetch_pages", return_value={C["url"]: jiny}), \
+                mock.patch.object(lib, "tinyfish_search", return_value=[]):
+            self.assertEqual(recenze.maker_page(dict(C)), {})
+
+    def test_vyrobce_neni_nezavisly(self):
+        self.assertEqual(recenze.maker_domain("https://www.inov-8.com.mx/a"), "inov-8.com.mx")
+        hits = [{"title": "x", "url": "https://us.tecnica.com/forge-2-0-gtx"}]
+        with mock.patch.object(lib, "tinyfish_search", return_value=hits), \
+                mock.patch.object(lib, "exa_search", return_value=[]), \
+                mock.patch.object(lib, "fetch_pages", return_value={}) as fetch:
+            self.assertEqual(recenze.independent_sources(C), [])
+        fetch.assert_not_called()
 
     def test_bez_obrazku_se_neplati(self):
         c = dict(C)

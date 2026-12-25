@@ -31,7 +31,7 @@ EST_COST = 0.03
 PAGE_CHARS = 10000
 MAX_AGE_DAYS = 60   # starší produkt už není novinka
 MAX_ATTEMPTS = 3    # neúspěch (API, síť, obrázek, neplatný text) se zkouší znovu v dalších bězích
-RETRY_STATES = ("chybi_obrazek", "neplatna")
+RETRY_STATES = ("chybi_obrazek", "neplatna", "malo_podkladu")
 
 # „Podklad“ je u bot běžně povrch terénu; zakázaný je jen ve smyslu zdrojů textu.
 META_RE = re.compile(r"\bAI\b|(?i:umělá inteligence|automaticky vygener|jazykový model"
@@ -184,6 +184,7 @@ def process(c: dict, dry_run: bool) -> str:
     text = page.get("text", "")
     if len(text) < 300 and not c.get("data"):
         c["novinka"] = "malo_podkladu"
+        c["novinka_pokusy"] = c.get("novinka_pokusy", 0) + 1
         return "stránka výrobce bez obsahu"
     image = find_image(c, page_images(page, c["model"], c["brand"]))
     if not image:

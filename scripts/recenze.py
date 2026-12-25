@@ -262,6 +262,17 @@ def domain(url: str) -> str:
     return host[4:] if host.startswith("www.") else host
 
 
+def maker_domain(url: str) -> str:
+    """Doména výrobce bez subdomén: us.lowa.com → lowa.com, www.inov-8.com.mx → inov-8.com.mx."""
+    parts = domain(url).split(".")
+    national = len(parts) > 2 and len(parts[-1]) == 2 and parts[-2] in ("co", "com", "net", "org")
+    return ".".join(parts[-3 if national else -2:])
+
+
+def on_domain(url: str, base: str) -> bool:
+    return domain(url) == base or domain(url).endswith("." + base)
+
+
 def model_tokens(model: str, brand: str) -> list[str]:
     words = re.findall(r"[a-z0-9]+", model.lower())
     brand_words = set(re.findall(r"[a-z0-9]+", brand.lower()))
@@ -338,7 +349,7 @@ def pick_candidates(queue: dict, count: int, only_id: str | None,
 
 
 BAD_IMAGE_RE = re.compile(r"\.svg|logo|icon|sprite|badge|flag|payment|placeholder", re.I)
-NOT_PRODUCT_RE = re.compile(r"/(?:blogs?|news|stories|collections?|category|support|search)(?:/|$)", re.I)
+NOT_PRODUCT_RE = re.compile(r"/(?:blogs?|news|stories|support|search)(?:/|$)", re.I)
 
 
 def page_url(c: dict) -> str:
@@ -352,13 +363,14 @@ VARIANT_WORDS = {"gtx", "gore", "goretex", "wp", "waterproof", "mid", "low", "lo
 
 def same_model(text: str, model: str, brand: str) -> bool:
     """Je v krátkém textu (název, adresa) přesně tenhle model? Musí sedět i číslo generace
-    („Forge 2.0“ × „Forge 3.0“) a nesmí přibýt jiná varianta („Forge“ × „Forge GTX“)."""
+    („Forge 2.0“ × „Forge 3.0“) a nesmí přibýt jiné číslo („Transalper“ × „Transalper 24“) ani varianta („Forge“ × „Forge GTX“)."""
     def words(t: str) -> set[str]:
         t = re.sub(r"gore[- ]?tex", "gtx", t.lower())
         return set(re.findall(r"[a-z]+|\d+", t))
     wanted = words(model) - words(brand)
     found = words(text)
-    return bool(wanted) and wanted <= found and not (found & VARIANT_WORDS) - words(model)
+    extra = {w for w in found - words(model) - words(brand) if w.isdigit() or w in VARIANT_WORDS}
+    return bool(wanted) and wanted <= found and not extra
 
 
 def page_images(page: dict, model: str, brand: str) -> list[str]:
@@ -373,10 +385,9 @@ def page_images(page: dict, model: str, brand: str) -> list[str]:
 
 def find_maker_url(c: dict) -> str:
     """Najde u stejného výrobce novou adresu produktu, když ta z fronty už neplatí."""
-    maker = ".".join(domain(c["url"]).split(".")[-2:])
+    maker = maker_domain(c["url"])
     for r in lib.tinyfish_search(f"{c['model']} {maker}"):
-        host = domain(r["url"])
-        if host != maker and not host.endswith("." + maker):
+        if not on_domain(r["url"], maker):
             continue
         if NOT_PRODUCT_RE.search(urlparse(r["url"]).path) or r["url"] == c["url"]:
             continue
@@ -386,19 +397,28 @@ def find_maker_url(c: dict) -> str:
 
 
 def maker_page(c: dict, max_chars: int = SOURCE_CHARS) -> dict:
-    """Stránka produktu u výrobce ({} když není). Zrušenou adresu zkusí nahradit novou."""
+    """Stránka produktu u výrobce ({} když není). Zrušenou adresu zkusí nahradit novou.
+
+    Přesměrování na jinou stránku platí, jen když její název přesně odpovídá modelu.
+    """
+    def fits(page: dict, asked: str) -> bool:
+        if not page or not mentions_model(page["title"] + " " + page["text"], c["model"], c["brand"]):
+            return False
+        same_url = urlparse(page["url"]).path.rstrip("/") == urlparse(asked).path.rstrip("/")
+        return same_url or same_model(page["title"], c["model"], c["brand"])
+
     url = page_url(c)
     page = lib.fetch_pages([url], max_chars=max_chars).get(url) or {}
-    if page and mentions_model(page["title"] + " " + page["text"], c["model"], c["brand"]):
+    if fits(page, url):
         return page
     found = find_maker_url(c)
     if found and found != url:
         new = lib.fetch_pages([found], max_chars=max_chars).get(found) or {}
-        if new and mentions_model(new["title"] + " " + new["text"], c["model"], c["brand"]):
+        if fits(new, found):
             log(f"   Nová adresa u výrobce: {found}")
             c["url_aktualni"] = found
             return new
-    return page
+    return {}
 
 
 def maker_source(c: dict, page: dict, variants: list[str] | None = None) -> list[dict]:
@@ -423,7 +443,7 @@ def maker_source(c: dict, page: dict, variants: list[str] | None = None) -> list
 def independent_sources(c: dict) -> list[dict]:
     """Nezávislé testy a zkušenosti majitelů [{url, title, text, druh}]."""
     model, brand = c["model"], c["brand"]
-    maker = domain(c["url"])
+    maker = maker_domain(c["url"])
     result_sets = []
     seen = set()
     for q in (f"{model} review", f"{model} test", f"{model} vs", f"{model} alternatives",
@@ -432,7 +452,7 @@ def independent_sources(c: dict) -> list[dict]:
         for r in lib.tinyfish_search(q):
             u = r["url"]
             d = domain(u)
-            if d == maker or any(s in d for s in SKIP_DOMAINS) or u in seen:
+            if on_domain(u, maker) or any(s in d for s in SKIP_DOMAINS) or u in seen:
                 continue
             seen.add(u)
             found.append(u)
@@ -608,9 +628,13 @@ def og_image(page_url: str) -> str:
     if lib.requests is None:
         return ""
     try:
-        page = lib.requests.get(page_url, headers={"User-Agent": lib.USER_AGENT}, timeout=20).text
+        resp = lib.requests.get(page_url, headers={"User-Agent": lib.USER_AGENT}, timeout=20)
+        resp.raise_for_status()  # chybové stránky mívají og:image s obecnou fotkou
+        page = resp.text
     except Exception:
         return ""
+    if urlparse(resp.url).path.rstrip("/") != urlparse(page_url).path.rstrip("/"):
+        return ""  # přesměrováno jinam, fotka může patřit jinému produktu
     m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', page, flags=re.I) \
         or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', page, flags=re.I)
     return html.unescape(m.group(1)) if m else ""
