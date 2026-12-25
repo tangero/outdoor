@@ -23,14 +23,20 @@ import yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import automat_lib as lib  # noqa: E402
 from automat_lib import log  # noqa: E402
-from recenze import find_image, page_images, peers_table, slugify, IMG_IN_TEXT  # noqa: E402
+from recenze import find_image, maker_page, page_images, page_url, peers_table, slugify, IMG_IN_TEXT  # noqa: E402
 
 NOVINKY_DIR = "_novinky"
 WEEKLY_LIMIT_USD = float(os.environ.get("NOVINKY_TYDENNI_LIMIT_USD", "0.5"))
 EST_COST = 0.03
 PAGE_CHARS = 10000
 MAX_AGE_DAYS = 60   # starší produkt už není novinka
-MAX_ATTEMPTS = 3    # dočasné chyby (API, síť) se zkoušejí znovu v dalších bězích
+MAX_ATTEMPTS = 3    # neúspěch (API, síť, obrázek, neplatný text) se zkouší znovu v dalších bězích
+RETRY_STATES = ("chybi_obrazek", "neplatna")
+
+# „Podklad“ je u bot běžně povrch terénu; zakázaný je jen ve smyslu zdrojů textu.
+META_RE = re.compile(r"\bAI\b|(?i:umělá inteligence|automaticky vygener|jazykový model"
+                     r"|\b(?:v|ve|z|ze|podle|dle)\s+(?:dodaných\s+|dostupných\s+)?podklad(?:ů|ech)\b"
+                     r"|\bpodklady\s+(?:neuvád|uvád|neobsah|nezmiň))")
 
 SYSTEM = """Píšeš krátké novinky pro český web o outdoorovém vybavení (batohy, boty, karimatky).
 Novinka představuje nový produkt čtenářům a pomáhá jim prvním redakčním pohledem pochopit,
@@ -42,7 +48,8 @@ Pravidla:
 - Jde o představení, ne plnou recenzi: nedávej známku, ale krátké redakční hodnocení je povinné.
   Tvrzení výrobce uváděj jako tvrzení výrobce („podle výrobce“, „výrobce uvádí“).
   Závěry, které z parametrů teprve usuzuješ, označ jako náš pohled, ne jako vyzkoušenou skutečnost.
-- Nezmiňuj, jak text vznikl, ani podklady a interní tabulky jako takové.
+- Nezmiňuj, jak text vznikl, ani podklady a interní tabulky jako takové. Když údaj chybí,
+  napiš, že ho výrobce neuvádí, ne že není v podkladech.
 - Délka těla 150–260 slov, česky, věcně a výstižně, bez reklamních superlativů a vykřičníků.
 - Tělo: krátký úvodní odstavec (co to je a pro koho), pak odrážky „Hlavní parametry“
   (jen to, co v podkladech je: hmotnost, objem, materiály, membrána, podešev, varianty,
@@ -106,7 +113,8 @@ def pick(queue: dict) -> list[dict]:
     done = existing_news()
     ready = [c for c in queue["items"]
              if c.get("status") == "vhodny" and c.get("strategy") != "drafts-import"
-             and not c.get("novinka") and c.get("novinka_pokusy", 0) < MAX_ATTEMPTS
+             and (not c.get("novinka") or c["novinka"] in RETRY_STATES)
+             and c.get("novinka_pokusy", 0) < MAX_ATTEMPTS
              and fresh(c) and c.get("rubrika") in lib.RUBRIKY
              and lib.model_key(c.get("model", "")) not in reviewed | done]
     ready.sort(key=lambda c: (c.get("published_at") or "", c.get("priorita", 0)), reverse=True)
@@ -145,8 +153,9 @@ def validate(draft: dict) -> list[str]:
         errors.append(f"délka {words} slov")
     if not re.search(r"\*\*Náš pohled:\*\*\s*\S", body):
         errors.append("chybí redakční blok Náš pohled")
-    if re.search(r"\bAI\b|umělá inteligence|automaticky vygener|jazykový model|podklad", body):
-        errors.append("zmiňuje vznik textu nebo podklady")
+    meta = META_RE.search(body)
+    if meta:
+        errors.append(f"zmiňuje vznik textu nebo podklady („{body[max(0, meta.start() - 30):meta.end() + 30]}“)")
     if not draft["dost_podkladu"]:
         errors.append("málo podkladů")
     return errors
@@ -158,10 +167,10 @@ def build(c: dict, draft: dict, image: str) -> tuple[str, str]:
     path = os.path.join(NOVINKY_DIR, f"{date:%Y-%m-%d}-{slugify(model)}.md")
     fm = {"layout": "novinka", "title": draft["title"].strip(), "date": f"{date:%Y-%m-%d %H:%M:%S} +0000",
           "model": model, "znacka": lib.brand_of(model, c.get("brand", "")), "rubrika": c["rubrika"],
-          "thumbnail": image, "perex": draft["perex"].strip(), "odkaz_vyrobce": c["url"]}
+          "thumbnail": image, "perex": draft["perex"].strip(), "odkaz_vyrobce": page_url(c)}
     if draft["cena"].strip():
         fm["cena"] = draft["cena"].strip()
-    fm.update({"automat": True, "zdroje": [c["url"]]})
+    fm.update({"automat": True, "zdroje": [page_url(c)]})
     body = draft["telo"].strip()
     parts = body.split("\n\n", 1)
     body = parts[0] + f"\n\n![{model}]({lib.cld(image, IMG_IN_TEXT)})" + ("\n\n" + parts[1] if len(parts) > 1 else "")
@@ -171,14 +180,15 @@ def build(c: dict, draft: dict, image: str) -> tuple[str, str]:
 
 def process(c: dict, dry_run: bool) -> str:
     log(f"\n📰 {c['model']} ({c['rubrika']}, {c['brand']})")
-    page = lib.fetch_pages([c["url"]], PAGE_CHARS).get(c["url"], {})
+    page = maker_page(c, PAGE_CHARS)
     text = page.get("text", "")
     if len(text) < 300 and not c.get("data"):
         c["novinka"] = "malo_podkladu"
         return "stránka výrobce bez obsahu"
-    image = find_image(c, page_images(text))
+    image = find_image(c, page_images(page, c["model"], c["brand"]))
     if not image:
         c["novinka"] = "chybi_obrazek"
+        c["novinka_pokusy"] = c.get("novinka_pokusy", 0) + 1
         return "chybí obrázek"
     user = (f"Katalogová data:\n{describe(c)}\n\n"
             f"Stránka výrobce:\n<stranka>\n{text[:PAGE_CHARS]}\n</stranka>\n\n"
@@ -190,6 +200,7 @@ def process(c: dict, dry_run: bool) -> str:
     path, content = build(c, draft, image)
     if errors:
         c["novinka"] = "neplatna"
+        c["novinka_pokusy"] = c.get("novinka_pokusy", 0) + 1
         c["novinka_problemy"] = errors
         if dry_run:
             save_dry(path, content, "NEPLATNE")
@@ -225,7 +236,7 @@ def main():
     picked = pick(queue)
     log(f"📰 Kandidátů na novinku: {len(picked)}, na novinky tento týden {spent_on_news():.2f} USD.")
     results, written = [], 0
-    for c in picked[: args.pocet * 3]:
+    for c in picked[: args.pocet * 5]:
         if written >= args.pocet:
             break
         if spent_on_news() + EST_COST > WEEKLY_LIMIT_USD:

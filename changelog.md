@@ -1,5 +1,12 @@
 # Mediumish Jekyll Theme - Change Log
 
+## 2026-12-25 (automat recenzí)
+- Obrázky: adresy se berou z TinyFish (`image_links`, og:image), náhledy Hoka a Mammut ve větší verzi, za zrušenou stránku výrobce se hledá nová. Kandidát bez obrázku se nepočítá do pokusů a pozná se před rešerší.
+- Opravy recenzí mění jen vadné věty a podklady čtou z cache; nejvýš tři kola místo dvou. Limit odpovědi kontroly 32 000 tokenů.
+- Dva běhy týdně píšou po třech recenzích (dřív po dvou), týdenní rozpočet zůstává 2 USD.
+- Novinky: slovo „podklad“ ve smyslu terénu už text nevyřadí, neúspěšné novinky se zkusí znovu (nejvýš třikrát).
+- Testy bez sítě: `python -m unittest discover scripts`.
+
 ## 2026-10-26 (Vybavení do přírody)
 - Statistiky reklamy: beacon zobrazení posílá `view_id` (bez něj ho vibecoding.cz odmítal a zobrazení se od 20. 10. nepočítala). Blok „Naše akce“ je i pod textem novinek.
 - Build zrychlen ze 7 min na Cloudflare na desítky sekund: `product_linker.rb` sestavuje vzory produktů jednou za build. Výstup webu beze změny (1251 odkazů na produkty).

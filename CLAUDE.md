@@ -19,6 +19,7 @@ python scripts/monitor.py --dry-run --verbose [--only Keen]   # monitoring nane�
 python scripts/trideni.py --verbose     # třídění kandidátů (Haiku), potřebuje ANTHROPIC_API_KEY
 python scripts/recenze.py --pocet 1 --dry-run --verbose       # recenze do _automat/nanecisto/
 python scripts/novinky.py --pocet 3 --dry-run --verbose       # novinky do _automat/nanecisto/
+python -m unittest discover scripts     # testy automatu, bez sítě a zdarma
 gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý automat v Actions nanečisto
                                         # (pocet=0 jen novinky; -f limit=N kolik třídit, -f novinky=N,
                                         #  -f rubrika=batohy,karimatky jen vybrané rubriky; i pro rezim=recenze)
@@ -83,11 +84,12 @@ gh workflow run monitor.yml --ref <větev> -f rezim=test -f pocet=1   # celý au
      fronty `_automat/kandidati.json` (barevné varianty se slučují podle názvu).
   2. `trideni.py` (Haiku) určí rubriku, jednotný `model` a prioritu; stavy
      `novy → vhodny | zamitnuty | duplicitni` (duplicita proti `_posts` i frontě).
-  3. `recenze.py` (út a pá 6:00 UTC, 2 kusy) vezme `vhodny` podle priority a střídá
+  3. `recenze.py` (út a pá 6:00 UTC, 3 kusy) vezme `vhodny` podle priority a střídá
      rubriky (první je ta s nejstarším posledním článkem, v rubrice se střídají značky;
      `--rubrika` omezí výběr): rešerše (stránka výrobce + nezávislé testy a srovnání přes
      TinyFish Search/Fetch, záložně Exa) → text s redakčním verdiktem (Sonnet, strukturovaný
-     výstup) → kontrola faktů a redakční kvality (Haiku, až 2 kola oprav) →
+     výstup) → kontrola faktů a redakční kvality (Haiku, až 3 kola oprav;
+     psaní i opravy mají společný system, schéma a blok podkladů, jinak se zruší cache) →
      `_posts/<rubrika>/` + záznam do `_data/products.yml`. Workflow commitne články i stav
      fronty rovnou do `main` (majitel je prochází a opravuje dodatečně). Značky z posledních
      14 dní dostávají přednost až po ostatních.

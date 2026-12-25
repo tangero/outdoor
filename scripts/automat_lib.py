@@ -76,6 +76,11 @@ def strip_html(html: str) -> str:
 # Stahování stránek
 # --------------------------------------------------------------------------- #
 
+def _as_list(value: Any) -> list[str]:
+    values = value if isinstance(value, list) else [value]
+    return [v for v in values if isinstance(v, str) and v]
+
+
 def _tinyfish_fetch(urls: list[str]) -> dict[str, dict[str, str]]:
     key = os.environ.get("TINYFISH_API_KEY")
     if not key or requests is None:
@@ -87,7 +92,8 @@ def _tinyfish_fetch(urls: list[str]) -> dict[str, dict[str, str]]:
             resp = requests.post(
                 TINYFISH_FETCH_URL,
                 headers={"X-API-Key": key, "Content-Type": "application/json"},
-                json={"urls": batch, "format": "markdown"},
+                # Markdown obrázky neobsahuje, jejich adresy vrací jen tyhle dvě volby.
+                json={"urls": batch, "format": "markdown", "image_links": True, "page_metadata": True},
                 timeout=120,
             )
             resp.raise_for_status()
@@ -103,6 +109,8 @@ def _tinyfish_fetch(urls: list[str]) -> dict[str, dict[str, str]]:
                     "title": r.get("title") or "",
                     "text": text,
                     "via": "tinyfish",
+                    "og_images": _as_list(((r.get("page_metadata") or {}).get("og") or {}).get("image")),
+                    "image_links": _as_list(r.get("image_links")),
                 }
         for err in data.get("errors", []):
             log(f"   TinyFish: {err.get('url')} → {err.get('error') or err}", verbose_only=True)
@@ -207,7 +215,7 @@ MODEL_WRITER = "claude-sonnet-5-5"
 # USD za 1M tokenů: (vstup, výstup, čtení cache, zápis cache)
 PRICES = {
     "claude-haiku-5-5": (0.10, 0.50, 0.01, 0.125),
-    "claude-sonnet-5-5": (2.00, 10.00, 0.20, 2.50),
+    "claude-sonnet-5-5": (2.00, 10.00, 0.10, 2.50),
     "claude-opus-5-5": (4.00, 20.00, 0.20, 5.00),
 }
 
@@ -259,9 +267,13 @@ class BudgetExceeded(Exception):
 _client = None
 
 
-def claude_json(model: str, system: str, user: str, schema: dict[str, Any], label: str,
+def claude_json(model: str, system: str, user: str | list[dict[str, Any]], schema: dict[str, Any], label: str,
                 effort: str = "medium", max_tokens: int = 16000) -> dict[str, Any]:
-    """Zavolá Claude se strukturovaným výstupem (JSON schéma) a zaeviduje náklady."""
+    """Zavolá Claude se strukturovaným výstupem (JSON schéma) a zaeviduje náklady.
+
+    `user` je text, nebo seznam bloků (kvůli `cache_control` na společném začátku). Cache platí,
+    jen když je stejný model, system, schéma i začátek zprávy.
+    """
     global _client
     import anthropic
 
@@ -289,8 +301,10 @@ def claude_json(model: str, system: str, user: str, schema: dict[str, Any], labe
 
     cost = usage_cost(model, response.usage)
     record_cost(cost, label)
-    log(f"   💰 {label}: {cost:.4f} USD ({response.usage.input_tokens} in / "
-        f"{response.usage.output_tokens} out)", verbose_only=True)
+    cached = getattr(response.usage, "cache_read_input_tokens", 0) or 0
+    written = getattr(response.usage, "cache_creation_input_tokens", 0) or 0
+    log(f"   💰 {label}: {cost:.4f} USD ({response.usage.input_tokens} in / {cached} z cache / "
+        f"{written} do cache / {response.usage.output_tokens} out)", verbose_only=True)
 
     if response.stop_reason == "refusal":
         raise RuntimeError(f"Model odmítl odpovědět ({label}).")
@@ -447,6 +461,16 @@ def upload_image(url: str, public_id: str) -> str:
     except Exception as e:
         log(f"   ⚠️  Nahrání do Cloudinary selhalo: {e}")
         return ""
+
+
+def image_variants(url: str) -> list[str]:
+    """Adresa obrázku a před ní větší verze, pokud ji server výrobce umí (náhledy z Exa bývají 65 px)."""
+    bigger = url
+    if "dms.deckers.com/" in url:  # Hoka
+        bigger = re.sub(r"/w_\d+/", "/w_1200/", url)
+    elif "/cdn-cgi/image/" in url:  # Mammut
+        bigger = re.sub(r"\bwidth=\d+", "width=1200", url)
+    return list(dict.fromkeys([bigger, url]))
 
 
 def image_ok(url: str) -> bool:
