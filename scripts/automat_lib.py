@@ -320,7 +320,7 @@ def claude_json(model: str, system: str, user: str | list[dict[str, Any]], schem
 # Stávající recenze
 # --------------------------------------------------------------------------- #
 
-RUBRIKY = ["batohy", "boty", "karimatky", "stany", "spacaky"]
+RUBRIKY = ["batohy", "boty", "karimatky", "stany", "spacaky", "powerbanky"]
 POSTS_DIR = "_posts"
 PRODUCTS_PATH = os.path.join("_data", "products.yml")
 
@@ -375,6 +375,7 @@ def exa_search(query: str, num_results: int = 6, exclude_domains: Optional[list[
 MODEL_SYNONYMS = [
     (r"\bwaterproof\b", "wp"), (r"\bgore tex\b", "gtx"), (r"\bgoretex\b", "gtx"),
     (r"\bmid cut\b", "mid"), (r"\bultralight\b", "ul"),
+    (r"\bpower ?bank\b", ""), (r"\bgen (\d)\b", r"gen\1"),
 ]
 MODEL_NOISE = {"men", "mens", "women", "womens", "s", "w", "m", "the", "unisex", "shoe", "shoes",
                "boot", "boots", "backpack", "pack", "pad", "sleeping", "bag", "tent", "backpacking"}

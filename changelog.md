@@ -1,5 +1,9 @@
 # Mediumish Jekyll Theme - Change Log
 
+## 2026-12-25 (powerbanky)
+- Rubrika Powerbanky zapojená do automatu: třídění, recenze, novinky, filtry (kapacita, hmotnost, značka), `/powerbanky/prehled/` a srovnávací stránky od pěti recenzí. Zdroje Nitecore, BioLite, Goal Zero, Sunslice, Xtorm a Viking.
+- Průvodce powerbankami: pravidla do letadla, opravené údaje o mrazu, účinnosti a hmotnosti, aktuální modely.
+
 ## 2026-12-25 (spacáky)
 - Nová rubrika Spacáky: průvodce, filtry a řazení podle komfortní teploty, `/spacaky/prehled/`, srovnávací stránky od pěti recenzí. Zdroje Warmpeace, Sir Joseph, Husky, Pinguin a Yate.
 - Recenze: nezávislý zdroj musí jmenovat přesný model, věty o podkladech a interním přehledu kontrola nepustí.

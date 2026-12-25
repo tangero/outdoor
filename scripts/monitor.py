@@ -367,7 +367,7 @@ def parse_scrape(source: dict[str, Any], since: datetime) -> list[dict[str, Any]
     items = []
     for elem in soup.select(item_sel):
         title_node = elem.select_one(title_sel) if title_sel else elem
-        title = title_node.get_text(strip=True) if title_node else ""
+        title = title_node.get_text(" ", strip=True) if title_node else ""
 
         link = ""
         if link_sel:
@@ -387,9 +387,11 @@ def parse_scrape(source: dict[str, Any], since: datetime) -> list[dict[str, Any]
             if thumb_node:
                 if thumb_node.name == "img":
                     thumbnail = thumb_node.get("src", "") or thumb_node.get("data-src", "")
+                elif thumb_node.name == "meta":
+                    thumbnail = thumb_node.get("content", "")
                 else:
                     thumbnail = thumb_node.get_text(strip=True)
-                thumbnail = urljoin(base_url or list_url, thumbnail)
+                thumbnail = urljoin(base_url or list_url, thumbnail) if thumbnail else ""
 
         if title and link:
             items.append({"title": title, "url": link, "snippet": snippet, "thumbnail": thumbnail})

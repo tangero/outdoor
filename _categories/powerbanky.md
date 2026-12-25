@@ -1,9 +1,12 @@
 ---
 layout: category
-title: "Power banky"
-description: "Powerbanky do přírody: jak vybrat kapacitu, hmotnost a odolnost na vícedenní treky a výpravy bez elektřiny."
+title: "Powerbanky"
+seo_titulek: "Powerbanky do přírody: jak vybrat lehkou, odolnou i do letadla"
+nadpis: "Powerbanky: lehké, odolné i do letadla"
+description: "Jak vybrat powerbanku na výlet i vícedenní trek: kapacita, hmotnost, odolnost, chování v mrazu a pravidla do letadla."
 name: "powerbanky"
 permalink: /powerbanky/
+uvod: "Na víkend stačí powerbanka do 10 000 mAh, na tři až pět dní 10 000 až 20 000 mAh. Větší dává smysl jen na dlouhé treky nebo pro víc zařízení. Do letadla smí jen modely do 100 Wh, a to v příručním zavazadle."
 ---
 
 
@@ -27,12 +30,12 @@ Kapacita power banky se udává v mAh (miliampérhodinách) a určuje, kolikrát
 - **Dlouhé expedice (více než 5 dní, přechody hor, expedice do divočiny)**: Power banky nad **20 000 mAh**, často kombinované se solárními panely pro obnovu energie.
 
 
-### Doporučené modely
-- **Goal Zero Venture 35** (9 600 mAh) - Odolná, vodotěsná, s vestavěnou LED svítilnou.
-- **NiteCore LC10** (3 400 mAh) - Ultralehká power banka s vestavěným světlem a nabíjením přes USB a Lightning.
-- **Charmast Power Bank** (26 800 mAh) - Vysoce výkonná, s více porty pro nabíjení více zařízení.
-- **Anker PowerCore+ 26800 PD** - Ideální pro nabíjení většího množství zařízení včetně notebooků.
-- **BioLite PD** (20 000 mAh) - Výborná kombinace vysoké kapacity a rychlého nabíjení.
+### Modely, na které se podívat
+- **Nitecore NB10000 Gen4** (10 000 mAh): výrobce uvádí 140 gramů a odolnost proti vodě IPX7. Lehká volba na víkend.
+- **Goal Zero Venture 35** (9 600 mAh): odolná proti vodě i prachu (IP67), s malou svítilnou.
+- **Goal Zero Venture 75** (19 200 mAh): stejně odolná, s výkonem 60 W zvládne i menší notebook.
+- **Nitecore Carbo 20** (20 000 mAh): výkon 65 W, dva porty USB-C a krytí IPX8.
+- **Nitecore Summit Air** (8 000 mAh): stavěná na mráz, podle výrobce funguje až do −40 °C.
 
 **Jak to řeším já?** 
 Používám kvalitní power banky s kapacitou 20 000 mAh, pokud chodím na několikadenní výlety a nejsem si jistý, kdy se dostanu k elektřině. Velmi často je mi trapné v hospodě, kde jím, je poprosit o možnost dobíjení, takže raději vezmu o 150 gramů těžší power banku. Plus s sebou mám ještě záložní magsafe powerbanku, která se přichytí na můj iPhone a dobije ho. Tu mám vždycky až jako poslední zálohu a používám ji jen v případě, že mi došla šťáva na mapy, bez kterých se neobejdu. 
@@ -54,11 +57,11 @@ Moderní power banky se liší nejen kapacitou, ale také rychlostí nabíjení 
 
 Účinnost power banky je klíčovým faktorem, který ovlivňuje reálně dostupnou kapacitu pro nabíjení zařízení. Udávaná kapacita power banky je založena na napětí **3,7 V**, což odpovídá napětí článků uvnitř power banky. Nicméně výstupní napětí je obvykle **5 V**, což znamená, že dochází ke ztrátám při převodu napětí. Efektivita tohoto převodu se pohybuje mezi **70–90 %** v závislosti na kvalitě použitých komponentů.
 
-Vyšší účinnost mají power banky, které využívají moderní **Li-Pol baterie** s pokročilými měniči napětí. Například u power banky s kapacitou **20 000 mAh při 3,7 V** a účinností **85 %** je reálně dostupná kapacita pro nabíjení zařízení při **5 V** přibližně **12 500 mAh**. To znamená, že stejná kapacita na papíře nemusí znamenat stejné množství skutečně využitelné energie.
+Účinnost závisí hlavně na kvalitě měniče napětí. Například u power banky s kapacitou **20 000 mAh při 3,7 V** a účinností **85 %** je reálně dostupná kapacita pro nabíjení zařízení při **5 V** přibližně **12 500 mAh**. To znamená, že stejná kapacita na papíře nemusí znamenat stejné množství skutečně využitelné energie.
 
 K určení účinnosti lze využít **USB wattmetry**, které změří reálné množství energie dodané do zařízení. Také je možné provést empirický test, kdy se spočítá, kolikrát power banka zvládne plně nabít konkrétní zařízení. Nejefektivnější modely dosahují účinnosti přes **85 %**, zatímco méně kvalitní power banky mohou mít účinnost pouze **70 %**, což znamená vyšší energetické ztráty.
 
-A to je také důvod, proč doporučuju power banky s PD/QC elektronikou. Ta musí být kvalitnější a i když je větší a těžší, tak vám výrazně zvýší účinnost a tím i fakticky dostupnou kapacitu. 
+A to je také důvod, proč doporučuju power banky s PD/QC elektronikou. Bývá kvalitnější a z udávané kapacity vám pak zbude víc. 
 
 
 
@@ -66,7 +69,7 @@ A to je také důvod, proč doporučuju power banky s PD/QC elektronikou. Ta mus
 
 ## 3. Poměr hmotnosti a kapacity
 
-Hmotnost power banky hraje zásadní roli, zejména při dlouhých túrách. Hmotnost powerbanky ovlivňuje typ baterií (Li-Ion vs. Li-Pol), účinnost převodu energie, materiál konstrukce, doplňkové funkce a zamýšlené použití. Li-Pol články a minimalistický design umožňují lehčí modely, zatímco vyšší kapacita a odolnost vedou k těžším variantám. Při výběru je proto klíčové zvážit, zda preferujete lehkost, nebo výdrž. Taková powerbanka Nitecore NB10000 GEN2 (Li-Pol, 10 000 mAh) váží jen 155 g, zatímco Xiaomi Mi Power Bank 2C (Li-Ion, 20 000 mAh) má 338 g.
+Hmotnost power banky hraje zásadní roli, zejména při dlouhých túrách. Rozhoduje o ní hlavně kapacita, potom materiál obalu, odolnost a doplňky jako displej nebo svítilna. Lehké modely s 10 000 mAh váží kolem 150 gramů, běžné kolem 200 gramů a odolné v gumovém obalu i přes 300 gramů. Srovnávejte proto vždycky jen powerbanky s podobnou kapacitou.
 
 | Kapacita (mAh) | Přibližná hmotnost (g) | Počet nabití mobilu (4 000 mAh) |
 |---------------|--------------------|-------------------------|
@@ -75,7 +78,7 @@ Hmotnost power banky hraje zásadní roli, zejména při dlouhých túrách. Hmo
 | 20 000       | 400                | 4                        |
 | 30 000       | 600+               | 6+                       |
 
-Ideální power banka by měla mít co nejnižší hmotnost při zachování dostatečné kapacity. Obecně doporučuji jít spíš do power bank vybavených Li-Pol články, které jsou lehčí a větší a navíc stabilnější v zimě. 
+Ideální power banka by měla mít co nejnižší hmotnost při zachování dostatečné kapacity. Pozor na hmotnost uváděnou v e-shopech, někdy je to váha i s krabicí a kabelem.
 
 ---
 
@@ -94,37 +97,41 @@ Power banky se liší také podle typů konektorů:
 
 Při cestování do přírody je důležité, aby power banka vydržela náročné podmínky:
 
-- **Voděodolnost**: Stupeň krytí **IP67 nebo IP68**.
+- **Voděodolnost**: Stupeň krytí **IP67 nebo IP68** znamená, že powerbanka přežije i ponoření. Na déšť stačí méně. U krytí **IPX7** výrobce ochranu proti prachu neuvádí.
 - **Odolnost proti nárazu**: Gumové kryty a pevné šasi.
-- **Rozsah provozních teplot**: Některé power banky jsou odolné vůči mrazu až do -20 °C. Dejte si na to pozor. Li-Ion články se v zimě vybíjejí rychleji než Li-Pol články, protože lithium-iontové baterie mají horší výkon při nízkých teplotách. Při extrémních mrazech mohou dokonce přestat fungovat úplně. Zde je podrobný popis problému a doporučení, jak se o články v zimě starat.
+- **Rozsah provozních teplot**: Většina power bank je stavěná na teploty nad nulou, některé modely mají články do mrazu. Víc v kapitole o zimě.
 
 ---
 
 ## 6. Alternativní způsoby dobíjení
 
-- **Solární panely**: Například **Goal Zero Flip 12**, který lze dobíjet ze solárního panelu.
+- **Samostatný solární panel**: Připojíte ho k power bance a na delší zastávce ji dobijete. Třeba Goal Zero u modelu Flip 12 (3 350 mAh) uvádí s vlastním panelem Nomad 5 asi čtyři hodiny na slunci.
+- **Power banka s vestavěným panelem**: Panel velikosti telefonu dodá jen málo energie. Berte ho jako nouzovku, ne jako hlavní zdroj.
 - **Dynamo generátory**: Možnost dobíjet power banku mechanickou energií.
 
 ---
 
 ## 7. Power banky v zimě
 
-Jak nízké teploty ovlivňují Li-Ion a Li-Pol články?
+V mrazu baterie dočasně ztrácí část kapacity a power banka se může vypnout dřív, než je prázdná. Po ohřátí se kapacita z velké části vrátí. Platí to pro články Li-Ion i Li-Pol.
 
-Li-Ion baterie (např. 18650):
-- Nejvíce citlivé na mráz.
-- Při 0 °C ztrácejí 20–30 % své kapacity.
-- Při -10 °C se může využitelná kapacita snížit až o 50 %.
-- Při -20 °C mohou přestat fungovat úplně.
-- Nabíjení při teplotách pod 0 °C může trvale poškodit články.
+- **Noste ji u těla**, ve dne ve vnitřní kapse a v noci ve spacáku.
+- **Nenabíjejte ji pod nulou.** Nabíjení promrzlé baterie ji může trvale poškodit. Nejdřív ji nechte ohřát.
+- **Počítejte s rezervou.** Do zimy vezměte větší kapacitu, než jakou potřebujete v létě.
+- **Na zimní výpravy** existují modely se články do mrazu. Například Nitecore Summit 10 si podle výrobce udrží při −40 °C asi 70 procent kapacity.
 
-Li-Pol baterie:
-- Lépe zvládají chlad díky měkčímu elektrolytu.
-- Při 0 °C ztrácejí jen asi 10–15 % kapacity.
-- Při -10 °C je ztráta kapacity obvykle do 30 %.
-- I při -20 °C mohou stále částečně fungovat.
+---
 
-Pokud plánujete zimní expedici, Li-Pol baterie jsou lepší volbou, protože mají menší ztrátu kapacity v chladu.
+## 8. Power banka do letadla
+
+Rozhoduje energie ve watthodinách (Wh), ne kapacita v mAh. Když ji na obalu nenajdete, spočítejte si ji: kapacitu v mAh vynásobte napětím článků, obvykle 3,7 V, a vydělte tisícem. Power banka s 20 000 mAh má tedy 74 Wh, limit 100 Wh odpovídá asi 27 000 mAh.
+
+- **Jen do příručního zavazadla**, do odbaveného kufru power banka nesmí.
+- **Nejvýš dvě na osobu.** Od 27. března 2026 to [stanovila organizace ICAO](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation).
+- **Za letu ji nedobíjejte.** Nabíjet z ní telefon ICAO nedoporučuje a některé aerolinky to zakazují úplně.
+- **Nad 100 Wh doma.** Od 1. ledna 2027 je pravidla [asociace IATA](https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf) cestujícím zakazují.
+
+Aerolinky můžou být přísnější, některé povolí jen jeden kus. Pravidla té své si ověřte před každou cestou.
 
 ## Moje závěrečná doporučení: 
 

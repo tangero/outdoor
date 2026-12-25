@@ -1,6 +1,7 @@
 """Testy automatu bez sítě a bez placených volání: python -m unittest discover scripts"""
 
 import os
+import re
 import sys
 import unittest
 from unittest import mock
@@ -223,12 +224,54 @@ class PresneZdroje(unittest.TestCase):
         self.assertEqual(n("Nejlehčí batoh v našem přehledu."), [])
 
 
+class Powerbanky(unittest.TestCase):
+    def test_zdroje_pousti_jen_powerbanky(self):
+        zdroje = {s["name"]: re.compile(s["exclude_title"], re.I) for s in monitor.load_sources()
+                  if s.get("category") == "powerbanky" and s.get("exclude_title")}
+        ano = {"Nitecore": ["Nitecore Carbo 20 20,000mAh 65W Waterproof USB-C Power Bank"], "BioLite": ["Charge 80 PD", "Charge 100 Max"],
+               "Goal Zero": ["Venture 35", "New Sherpa 100PD"], "Sunslice": ["Gravity 10 Extreme - 10'000 mAh"],
+               "Xtorm": ["Rugged Solar Powerbank 10.000 mAh - 20W", "Xtreme Power Bank Rugged 20W - 10.000 mAh"]}
+        ne = {"Nitecore": ["Nitecore NL2150 5000mAh Rechargeable 21700 Battery", "Nitecore UT27 MCT Headlamp with NB10000 Gen 4 Power Bank"],
+              "BioLite": ["Luci Charge 150", "Charge 100 Max + Fast Charger"], "Goal Zero": ["Venture 35 (Open Box)", "Venture 35 + Nomad 10 Kit"],
+              "Sunslice": ["TREKKER KIT: 12 Watts Solar Panel + 10000 mAh power bank + Cable", "Gravity 512Wh - 600W Portable Solar Power Generator"],
+              "Xtorm": ["Power Bank Cyber 100W - 24.000 mAh", "Rugged Power Bank 10.000 mAh + Rugged USB-C PD 240W Cable"]}
+        for znacka, nazvy in ano.items():
+            for n in nazvy:
+                self.assertFalse(zdroje[znacka].search(n), n)
+        for znacka, nazvy in ne.items():
+            for n in nazvy:
+                self.assertTrue(zdroje[znacka].search(n), n)
+
+    def test_klic_modelu(self):
+        self.assertEqual(lib.model_key("Nitecore NB10000 Gen 4 Power Bank"), lib.model_key("Nitecore NB10000 Gen4"))
+        self.assertNotEqual(lib.model_key("Nitecore NB10000 Gen 3"), lib.model_key("Nitecore NB10000 Gen 4"))
+
+    def test_oddelovace_tisicu_ve_zdrojich(self):
+        for t in ("Sunslice Gravity 10'000 mAh", "Sunslice Gravity 10 000 mAh", "Sunslice Gravity 10,000mAh"):
+            self.assertTrue(recenze.names_exact_model(t, "Sunslice Gravity 10000", "Sunslice"), t)
+        self.assertFalse(recenze.names_exact_model("Sunslice Gravity 20'000 mAh", "Sunslice Gravity 10000", "Sunslice"))
+
+    def test_obrazek_z_meta(self):
+        html = '<div class="p"><a class="n" href="/x/">TYR <span>10000 mAh</span></a><meta itemprop="image" content="https://cdn.cz/a.jpg"></div>'
+        zdroj = {"name": "Viking", "list_url": "https://a.cz/v/", "item_selector": "div.p", "title_selector": "a.n",
+                 "link_selector": "a.n", "thumbnail_selector": "meta[itemprop=image]"}
+        with mock.patch.object(monitor, "fetch_url", return_value=html):
+            p = monitor.parse_scrape(zdroj, None)[0]
+        self.assertEqual((p["thumbnail"], p["title"]), ("https://cdn.cz/a.jpg", "TYR 10000 mAh"))
+
+    def test_katalogova_hmotnost_se_nepouzije(self):
+        c = {**C, "data": {"grams": [204]}}
+        self.assertIn("204", novinky.describe(c))
+        self.assertNotIn("204", novinky.describe({**c, "rubrika": "powerbanky"}))
+
+
 class HledaneModely(unittest.TestCase):
     def test_model_a_vlastnost(self):
-        for t in ("warmpeace viking 300", "salomon x ultra 4 gtx", "husky boston 5", "sir joseph rimo iii 600"):
+        for t in ("warmpeace viking 300", "salomon x ultra 4 gtx", "husky boston 5", "sir joseph rimo iii 600",
+                  "spacák sir joseph rimo 1000", "spacák solitaire 1000", "sunslice gravity 10000"):
             self.assertTrue(hledane_modely.je_model(t), t)
         for t in ("spacák do -10", "spacák do mínus 20", "batoh 40 l", "karimatka 140x200", "stan pro 2 osoby",
-                  "4camping spacak", "karimatka 200cm", "péřový spacák"):
+                  "4camping spacak", "powerbanka 20000", "swissten powerbanka 30000 mah", "karimatka 200cm", "péřový spacák"):
             self.assertFalse(hledane_modely.je_model(t), t)
 
     def test_varianty_jen_jednou(self):

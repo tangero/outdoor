@@ -1,8 +1,9 @@
 # Srovnávací stránky složené z parametrů recenzí (_plugins/vybery.rb, _layouts/vyber.html).
 # Stránka vznikne, jen když podmínkám vyhoví aspoň 5 recenzí; nová recenze se zařadí sama.
-#   podminky: vaha_do (g, méně než), objem_od/objem_do (l), r_nad, sex, tvar, typ, napln, komfort_od/komfort_do (°C, včetně)
+#   podminky: vaha_do (g, méně než), objem_od/objem_do (l), r_nad, sex, tvar, typ, napln, komfort_od/komfort_do (°C, včetně),
+#             kapacita_od/kapacita_do (mAh, včetně), energie_do (Wh, včetně)
 #   vynechat: adresy recenzí, které podmínce vyhoví, ale na stránku nepatří
-#   razeni: vaha | objem | r | komfort | hodnoceni;  tipy: hodnoceni | vaha | r | komfort
+#   razeni: vaha | objem | r | komfort | kapacita | hodnoceni;  tipy: hodnoceni | vaha | r | komfort
 - rubrika: batohy
   slug: do-1-kg
   title: "Lehké batohy do 1 kg"
@@ -124,3 +125,25 @@
   tipy: [hodnoceni, vaha]
   uvod: "Lehké spacáky s komfortní teplotou 5 °C a vyšší, tedy na letní noci v nížině, do chaty nebo pod širák. Seřazené jsou od nejlehčího."
   rada: "Na horách bývá v noci i v červenci jen pár stupňů nad nulou. Pokud míříte výš, vezměte raději třísezónní spacák, který se v teple dá rozepnout."
+
+- rubrika: powerbanky
+  slug: do-10000-mah
+  title: "Lehké powerbanky do 10 000 mAh"
+  kratce: "Powerbanky do 10 000 mAh"
+  description: "Lehké powerbanky do 10 000 mAh z našich recenzí: kapacita, výkon, hmotnost a známka v jedné tabulce, od nejlehčí."
+  podminky: { kapacita_do: 10000 }
+  razeni: vaha
+  tipy: [hodnoceni, vaha]
+  uvod: "Powerbanky na jednodenní a víkendové túry, seřazené od nejlehčí. Model s 10 000 mAh nabije telefon asi dvakrát, s 5 000 mAh jednou a menší je jen na dobití v nouzi."
+  rada: "Hmotnost srovnávejte jen u powerbank s podobnou kapacitou. Nejlehčí model v tabulce může mít poloviční kapacitu, a tedy i poloviční výdrž."
+
+- rubrika: powerbanky
+  slug: do-letadla
+  title: "Powerbanky do letadla (do 100 Wh)"
+  kratce: "Powerbanky do letadla"
+  description: "Powerbanky z našich recenzí, které mají nejvýš 100 Wh a smí do letadla: kapacita, výkon, hmotnost a známka."
+  podminky: { energie_do: 100 }
+  razeni: hodnoceni
+  tipy: [hodnoceni, vaha]
+  uvod: "Powerbanky z našich recenzí, u kterých výrobce uvádí nejvýš 100 Wh. Do letadla patří jen do příručního zavazadla."
+  rada: "Na osobu smíte mít nejvýš dvě powerbanky a za letu je nesmíte dobíjet. Některé aerolinky povolí jen jednu, proto si před cestou ověřte pravidla té své."

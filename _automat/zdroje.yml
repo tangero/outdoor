@@ -245,3 +245,51 @@
   title_selector: "a.name"
   link_selector: "a.name"
   thumbnail_selector: "meta[itemprop=image]"
+
+# ===================== POWERBANKY =====================
+# Katalogy prodávají hlavně jiné zboží, `exclude_title` proto pouští jen samotné powerbanky (bez sad a použitých kusů).
+# Rubrika začíná od nuly, bere se celá nabídka. Fenix nesledovat: je v placené reklamě Kronium. Anker nemá veřejný katalog.
+
+- name: "Nitecore"
+  category: "powerbanky"
+  strategy: "shopify"
+  shop_url: "https://nitecorestore.com"
+  max_age_days: 3650
+  exclude_title: '^(?!.*power bank)|headlamp|lantern|repeller|flashlight|\bused\b|bundle|\bkit\b'
+
+- name: "BioLite"
+  category: "powerbanky"
+  strategy: "shopify"
+  shop_url: "https://www.bioliteenergy.com"
+  max_age_days: 3650
+  exclude_title: '^(?!charge \d+ (?:pd|max)$)'
+
+- name: "Goal Zero"
+  category: "powerbanky"
+  strategy: "shopify"
+  shop_url: "https://www.goalzero.com"
+  max_age_days: 3650
+  exclude_title: '^(?!(?:venture (?:35|75)|flip (?:12|24|36)|new sherpa 100(?:pd|ac))$)'
+
+- name: "Sunslice"
+  category: "powerbanky"
+  strategy: "shopify"
+  shop_url: "https://www.sunslice-solar.com"
+  max_age_days: 3650
+  exclude_title: '^(?!gravity|photon|electron)|\bkit\b|case|\d\s?wh\b|extension'
+
+- name: "Xtorm"
+  category: "powerbanky"
+  strategy: "shopify"
+  shop_url: "https://www.xtorm.eu"
+  max_age_days: 3650
+  exclude_title: '^(?!.*(?:rugged|solar|flashlight).*power ?bank|.*power ?bank.*(?:rugged|solar|flashlight))|\+|bundle|\bkit\b|package'
+
+- name: "Viking"
+  category: "powerbanky"
+  strategy: "scrape"
+  list_url: "https://www.best-power.cz/outdoorove-powerbanky/"
+  item_selector: "#products div.product"
+  title_selector: "a.name"
+  link_selector: "a.name"
+  thumbnail_selector: "meta[itemprop=image]"
