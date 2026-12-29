@@ -39488,14 +39488,16 @@
         ],
         "variants": 1
       },
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Big Agnes Copper Spur UL2",
       "rubrika": "stany",
       "priorita": 4,
       "duvod": "Populární ultralehký trekový stan ve verzi s mtnGLO osvětlením, dosud nerecenzovaný.",
       "trideno_at": "2026-12-25T12:25:05.182186+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "pokus_at": "2026-12-29T06:03:31.948471+00:00",
+      "soubor": "_posts/stany/2026-12-29-big-agnes-copper-spur-ul2.md"
     },
     {
       "id": "ef24444abcb3f2e2",
@@ -39529,14 +39531,16 @@
         ],
         "variants": 1
       },
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Big Agnes Rapide SL Insulated",
       "rubrika": "karimatky",
       "priorita": 3,
       "duvod": "Izolovaná nafukovací podložka pod stan a do spacího pytle, nová generace.",
       "trideno_at": "2026-12-25T12:25:05.182205+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "pokus_at": "2026-12-29T06:08:13.924214+00:00",
+      "soubor": "_posts/karimatky/2026-12-29-big-agnes-rapide-sl-insulated.md"
     },
     {
       "id": "9a8918fc6d3a5fc9",
@@ -43709,14 +43713,16 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:23:47.700082+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Sir Joseph Koteka III 500",
       "rubrika": "spacaky",
       "priorita": 4,
       "duvod": "Ultralehký 3-sezonní spacák pro trek, nová verze řady.",
       "trideno_at": "2026-12-25T12:26:16.571350+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "pokus_at": "2026-12-29T06:05:47.432634+00:00",
+      "soubor": "_posts/spacaky/2026-12-29-sir-joseph-koteka-iii-500.md"
     },
     {
       "id": "e9c02a2a99673cda",

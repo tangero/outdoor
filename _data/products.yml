@@ -599,3 +599,13 @@
   - Nitecore NB10000 Gen 4
   - NB10000 Gen4
   - NB10000 Gen 4
+- name: Big Agnes Copper Spur UL2
+  url: "/stany/big-agnes-copper-spur-ul2/"
+  variants:
+  - Big Agnes Copper Spur UL
+- name: Sir Joseph Koteka III 500
+  url: "/spacaky/sir-joseph-koteka-iii-500/"
+  variants:
+  - Sir Joseph Koteka III
+- name: Big Agnes Rapide SL Insulated
+  url: "/karimatky/big-agnes-rapide-sl-insulated/"
