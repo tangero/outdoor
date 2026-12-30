@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run": "2026-12-29T09:09:14.465576+00:00",
+  "last_run": "2026-12-30T09:09:02.437392+00:00",
   "sources": {
     "zpacks-news": {
       "last_check": "2026-04-23T18:48:07.145642+00:00",
@@ -273,7 +273,7 @@
       ]
     },
     "osprey": {
-      "last_check": "2026-12-29T09:08:30.727414+00:00",
+      "last_check": "2026-12-30T09:08:24.676019+00:00",
       "items": [
         {
           "url": "https://www.osprey.com/tempest-pro-30",
@@ -993,7 +993,7 @@
       ]
     },
     "gregory": {
-      "last_check": "2026-12-29T09:08:30.873344+00:00",
+      "last_check": "2026-12-30T09:08:24.786754+00:00",
       "items": [
         {
           "url": "https://eu.gregorypacks.com/uk-en/gregory-x-garmin.html",
@@ -1293,8 +1293,13 @@
       ]
     },
     "deuter": {
-      "last_check": "2026-12-29T09:08:31.043822+00:00",
+      "last_check": "2026-12-30T09:08:24.933101+00:00",
       "items": [
+        {
+          "url": "https://www.deuter.com/au-en/futura-pro-34-sl/4046051185408",
+          "hash": "585e2f581dd9283f",
+          "detected_at": "2026-12-30T09:08:24.933083+00:00"
+        },
         {
           "url": "https://www.deuter.com/uk-en/futura-pro-34-sl/4046051185408",
           "hash": "ebde236543fd9689",
@@ -1918,7 +1923,7 @@
       ]
     },
     "lowe-alpine": {
-      "last_check": "2026-12-29T09:08:31.184595+00:00",
+      "last_check": "2026-12-30T09:08:25.031583+00:00",
       "items": [
         {
           "url": "https://lowealpine.com/us/",
@@ -2153,7 +2158,7 @@
       ]
     },
     "black-diamond": {
-      "last_check": "2026-12-29T09:07:31.208666+00:00",
+      "last_check": "2026-12-30T09:07:29.685325+00:00",
       "items": [
         {
           "url": "https://www.blackdiamondequipment.com/products/z4-camalot-2nds",
@@ -2848,7 +2853,7 @@
       ]
     },
     "bach": {
-      "last_check": "2026-12-29T09:08:31.307753+00:00",
+      "last_check": "2026-12-30T09:08:25.132810+00:00",
       "items": [
         {
           "url": "https://www.bachpacks.com/",
@@ -2868,7 +2873,7 @@
       ]
     },
     "salomon": {
-      "last_check": "2026-12-29T09:08:31.510033+00:00",
+      "last_check": "2026-12-30T09:08:25.309618+00:00",
       "items": [
         {
           "url": "https://www.salomon.com/en-us/product/x-ultra-360-edge-gore-tex-li5211",
@@ -3413,8 +3418,18 @@
       ]
     },
     "la-sportiva": {
-      "last_check": "2026-12-29T09:08:31.694728+00:00",
+      "last_check": "2026-12-30T09:08:25.448625+00:00",
       "items": [
+        {
+          "url": "https://www.lasportiva.com/gb/shoes-hiking-akyra-ii-gtx-man-zfhs082",
+          "hash": "38d5fb72b8b63b4d",
+          "detected_at": "2026-12-30T09:08:25.448598+00:00"
+        },
+        {
+          "url": "https://www.lasportiva.com/gb/shoes-hiking-ultra-raptor-ii-mid-gtx-man-zfhs151-outlet",
+          "hash": "ecbdc2df53331340",
+          "detected_at": "2026-12-30T09:08:25.448617+00:00"
+        },
         {
           "url": "https://www.lasportiva.com/fr/chaussures-randonnee-ultra-raptor-3-mid-gtx-homme-zfhs109",
           "hash": "9b320cda7411e4a3",
@@ -3868,7 +3883,7 @@
       ]
     },
     "scarpa": {
-      "last_check": "2026-12-29T09:07:47.999223+00:00",
+      "last_check": "2026-12-30T09:07:47.543628+00:00",
       "items": [
         {
           "url": "https://www.scarpa.com/products/veloce-v-lv-built-for-training-low-volume-70117-000-1",
@@ -4503,8 +4518,23 @@
       ]
     },
     "mammut": {
-      "last_check": "2026-12-29T09:08:31.878052+00:00",
+      "last_check": "2026-12-30T09:08:25.594249+00:00",
       "items": [
+        {
+          "url": "https://www.mammut.com/us/en/products/2530-03152-0001/lithium-30",
+          "hash": "3a56b9854f96c308",
+          "detected_at": "2026-12-30T09:08:25.594024+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/si/en/products/2530-01220/ducan-22",
+          "hash": "6f609f6e3490fa66",
+          "detected_at": "2026-12-30T09:08:25.594040+00:00"
+        },
+        {
+          "url": "https://www.mammut.com/us/en/products/3030-04731-00670/nova-iv-mid-gtx-women",
+          "hash": "66f57928555301be",
+          "detected_at": "2026-12-30T09:08:25.594046+00:00"
+        },
         {
           "url": "https://www.mammut.com/hu/en/products/2530-01260-0001/ducan-26",
           "hash": "36e72c9dbf644bdd",
@@ -5188,7 +5218,7 @@
       ]
     },
     "lowa": {
-      "last_check": "2026-12-29T09:08:32.006424+00:00",
+      "last_check": "2026-12-30T09:08:25.727352+00:00",
       "items": [
         {
           "url": "https://us.lowa.com/blogs/adventures/two-left-feet-on-mexicos-highest-peak",
@@ -5408,7 +5438,7 @@
       ]
     },
     "tecnica": {
-      "last_check": "2026-12-29T09:08:32.138328+00:00",
+      "last_check": "2026-12-30T09:08:25.821065+00:00",
       "items": [
         {
           "url": "https://www.blizzard-tecnica.com/global/en/collection/women/shoes/agate",
@@ -5568,7 +5598,7 @@
       ]
     },
     "garmont": {
-      "last_check": "2026-12-29T09:07:33.058219+00:00",
+      "last_check": "2026-12-30T09:07:31.488889+00:00",
       "items": [
         {
           "url": "https://www.garmont.com/products/t8-extreme-evo-gtx-wide-coyote-002784",
@@ -5968,8 +5998,18 @@
       ]
     },
     "dynafit": {
-      "last_check": "2026-12-29T09:08:32.310777+00:00",
+      "last_check": "2026-12-30T09:08:25.967811+00:00",
       "items": [
+        {
+          "url": "https://www.dynafit.com/ultra-100-v3-running-shoes-men-08-0000064117",
+          "hash": "6d5e9bfa8e136f6f",
+          "detected_at": "2026-12-30T09:08:25.967790+00:00"
+        },
+        {
+          "url": "https://www.dynafit.com/en-gb/traverse-running-shoes-women-08-0000064079",
+          "hash": "c7035ef5f0b0a564",
+          "detected_at": "2026-12-30T09:08:25.967805+00:00"
+        },
         {
           "url": "https://www.dynafit.com/traverse-mountaineering-shoes-men-08-0000064078",
           "hash": "3f43133c72ffb4c2",
@@ -6398,7 +6438,7 @@
       ]
     },
     "keen": {
-      "last_check": "2026-12-29T09:07:44.279402+00:00",
+      "last_check": "2026-12-30T09:07:43.799926+00:00",
       "items": [
         {
           "url": "https://www.keenfootwear.com/products/mens-targhee-apex-mid-waterproof-wide-black-brindle",
@@ -8063,7 +8103,7 @@
       ]
     },
     "hoka": {
-      "last_check": "2026-12-29T09:08:32.521533+00:00",
+      "last_check": "2026-12-30T09:08:26.115095+00:00",
       "items": [
         {
           "url": "https://www.hoka.com/en/ph/mens-trail/kaha-3-gtx/198605495038.html",
@@ -8433,7 +8473,7 @@
       ]
     },
     "merrell": {
-      "last_check": "2026-12-29T09:08:32.661462+00:00",
+      "last_check": "2026-12-30T09:08:26.215489+00:00",
       "items": [
         {
           "url": "https://www.merrell.com/US/en/early-holiday-sale/?clickref=1011lDNe3pEx",
@@ -8598,7 +8638,7 @@
       ]
     },
     "inov-8": {
-      "last_check": "2026-12-29T09:08:32.780618+00:00",
+      "last_check": "2026-12-30T09:08:26.323907+00:00",
       "items": [
         {
           "url": "https://www.inov-8.com/us/roclite-g-275-womens-trail-running-shoes?colours=867",
@@ -8718,7 +8758,7 @@
       ]
     },
     "therm-a-rest": {
-      "last_check": "2026-12-29T09:07:56.332963+00:00",
+      "last_check": "2026-12-30T09:07:55.526956+00:00",
       "items": [
         {
           "url": "https://www.thermarest.com/products/lightning-tails",
@@ -8938,7 +8978,7 @@
       ]
     },
     "sea-to-summit": {
-      "last_check": "2026-12-29T09:07:52.537720+00:00",
+      "last_check": "2026-12-30T09:07:51.981560+00:00",
       "items": [
         {
           "url": "https://seatosummit.com/products/escapist-evo-tarp",
@@ -9523,7 +9563,7 @@
       ]
     },
     "klymit": {
-      "last_check": "2026-12-29T09:08:32.930708+00:00",
+      "last_check": "2026-12-30T09:08:26.441794+00:00",
       "items": [
         {
           "url": "https://klymit.com/blogs/gift-guides/holiday",
@@ -9713,7 +9753,7 @@
       ]
     },
     "pajak": {
-      "last_check": "2026-12-29T09:08:33.072785+00:00",
+      "last_check": "2026-12-30T09:08:26.540102+00:00",
       "items": [
         {
           "url": "https://pajaksport.com/11-outerwear/",
@@ -10058,8 +10098,18 @@
       ]
     },
     "big-agnes": {
-      "last_check": "2026-12-29T09:07:59.982561+00:00",
+      "last_check": "2026-12-30T09:07:59.081169+00:00",
       "items": [
+        {
+          "url": "https://bigagnes.com/products/wz-unisex-down-vest",
+          "hash": "fe3d9b6b268c0370",
+          "detected_at": "2026-12-30T09:07:59.080063+00:00"
+        },
+        {
+          "url": "https://bigagnes.com/products/wz-hooded-jacket",
+          "hash": "fe586751dadbb9ca",
+          "detected_at": "2026-12-30T09:07:59.080982+00:00"
+        },
         {
           "url": "https://bigagnes.com/products/c-bar-226",
           "hash": "9b91010ca9e6cb55",
@@ -10493,7 +10543,7 @@
       ]
     },
     "nemo": {
-      "last_check": "2026-12-29T09:08:01.969550+00:00",
+      "last_check": "2026-12-30T09:08:00.984607+00:00",
       "items": [
         {
           "url": "https://nemoequipment.com/products/dragonfly-osmo",
@@ -10548,7 +10598,7 @@
       ]
     },
     "hyperlite-mountain-gear": {
-      "last_check": "2026-12-29T09:08:03.912501+00:00",
+      "last_check": "2026-12-30T09:08:03.333945+00:00",
       "items": [
         {
           "url": "https://www.hyperlitemountaingear.com/products/unbound-removable-hip-belt",
@@ -10568,7 +10618,7 @@
       ]
     },
     "zpacks": {
-      "last_check": "2026-12-29T09:08:11.210664+00:00",
+      "last_check": "2026-12-30T09:08:10.619802+00:00",
       "items": [
         {
           "url": "https://zpacks.com/products/plex-solo-pro-tent",
@@ -10993,7 +11043,7 @@
       ]
     },
     "gossamer-gear": {
-      "last_check": "2026-12-29T09:08:13.319650+00:00",
+      "last_check": "2026-12-30T09:08:12.551292+00:00",
       "items": [
         {
           "url": "https://www.gossamergear.com/products/the-crotch-pot",
@@ -11083,7 +11133,7 @@
       ]
     },
     "msr": {
-      "last_check": "2026-12-29T09:08:17.080390+00:00",
+      "last_check": "2026-12-30T09:08:16.041870+00:00",
       "items": [
         {
           "url": "https://www.msrgear.com/products/hubba-hubba-hd-1-person-backpacking-tent",
@@ -11188,7 +11238,7 @@
       ]
     },
     "durston-gear": {
-      "last_check": "2026-12-29T09:08:18.965090+00:00",
+      "last_check": "2026-12-30T09:08:17.919925+00:00",
       "items": [
         {
           "url": "https://durstongear.com/products/kakwa-40-ultralight-backpack",
@@ -11258,7 +11308,7 @@
       ]
     },
     "six-moon-designs": {
-      "last_check": "2026-12-29T09:08:30.522052+00:00",
+      "last_check": "2026-12-30T09:08:24.475813+00:00",
       "items": [
         {
           "url": "https://www.sixmoondesigns.com/products/lunar-orbiter-tent",
@@ -11273,7 +11323,7 @@
       ]
     },
     "warmpeace": {
-      "last_check": "2026-12-29T09:08:36.477123+00:00",
+      "last_check": "2026-12-30T09:08:29.645893+00:00",
       "items": [
         {
           "url": "https://www.warmpeace.cz/spacak-scale-quil-215-615276",
@@ -11343,7 +11393,7 @@
       ]
     },
     "sir-joseph": {
-      "last_check": "2026-12-29T09:08:45.348988+00:00",
+      "last_check": "2026-12-30T09:08:32.934803+00:00",
       "items": [
         {
           "url": "https://www.sirjoseph.cz/shop/kiki-wool/",
@@ -11478,8 +11528,18 @@
       ]
     },
     "husky": {
-      "last_check": "2026-12-29T09:08:49.842213+00:00",
+      "last_check": "2026-12-30T09:08:37.520862+00:00",
       "items": [
+        {
+          "url": "https://www.huskycz.cz/spacaky-perove-dowies-antracit-m",
+          "hash": "f481dd83acfa86d3",
+          "detected_at": "2026-12-30T09:08:37.520446+00:00"
+        },
+        {
+          "url": "https://www.huskycz.cz/bivakovaci-pytle-bivibag-storm-ii-flame",
+          "hash": "2bd3406981c4024f",
+          "detected_at": "2026-12-30T09:08:37.520647+00:00"
+        },
         {
           "url": "https://www.huskycz.cz/guty-s24-mint",
           "hash": "375b92df17257839",
@@ -11883,7 +11943,7 @@
       ]
     },
     "pinguin": {
-      "last_check": "2026-12-29T09:08:54.268834+00:00",
+      "last_check": "2026-12-30T09:08:41.742789+00:00",
       "items": [
         {
           "url": "https://www.pinguin.cz/lava-250",
@@ -12043,7 +12103,7 @@
       ]
     },
     "yate": {
-      "last_check": "2026-12-29T09:08:57.545224+00:00",
+      "last_check": "2026-12-30T09:08:45.052278+00:00",
       "items": [
         {
           "url": "https://www.yate.cz/yate-anseris-700--spaci-pytel-perovy-l--vak-na-ulozeni/",
@@ -12108,7 +12168,7 @@
       ]
     },
     "nitecore": {
-      "last_check": "2026-12-29T09:09:01.179146+00:00",
+      "last_check": "2026-12-30T09:08:49.037367+00:00",
       "items": [
         {
           "url": "https://nitecorestore.com/products/summit10-cold-resistant-usbc-power-bank",
@@ -12193,7 +12253,7 @@
       ]
     },
     "biolite": {
-      "last_check": "2026-12-29T09:09:03.035108+00:00",
+      "last_check": "2026-12-30T09:08:50.853468+00:00",
       "items": [
         {
           "url": "https://www.bioliteenergy.com/products/charge-100-max",
@@ -12218,7 +12278,7 @@
       ]
     },
     "goal-zero": {
-      "last_check": "2026-12-29T09:09:07.223717+00:00",
+      "last_check": "2026-12-30T09:08:54.778685+00:00",
       "items": [
         {
           "url": "https://www.goalzero.com/products/new-sherpa-100ac-wireless-power-bank",
@@ -12258,7 +12318,7 @@
       ]
     },
     "sunslice": {
-      "last_check": "2026-12-29T09:09:09.299411+00:00",
+      "last_check": "2026-12-30T09:08:56.912429+00:00",
       "items": [
         {
           "url": "https://www.sunslice-solar.com/products/gravity-20-extreme-pro-20000-mah",
@@ -12298,7 +12358,7 @@
       ]
     },
     "xtorm": {
-      "last_check": "2026-12-29T09:09:11.424862+00:00",
+      "last_check": "2026-12-30T09:08:59.410563+00:00",
       "items": [
         {
           "url": "https://www.xtorm.eu/products/go2-powerbank-solar-flashlight-10000mah-15w",
@@ -12333,7 +12393,7 @@
       ]
     },
     "viking": {
-      "last_check": "2026-12-29T09:09:14.465497+00:00",
+      "last_check": "2026-12-30T09:09:02.437319+00:00",
       "items": [
         {
           "url": "https://www.best-power.cz/energy/solarni-powerbanka-viking-tyr-iii/",

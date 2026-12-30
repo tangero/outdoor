@@ -48361,7 +48361,9 @@
       "duvod": "Skialpový/turistický batoh; kategorie outlet, ale jde o konkrétní produkt do rubriky batohů, nerecenzováno.",
       "trideno_at": "2026-12-28T09:11:15.282876+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "novinka": "_novinky/2026-12-30-dynafit-free-34.md",
+      "novinka_at": "2026-12-30T09:10:14.451131+00:00"
     },
     {
       "id": "d62629458d68caa2",
@@ -48604,7 +48606,9 @@
       "duvod": "Nový turistický batoh Osprey, v rubrice batohy, zatím nerecenzovaný.",
       "trideno_at": "2026-12-29T09:09:23.049780+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "novinka": "_novinky/2026-12-30-osprey-tempest-pro-30.md",
+      "novinka_at": "2026-12-30T09:09:37.646760+00:00"
     },
     {
       "id": "e955ae454d9f7ac9",
@@ -48648,7 +48652,7 @@
       "stany_trideno": true,
       "spacaky_trideno": true,
       "novinka": "chybi_obrazek",
-      "novinka_pokusy": 1
+      "novinka_pokusy": 2
     },
     {
       "id": "65ad0c3ced44375b",
@@ -48796,6 +48800,137 @@
       "priorita": 1,
       "duvod": "Bivakovací pytel, mimo rubriku spacáky.",
       "trideno_at": "2026-12-29T09:09:23.049961+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "fe3d9b6b268c0370",
+      "url": "https://bigagnes.com/products/wz-unisex-down-vest",
+      "title": "WZ Vest",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Authenticity. Performance. Lifestyle.\r\nInspired by our technical outerwear, the WZ line of down jackets brings backcountry legitimacy to the frontcountry. And all the specs are there, like 650-fill RDS certified down, Pertex® Quantum recycled 10D nylon ripstop and a PFAS-free water-repellent finish. Combined with a relaxed, stylish, unisex fit, the WZ brings an unmistakable vibe that is pure Big Agnes.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/WZPuffiesonModel64.png?v=1796341587",
+      "published_at": "2026-12-29T15:38:22-07:00",
+      "detected_at": "2026-12-30T09:07:59.080971+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "APPAREL",
+        "tags": [],
+        "grams": [
+          227
+        ],
+        "price_range": [
+          199.95,
+          199.95
+        ],
+        "variants": 7
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Péřová vesta z městské lifestyle kolekce, oblečení, mimo rubriky.",
+      "trideno_at": "2026-12-30T09:09:07.539019+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "fe586751dadbb9ca",
+      "url": "https://bigagnes.com/products/wz-hooded-jacket",
+      "title": "WZ Hooded Jacket",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Authenticity. Performance. Lifestyle. \r\nInspired by our technical outerwear, the WZ line of down jackets brings backcountry legitimacy to the frontcountry. And all the specs are there, like 650-fill RDS certified down, 20D polyester ripstop and a PFAS-free water-repellent finish. Combined with a relaxed, stylish, unisex fit, the WZ brings an unmistakable vibe that is pure Big Agnes.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/WZPuffiesonModel18.png?v=1796341588",
+      "published_at": "2026-12-29T15:38:20-07:00",
+      "detected_at": "2026-12-30T09:07:59.081146+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "APPAREL",
+        "tags": [],
+        "grams": [
+          227
+        ],
+        "price_range": [
+          274.95,
+          274.95
+        ],
+        "variants": 7
+      },
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Péřová bunda z lifestyle kolekce, oblečení, mimo rubriky.",
+      "trideno_at": "2026-12-30T09:09:07.539087+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "66f57928555301be",
+      "url": "https://www.mammut.com/us/en/products/3030-04731-00670/nova-iv-mid-gtx-women",
+      "title": "Nova IV Mid GTX® Women",
+      "brand": "Mammut",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Nova IV Mid GTX® Women\nBrand: Mammut\n\n## Pricing & Reviews\nPrice: 239 USD.\nAvailability: In stock.\nRated 4.7 from 17 reviews.\n\n## Description\nThe Nova IV Mid GTX has a flexible and grippy Vibram sole for optimum sure-footedness on day hikes. Damping 3D Memo Foam in the lining and insole as well as a breathable, waterproof GORE-TEX membrane ensure steady comfort. High-quality terracare® nubuck leather from Germany gives the shoe stability and durability. The GORE-TEX footwear 3-layer laminate is produced according to bluesign® criteria.",
+      "thumbnail": "https://static.mammut.com/512/3030-04731-00670_main_255687.jpg",
+      "published_at": "2026-12-27T21:52:42.000Z",
+      "detected_at": "2026-12-30T09:08:25.594239+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Mammut Nova IV Mid GTX",
+      "rubrika": "boty",
+      "priorita": 3,
+      "duvod": "Turistická bota s GORE-TEX, jeden konkrétní produkt; v seznamu recenzovaných Mammut bota není.",
+      "trideno_at": "2026-12-30T09:09:07.539121+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true,
+      "novinka": "_novinky/2026-12-30-mammut-nova-iv-mid-gtx.md",
+      "novinka_at": "2026-12-30T09:09:59.116540+00:00"
+    },
+    {
+      "id": "f481dd83acfa86d3",
+      "url": "https://www.huskycz.cz/spacaky-perove-dowies-antracit-m",
+      "title": "Péřové papuče Dowies",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/18/2a/2c/DOWIES-02-w500-h500-e-182a2c3277a846dec041ee408fc4a6d1.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-30T09:08:37.520625+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Péřové papuče, domácí obuv, nejde o spacák ani o rubriku.",
+      "trideno_at": "2026-12-30T09:09:07.539160+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "2bd3406981c4024f",
+      "url": "https://www.huskycz.cz/bivakovaci-pytle-bivibag-storm-ii-flame",
+      "title": "Bivakovací pytel Bivibag storm II",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/3d/a9/d9/00-0000002385-1500-PRINT-w500-h500-e-3da9d943f381a8c4bb50474cd94e2c7e.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-30T09:08:37.520851+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Bivakovací pytel, bivakovací pytle nespadají do rubriky spacáků.",
+      "trideno_at": "2026-12-30T09:09:07.539183+00:00",
       "stany_trideno": true,
       "spacaky_trideno": true
     }
