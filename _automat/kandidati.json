@@ -48065,7 +48065,9 @@
       "duvod": "Turistický batoh Osprey Talon Pro 40, v recenzích zatím není; Talon 33 je jiná velikost a model.",
       "trideno_at": "2026-12-27T09:08:04.532784+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "novinka": "_novinky/2026-12-31-osprey-talon-pro-40.md",
+      "novinka_at": "2026-12-31T09:09:46.489733+00:00"
     },
     {
       "id": "372eebcfba58576b",
@@ -48107,7 +48109,9 @@
       "duvod": "Trailová běžecká bota La Sportiva Prodigio 2 GTX, v recenzích není.",
       "trideno_at": "2026-12-27T09:08:04.532829+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "novinka": "chybi_obrazek",
+      "novinka_pokusy": 1
     },
     {
       "id": "1b3d8571bd238014",
@@ -48275,7 +48279,9 @@
       "duvod": "Nová řada trekového batohu Deuter, model s jinou konfigurací než dříve recenzované AirContact 65+10 a Lite 50+10.",
       "trideno_at": "2026-12-28T09:11:15.282743+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "novinka": "_novinky/2026-12-31-deuter-aircontact-core-55-10.md",
+      "novinka_at": "2026-12-31T09:10:31.060151+00:00"
     },
     {
       "id": "ed9420c7ea5819b5",
@@ -48652,7 +48658,7 @@
       "stany_trideno": true,
       "spacaky_trideno": true,
       "novinka": "chybi_obrazek",
-      "novinka_pokusy": 2
+      "novinka_pokusy": 3
     },
     {
       "id": "65ad0c3ced44375b",
@@ -48931,6 +48937,453 @@
       "priorita": 1,
       "duvod": "Bivakovací pytel, bivakovací pytle nespadají do rubriky spacáků.",
       "trideno_at": "2026-12-30T09:09:07.539183+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "673a0a74b63f3797",
+      "url": "https://www.blackdiamondequipment.com/products/mojo-zip-chalk-bag",
+      "title": "Mojo Zip Chalk Bag",
+      "brand": "Black Diamond",
+      "strategy": "shopify",
+      "category_hint": "batohy",
+      "snippet": "Our classic, cylinder-shaped chalk bag with a pliable wire rim and reinforced TPU lower,\n the Black Diamond Mojo Zip Chalk Bag also features a rear zippered pocket that holds small essentials like your keys, a route topo or a smartphone. The included webbing belt with a quick-release buckle provides fast on and off.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0880/2195/8973/files/630117_0003_MOJO_ZIP_CHALK_BAG_Carbon_01.jpg?v=1764871394",
+      "published_at": "2026-12-30T15:32:13-07:00",
+      "detected_at": "2026-12-31T09:07:16.724473+00:00",
+      "data": {
+        "vendor": "Black Diamond",
+        "product_type": "Chalk Bags and Chalk",
+        "tags": [
+          "Chalk Bags",
+          "equipment",
+          "New Arrivals"
+        ],
+        "grams": [
+          94
+        ],
+        "price_range": [
+          29.95,
+          29.95
+        ],
+        "variants": 16
+      },
+      "status": "zamitnuty",
+      "model": "Black Diamond Mojo Zip Chalk Bag",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Magnéziovník, doplněk k lezení, nepatří do žádné rubriky.",
+      "trideno_at": "2026-12-31T09:09:00.528833+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "c1ce99479f0680ec",
+      "url": "https://www.keenfootwear.com/products/womens-uneek-dark-earth-silver-birch",
+      "title": "Women's UNEEK Sneaker  |  Dark Earth/Silver Birch",
+      "brand": "Keen",
+      "strategy": "shopify",
+      "category_hint": "boty",
+      "snippet": "Two cords and a sole. UNEEK adapts to your feet for the perfect fit, with free-moving cords that provide freedom of movement, security, and structure.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0607/3263/7348/files/c39100bccbd5f374d78eeb61aca5da571d9663b7.jpg?v=1792452158",
+      "published_at": "2026-12-30T09:09:25-08:00",
+      "detected_at": "2026-12-31T09:07:31.109002+00:00",
+      "data": {
+        "vendor": "KEEN",
+        "product_type": "Womens > Footwear > Sandal",
+        "tags": [
+          "1033895",
+          "activity:Casual",
+          "activity:Casual>City",
+          "activity:Casual>Travel",
+          "Contoured Fit",
+          "Easy-On Bungee Cinch",
+          "Eco Anti-Odor",
+          "filtercolor:brown",
+          "gender:Women's",
+          "model_number:w-uneek-un1020",
+          "Razor-Siped Traction",
+          "Recycled P.E.T. Plastic",
+          "shoetype:Sandal",
+          "shoetype:Shoe",
+          "size_guide:womens",
+          "YCRF_Footwear",
+          "YGroup_w-uneek"
+        ],
+        "grams": [],
+        "price_range": [
+          150.0,
+          150.0
+        ],
+        "variants": 13
+      },
+      "status": "zamitnuty",
+      "model": "Keen UNEEK",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Městská tenisková obuv (sneaker), ne turistická ani trailová bota.",
+      "trideno_at": "2026-12-31T09:09:00.528898+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "43293274c68ebb6c",
+      "url": "https://bigagnes.com/products/hyperbead-compression-stuff-sack",
+      "title": "HyperBead™ Compression Stuff Sack",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Whether backpacking or traveling, compressing gear in a water resistant stuff sack is key to preserving valuable pack space. Our Compression Stuff Sacks - now updated with our lighter, more waterproof HyperBead™ technology - offer serious compression with an easy to configure lid and straps, and a ladder-lock webbing system that allows for seriously secure scrunch. Top that off with a smooth recycled nylon ripstop exterior that makes stuffing in with other gear a breeze, and you have the ideal backpacking stuff sack!",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/HyperbeadCompressionSack2.png?v=1796853500",
+      "published_at": "2026-12-30T09:17:25-07:00",
+      "detected_at": "2026-12-31T09:07:47.619527+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "ACCESSORIES",
+        "tags": [],
+        "grams": [
+          91
+        ],
+        "price_range": [
+          49.95,
+          49.95
+        ],
+        "variants": 3
+      },
+      "status": "zamitnuty",
+      "model": "Big Agnes HyperBead Compression Stuff Sack",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Obal/kompresní vak, příslušenství.",
+      "trideno_at": "2026-12-31T09:09:00.528920+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "2a08db116c11695f",
+      "url": "https://bigagnes.com/products/split-mountain-footprint",
+      "title": "Split Mountain Footprint",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "stany",
+      "snippet": "To extend the life of your tent floor, we recommend using a Big Agnes footprint or ground cloth.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/SplitMountain44.png?v=1796682148",
+      "published_at": "2026-12-30T09:17:24-07:00",
+      "detected_at": "2026-12-31T09:07:47.619562+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "TENTS",
+        "tags": [
+          "recommended-split-mountain"
+        ],
+        "grams": [
+          340,
+          590
+        ],
+        "price_range": [
+          65.0,
+          75.0
+        ],
+        "variants": 2
+      },
+      "status": "zamitnuty",
+      "model": "Big Agnes Split Mountain Footprint",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Podlážka ke stanu, nepatří do rubrik.",
+      "trideno_at": "2026-12-31T09:09:00.528946+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "2d42f53cd044501d",
+      "url": "https://bigagnes.com/products/seven-lakes-footprint",
+      "title": "Seven Lakes Footprint",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "stany",
+      "snippet": "Protect the bottom of your tent and add add an extra waterproof layer with a tent footprint! The Big Agnes footprint also enables you to pitch a lightweight, Fast Fly shelter while leaving the tent body behind. The Fast Fly configuration requires the footprint, tent fly, poles, and stakes. Compatible with the Seven Lakes 2 or 3 person tents.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/Seven_Lakes_2_Gray_Violet.png?v=1796328589",
+      "published_at": "2026-12-30T09:17:23-07:00",
+      "detected_at": "2026-12-31T09:07:47.619590+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "TENTS",
+        "tags": [],
+        "grams": [
+          227,
+          340
+        ],
+        "price_range": [
+          50.0,
+          60.0
+        ],
+        "variants": 2
+      },
+      "status": "zamitnuty",
+      "model": "Big Agnes Seven Lakes Footprint",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Podlážka ke stanu, nepatří do rubrik.",
+      "trideno_at": "2026-12-31T09:09:00.528969+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "e910aae12ecd900f",
+      "url": "https://bigagnes.com/products/why-not-picnic-blanket-camo",
+      "title": "Why Not Picnic Blanket",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Around camp, on the beach, or at a summer concert, the Why Not Picnic Blanket sets up the vibe. \r\nThis durable blanket is perfect for ground coverage wherever you need it, with synthetic Fireline™ Eco insulation providing insulation and cushion from the cold hard ground. Grab the carry handle on the attached stuff sack, or use the stuff sack as a hidden pocket when the blanket is deployed. Relax on the soft, recycled top fabric while the durable bottom fabric with waterproof coating keeps you lounging dry and comfy.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/WhyNotPicnicBlanket-CAMO.png?v=1796155942",
+      "published_at": "2026-12-30T09:17:22-07:00",
+      "detected_at": "2026-12-31T09:07:47.619678+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "BAGS",
+        "tags": [],
+        "grams": [
+          794,
+          1315
+        ],
+        "price_range": [
+          99.95,
+          149.95
+        ],
+        "variants": 2
+      },
+      "status": "zamitnuty",
+      "model": "Big Agnes Why Not Picnic Blanket",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Piknikova deka, ne karimatka ani spacák.",
+      "trideno_at": "2026-12-31T09:09:00.528990+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "8e944a52196d24d6",
+      "url": "https://bigagnes.com/products/hyperbead-dry-bag",
+      "title": "HyperBead™ Dry Bag",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "When keeping your camping gear out of the rain is a must, reach for our HyperBead™ Dry Bag. Constructed with our proprietary HyperBead™ finish that's more water proof without intentionally added PFAS, these new dry bags will keep your gear organized and dry. Designed with a rolltop closure for easy access, this splash-proof bag keeps you gear out of the elements when you need it most.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/HyperBead_DryBag_Web.png?v=1796155686",
+      "published_at": "2026-12-30T09:17:21-07:00",
+      "detected_at": "2026-12-31T09:07:47.619761+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "ACCESSORIES",
+        "tags": [],
+        "grams": [
+          91
+        ],
+        "price_range": [
+          42.95,
+          54.95
+        ],
+        "variants": 10
+      },
+      "status": "zamitnuty",
+      "model": "Big Agnes HyperBead Dry Bag",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Vodotěsný vak, příslušenství.",
+      "trideno_at": "2026-12-31T09:09:00.529015+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "da207a669b4ae573",
+      "url": "https://bigagnes.com/products/hyperbead-stuff-sacks",
+      "title": "HyperBead™ Stuff Sacks",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Check out our updated HyperBead™ Stuff Sacks for any of your stuffable backcountry gear that needs a home.\r\nOval shaped to better fit the nooks and crannies of your pack - and now constructed with our proprietary HyperBead™ finish that's more water proof without intentionally added PFAS - our new stuff sacks will keep your gear organized and dry. With the same easy-open closure as our backpacks, and coming in five convenient sizes, the HyperBead™ Stuff Sacks are your go-to for camping organization. And that oval shape won't let your gear roll away from camp. Boxes; checked.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/7L_HyperBead_StuffSacks.png?v=1796154909",
+      "published_at": "2026-12-30T09:17:20-07:00",
+      "detected_at": "2026-12-31T09:07:47.619847+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "ACCESSORIES",
+        "tags": [],
+        "grams": [
+          91
+        ],
+        "price_range": [
+          29.95,
+          39.95
+        ],
+        "variants": 10
+      },
+      "status": "zamitnuty",
+      "model": "Big Agnes HyperBead Stuff Sacks",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Obaly/vaky, příslušenství.",
+      "trideno_at": "2026-12-31T09:09:00.529042+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "25478c8f74522bdb",
+      "url": "https://bigagnes.com/products/divide-insulated-sleeping-pad",
+      "title": "Divide Insulated",
+      "brand": "Big Agnes",
+      "strategy": "shopify",
+      "category_hint": "karimatky",
+      "snippet": "Our Divide Insulated sleeping pad is light, compact, and now built with an updated diamond weave fabric granting a smooth and stable sleeping surface. With a generous R-Value of 4.6, the three-season Divide Insulated brings all the warmth, comfort, and sustainability that comes with a recycled Big Agnes air chamber sleeping pad, all at an incredible value.",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0647/7171/9417/files/Divide_Insulated_25x78_Wide_Long3.png?v=1795043739",
+      "published_at": "2026-12-30T09:17:18-07:00",
+      "detected_at": "2026-12-31T09:07:47.619965+00:00",
+      "data": {
+        "vendor": "Big Agnes",
+        "product_type": "PADS",
+        "tags": [
+          "AltText.ai",
+          "related-mtnglo®-pump-and-lantern",
+          "related-mtnglo®-pump-and-light-mini",
+          "related-pumphouse-ultra-hyperbead"
+        ],
+        "grams": [
+          635,
+          862,
+          953,
+          1701
+        ],
+        "price_range": [
+          129.95,
+          269.95
+        ],
+        "variants": 8
+      },
+      "status": "vhodny",
+      "model": "Big Agnes Divide Insulated",
+      "rubrika": "karimatky",
+      "priorita": 3,
+      "duvod": "Nová izolovaná nafukovací karimatka, nebyla dosud recenzována.",
+      "trideno_at": "2026-12-31T09:09:00.529066+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true,
+      "novinka": "_novinky/2026-12-31-big-agnes-divide-insulated.md",
+      "novinka_at": "2026-12-31T09:09:16.393091+00:00"
+    },
+    {
+      "id": "18158cc19e5557ef",
+      "url": "https://www.salomon.com/en-gb/product/xa-pro-3d-v9-lifelong-li9122",
+      "title": "XA PRO 3D V9 LIFELONG",
+      "brand": "Salomon",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# XA PRO 3D V9 LIFELONG\nBrand: Salomon\nCategory: Hiking & Outdoor Shoes > Hiking\n\n## Pricing & Reviews\nPrice: 98 GBP.\nRated 3.8 from 5 reviews.\n\n## Description\nIntroducing the XA Pro 3D v9 Lifelong, our classic trail shoe re-interpreted. Renowned for its unbreakability, it is stable, durable and supportive. And with tailored lug patterns and All Terrain Contagrip® it is just as grippy. Tough enough to take on any adventure with style.",
+      "thumbnail": "https://cdn.dam.salomon.com/4d240fe9-2613-452f-843a-b31b00b96bb9/L49153800/PNG-2000px-max-72dpi.png?pad=0.12,0.12,0.12,0.12",
+      "published_at": "2026-12-29T12:35:33.000Z",
+      "detected_at": "2026-12-31T09:08:15.774244+00:00",
+      "data": {},
+      "status": "duplicitni",
+      "model": "Salomon XA Pro 3D V9",
+      "rubrika": "boty",
+      "priorita": 3,
+      "duvod": "Trailová bota do terénu, řada zatím nerecenzována.",
+      "trideno_at": "2026-12-31T09:09:00.529091+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "471343f248b18b69",
+      "url": "https://www.lasportiva.com/en/shoes-hiking-ultra-raptor-ii-leather-woman-gtx-woman-zfhs131",
+      "title": "Ultra Raptor II Leather Woman GTX",
+      "brand": "La Sportiva",
+      "strategy": "exa",
+      "category_hint": "boty",
+      "snippet": "# Ultra Raptor II Leather Woman GTX\nBrand: La Sportiva\n\n## Pricing & Reviews\nPrice: 200 EUR.\nAvailability: In stock.\n\n## Description\nUltra Raptor II Leather GTX is the 2.0 version with a leather upper of the iconic Ultra Raptor model, perfect for off-road terrain and mountain hikes, even over long distances.",
+      "thumbnail": "https://www.lasportiva.com/media/catalog/product/Z/F/ZFHS131_G00G34_ZFHS131.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=265&width=265&canvas=265:265",
+      "published_at": "2026-12-30T10:54:12.000Z",
+      "detected_at": "2026-12-31T09:08:15.980187+00:00",
+      "data": {},
+      "status": "duplicitni",
+      "model": "La Sportiva Ultra Raptor II Leather GTX",
+      "rubrika": "boty",
+      "priorita": 4,
+      "duvod": "Nová verze populárního terénního modelu, kožená varianta GTX, dámská verze stejného modelu.",
+      "trideno_at": "2026-12-31T09:09:00.529114+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "5cfcb27a84c1171d",
+      "url": "https://www.huskycz.cz/dinis-s24-blue-mint",
+      "title": "Péřový třísezónní spacák Dinis",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/76/6b/9f/dinis-green-spruce-02-w500-h500-e-766b9fba8611742d61e176a6d43f7543.jpg",
+      "published_at": "",
+      "detected_at": "2026-12-31T09:08:27.505125+00:00",
+      "data": {},
+      "status": "vhodny",
+      "model": "Husky Dinis",
+      "rubrika": "spacaky",
+      "priorita": 2,
+      "duvod": "Péřový třísezónní spacák pro dospělé, levnější značka, okrajový zájem.",
+      "trideno_at": "2026-12-31T09:09:00.529141+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "3eff00da0b4bfda1",
+      "url": "https://www.huskycz.cz/fairy-black",
+      "title": "Polštářek Fairy",
+      "brand": "Husky",
+      "strategy": "scrape",
+      "category_hint": "spacaky",
+      "snippet": "",
+      "thumbnail": "https://cdn.hskcz.cz/temp/img/a9/9d/8c/FAIRY-pillow-BLACK-04-w500-h500-e-a99d8c5d4853ccb1ed7c57715bc47beb.png",
+      "published_at": "",
+      "detected_at": "2026-12-31T09:08:27.505229+00:00",
+      "data": {},
+      "status": "zamitnuty",
+      "model": "Husky Fairy",
+      "rubrika": "zadna",
+      "priorita": 1,
+      "duvod": "Polštářek, nepatří do rubrik.",
+      "trideno_at": "2026-12-31T09:09:00.529161+00:00",
+      "stany_trideno": true,
+      "spacaky_trideno": true
+    },
+    {
+      "id": "2e40691b6d220db6",
+      "url": "https://www.xtorm.eu/products/go2-solar-powerbank-10000-light",
+      "title": "Go2 Solar Power Bank 20W - 10,000 mAh mit Solar- Licht - Charcoal Black",
+      "brand": "Xtorm",
+      "strategy": "shopify",
+      "category_hint": "powerbanky",
+      "snippet": "Always go prepared with the reliable and durable Xtorm Go2 Power Bank 20W ! What makes this Power Bank special? A carabiner clip for easy attachment, a small solar panel for backup energy, and an illuminating back panel that doubles as a lamp. Ideal for camping, festivals or travelling with an adventurous twist! \nXtorm Supreme Guarantee – Safe and Reliable \n The Xtorm 20W Go2 Power Bank is filled with the newest technology and undergoes a 6-layer safety check. This ensures your devices are protected against short circuits, overheating, and overcharging. This Power Bank is perfect for today’s devices but also for the future ones. Built to last, this Power Bank offers great value for money and guarantees years of #MoreEnergy for your devices! \n A-class materials – longer lifespan \n Newest technology – future-proof performance \n 6-Layer safety check- quality control \n 2x Fast charging Devices with 20W SuperCharge \n Whether you have an iPhone, Samsung Galaxy, OnePlus, Google Pixel, or another brand, the 20W SuperCharge feature ensures your phone gets up to 50% extra charge in just 30 minutes! Larger devices, such as your tablet or MacBook Neo, can also be powered effortlessly. With passthrough charging, you can charge the Power Bank itself while simultaneously powering your phone, earbuds, or drone. \nAnd if your power bank runs out after a long day? With the solar panel, you always have a handy back-up. Simply recharge it using sunlight, so you’re never left without power. \nLight",
+      "thumbnail": "https://cdn.shopify.com/s/files/1/0556/4848/5424/files/XG2ES101-c00.webp?v=1789653851",
+      "published_at": "2026-09-02T09:50:36+02:00",
+      "detected_at": "2026-12-31T09:08:46.851935+00:00",
+      "data": {
+        "vendor": "Xtorm",
+        "product_type": "Solar Powerbank",
+        "tags": [],
+        "grams": [],
+        "price_range": [
+          49.95,
+          49.95
+        ],
+        "variants": 1
+      },
+      "status": "vhodny",
+      "model": "Xtorm Go2 Solar 10000",
+      "rubrika": "powerbanky",
+      "priorita": 3,
+      "duvod": "Solární powerbanka 10 000 mAh s karabinou, svítilnu má jen jako doplněk, hlavní funkce je powerbanka.",
+      "trideno_at": "2026-12-31T09:09:00.529179+00:00",
       "stany_trideno": true,
       "spacaky_trideno": true
     }
