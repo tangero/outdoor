@@ -37722,14 +37722,22 @@
       "published_at": "2026-12-21T07:39:49.000Z",
       "detected_at": "2026-12-22T09:08:11.082731+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "neproslo_kontrolou",
       "model": "Deuter Aircontact Core 50+10",
       "rubrika": "batohy",
       "priorita": 4,
       "duvod": "Trekový batoh Deuter, řada Aircontact Core není mezi recenzovanými modely (recenzované jsou AirContact 65+10, Lite 50+10 a Pro 85+10).",
       "trideno_at": "2026-12-22T09:08:26.660139+00:00",
       "novinka": "_novinky/2026-12-22-deuter-aircontact-core-50-10.md",
-      "novinka_at": "2026-12-22T09:08:47.991261+00:00"
+      "novinka_at": "2026-12-22T09:08:47.991261+00:00",
+      "pokus_at": "2027-01-01T06:03:22.727829+00:00",
+      "problemy": [
+        {
+          "tvrzeni": "Pro tří až pětidenní túry se stanem a zásobou jídla, kdy batoh váží zhruba 15–20 kg.",
+          "problem": "Text zaměňuje hmotnost batohu s nákladem. Podle podkladu a parametrů váží samotný batoh 2160 g, 15–20 kg je doporučená zátěž. Věta je v rozporu s uvedenou hmotností a může čtenáře uvést v omyl.",
+          "zavaznost": "vysoka"
+        }
+      ]
     },
     {
       "id": "7e994442a87aba02",
@@ -37764,13 +37772,15 @@
       "published_at": "2026-12-21T06:42:55.000Z",
       "detected_at": "2026-12-22T09:08:11.608620+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Salomon Genesis 2",
       "rubrika": "boty",
       "priorita": 4,
       "duvod": "Trailová běžecká bota pro smíšený terén, model Genesis 2 zatím nebyl recenzován.",
       "trideno_at": "2026-12-22T09:08:26.660262+00:00",
-      "novinka": "malo_podkladu"
+      "novinka": "malo_podkladu",
+      "pokus_at": "2027-01-01T06:09:05.421574+00:00",
+      "soubor": "_posts/boty/2027-01-01-salomon-genesis-2.md"
     },
     {
       "id": "fa63b0a3f2d98c7d",
@@ -42048,14 +42058,16 @@
         ],
         "variants": 1
       },
-      "status": "vhodny",
+      "status": "napsano",
       "model": "MSR Elixir 3",
       "rubrika": "stany",
       "priorita": 3,
       "duvod": "Trojmístný trekový stan MSR Elixir, dosud nerecenzovaný.",
       "trideno_at": "2026-12-25T12:25:49.038461+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "pokus_at": "2027-01-01T06:15:40.702619+00:00",
+      "soubor": "_posts/stany/2027-01-01-msr-elixir-3.md"
     },
     {
       "id": "170367c721b1cdb7",
@@ -47174,14 +47186,16 @@
       "published_at": "",
       "detected_at": "2026-12-25T12:24:13.993650+00:00",
       "data": {},
-      "status": "vhodny",
+      "status": "napsano",
       "model": "Viking TYR III",
       "rubrika": "powerbanky",
       "priorita": 3,
       "duvod": "Solární outdoorová powerbanka 30000 mAh s LED svítilnou, na hranici limitu rubriky.",
       "trideno_at": "2026-12-25T12:30:18.497452+00:00",
       "stany_trideno": true,
-      "spacaky_trideno": true
+      "spacaky_trideno": true,
+      "pokus_at": "2027-01-01T06:11:38.063779+00:00",
+      "soubor": "_posts/powerbanky/2027-01-01-viking-tyr-iii.md"
     },
     {
       "id": "f8692a4e3a8930ec",
